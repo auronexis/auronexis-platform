@@ -109,6 +109,7 @@ export function organizationJsonLd() {
     sameAs: [
       "https://www.tiktok.com/@auroranexis.ai.au",
       "https://www.instagram.com/auroranexis.ai.solutions/",
+      "https://www.linkedin.com/company/auroranexis/",
     ],
     email: COMPANY_CONTACT.supportEmail,
     telephone: COMPANY_CONTACT.phone,
