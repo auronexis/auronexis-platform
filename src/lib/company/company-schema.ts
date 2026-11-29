@@ -105,6 +105,11 @@ export function organizationJsonLd() {
     url: HOME_URL(),
     logo: absoluteAsset(BRANDING_ASSETS.approvedCompositeLogo),
     image: absoluteAsset(BRANDING_ASSETS.openGraph),
+    // Official brand profiles — helps search engines tie "Auroranexis" to this site (not "Aurora Nexus").
+    sameAs: [
+      "https://www.tiktok.com/@auroranexis.ai.au",
+      "https://www.instagram.com/auroranexis.ai.solutions/",
+    ],
     email: COMPANY_CONTACT.supportEmail,
     telephone: COMPANY_CONTACT.phone,
     knowsAbout: capabilityKnowsAbout(),
