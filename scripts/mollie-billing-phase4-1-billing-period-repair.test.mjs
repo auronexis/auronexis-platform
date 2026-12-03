@@ -182,7 +182,10 @@ test("4: initial period and recovery paths never use nextPaymentDate as start", 
   assert.match(billingPeriod, /Never start = nextPaymentDate/i);
   const production = readSource("src/lib/billing/providers/mollie/production-checkout.ts");
   assert.match(production, /resolveMollieInitialBillingPeriod/);
-  assert.match(production, /subscription\.startDate|subscription\.createdAt/);
+  // Period start = paid first payment (explicit evidence); the subscription itself starts one
+  // month later so Mollie does not charge twice on the purchase day.
+  assert.match(production, /periodStart: paidAt\.toISOString\(\)/);
+  assert.match(production, /startDate: firstSubscriptionCharge/);
   const upgrade = readSource("src/lib/billing/providers/mollie/upgrade-payment.ts");
   assert.match(upgrade, /isValidMollieBillingPeriod/);
   assert.match(upgrade, /resolveMollieBillingPeriodRepair/);

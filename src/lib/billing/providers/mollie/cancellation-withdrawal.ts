@@ -1,5 +1,11 @@
 import "server-only";
 
+import {
+  getActiveIntroAmountForSubscription,
+  moveLaunchOfferToSubscription,
+} from "@/lib/billing/launch-offers";
+import { formatMinorUnitsForMollie } from "@/lib/billing/price-catalog";
+
 import { getPlanByKey } from "@/lib/billing/plans";
 import {
   formatMollieAmount,
@@ -124,7 +130,14 @@ export async function withdrawMollieOrganizationSubscriptionCancellation(input: 
 
   const client = createMollieBillingClient();
   const plan = getPlanByKey(planKey);
-  const amountValue = formatMollieAmount(plan.priceMonthly);
+  // Keep a running launch price when the customer takes back a cancellation.
+  const introAmountMinor = previousSubscriptionId
+    ? await getActiveIntroAmountForSubscription(previousSubscriptionId)
+    : null;
+  const amountValue =
+    introAmountMinor !== null
+      ? formatMinorUnitsForMollie(introAmountMinor)
+      : formatMollieAmount(plan.priceMonthly);
   const startDate = toMollieStartDate(periodEnd);
 
   const mandates = await client.customerMandates.page({ customerId });
@@ -207,6 +220,10 @@ export async function withdrawMollieOrganizationSubscriptionCancellation(input: 
       auroranexis_renewal_start: startDate,
     },
   });
+
+  if (introAmountMinor !== null && previousSubscriptionId) {
+    await moveLaunchOfferToSubscription(previousSubscriptionId, created.id);
+  }
 
   // Preserve paid-through period bounds; do not invent a new period start at "now".
   // Pending Mollie subscription (awaiting startDate) still maps to local active paid-through.

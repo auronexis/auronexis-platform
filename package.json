@@ -13,6 +13,7 @@
     "test:einvoice-archive": "node --experimental-strip-types --import ./scripts/_test-helpers/register-ts-alias.mjs --test scripts/einvoice-archive.test.mjs",
     "test:phase10": "node --experimental-strip-types --import ./scripts/_test-helpers/register-ts-alias.mjs --test scripts/phase10-einvoice-integration.test.mjs",
     "generate:einvoice-archive-proof": "node --experimental-strip-types --import ./scripts/_test-helpers/register-ts-alias.mjs scripts/generate-einvoice-archive-proof.mjs",
+    "test:launch-offers": "node --experimental-strip-types --import ./scripts/_test-helpers/register-ts-alias.mjs --test scripts/launch-offers-policy.test.mjs",
     "test:e2e": "playwright test",
     "test:ai-copilot": "node --test scripts/ai-copilot-safety.test.mjs",
     "test:activation-prefs": "node --test scripts/activation-preferences-persistence.test.mjs",

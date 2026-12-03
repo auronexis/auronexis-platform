@@ -1,5 +1,7 @@
 import "server-only";
 
+import { endLaunchOfferForSubscription } from "@/lib/billing/launch-offers";
+
 import { getPlanByKey } from "@/lib/billing/plans";
 import {
   mapMollieSubscriptionStatus,
@@ -114,6 +116,8 @@ export async function scheduleMollieOrganizationDowngrade(input: {
       auroranexis_previous_plan_key: previousPlanKey,
     },
   });
+  // A plan change sets a list price on Mollie, so any launch price ends here.
+  await endLaunchOfferForSubscription(existing.provider_subscription_id);
 
   const nextPaymentDate =
     typeof updated.nextPaymentDate === "string" && updated.nextPaymentDate.length > 0
@@ -228,6 +232,7 @@ export async function applyMollieUpgradeAfterPayment(input: {
         auroranexis_previous_plan_key: previousPlanKey,
       },
     });
+    await endLaunchOfferForSubscription(input.providerSubscriptionId);
   } catch (providerError) {
     providerUpdateFailed = true;
     console.error("[billing][upgrade] provider subscription update failed after payment", {
