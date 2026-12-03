@@ -7,6 +7,7 @@ import {
   SUPPORT_EMAIL,
 } from "@/lib/company/contact";
 import { PILOT_OFFER } from "@/lib/marketing/pilot-offer";
+import { LAUNCH_OFFER } from "@/lib/marketing/launch-offer";
 
 export const MARKETING_NAV = [
   { label: "Features", href: MARKETING_ROUTES.features },
@@ -213,7 +214,7 @@ export const PUBLIC_PRICING_PLANS = [
 /** Copy-only footnote for public pricing pages — invite-only programs are not listed here. */
 export const PUBLIC_PRICING_NOTE =
   "All prices in EUR per month. VAT is calculated at checkout from your company's billing details. Contact sales for custom enterprise agreements.";
-export const INVITE_ONLY_PROGRAMS_NOTE = "The 6-week pilot program is by application. Founding Partner terms are invite-only.";
+export const INVITE_ONLY_PROGRAMS_NOTE = "Founding customer terms are by invitation only.";
 
 export const SECURITY_HIGHLIGHTS = [
   "Encryption in transit (TLS) and encryption at rest provided by our infrastructure providers.",
@@ -257,9 +258,8 @@ export const FAQ_ITEMS = [
     answer: `${COMPANY_NAME} is built for service businesses that look after many clients at once: agencies, accounting and payroll firms, MSPs and IT providers, facility and property managers, recruiters and outsourcing providers.`,
   },
   {
-    question: "Is there a pilot program?",
-    answer:
-      `Yes. The ${PILOT_OFFER.durationLabel} includes ${PILOT_OFFER.includes}. Apply on the pilot program page. ${PILOT_OFFER.invitation}`,
+    question: "Is there launch pricing?",
+    answer: `Yes. ${LAUNCH_OFFER.sentence} ${LAUNCH_OFFER.howItApplies}`,
   },
   {
     question: "Where is data hosted?",
@@ -350,7 +350,7 @@ export const HELP_TOPICS = [
   { title: "Documentation hub", href: "/docs", description: "Module guides and API reference." },
   { title: "Release notes", href: "/docs/release-notes", description: "Product updates and changes." },
   { title: "System status", href: MARKETING_ROUTES.status, description: "Platform component health." },
-  { title: "Pilot program", href: MARKETING_ROUTES.pilotProgram, description: "Apply for the 6-week guided pilot." },
+  { title: "Launch pricing", href: "/pricing#launch-pricing", description: "Launch prices for the first customers." },
   { title: "Contact support", href: MARKETING_ROUTES.contact, description: "Reach sales, support, or security." },
 ] as const;
 

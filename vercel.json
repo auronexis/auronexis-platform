@@ -7,6 +7,11 @@
   ],
   "redirects": [
     {
+      "source": "/pilot-program",
+      "destination": "/pricing#launch-pricing",
+      "permanent": false
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -50,12 +55,12 @@
     },
     {
       "source": "/tiktok-pilot",
-      "destination": "/pilot-program?utm_source=tiktok&utm_medium=social&utm_campaign=pilot",
+      "destination": "/pricing?utm_source=tiktok&utm_medium=social&utm_campaign=launch#launch-pricing",
       "permanent": false
     },
     {
       "source": "/ig-pilot",
-      "destination": "/pilot-program?utm_source=instagram&utm_medium=social&utm_campaign=pilot",
+      "destination": "/pricing?utm_source=instagram&utm_medium=social&utm_campaign=launch#launch-pricing",
       "permanent": false
     },
     {

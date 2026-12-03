@@ -10,7 +10,7 @@ import { listPublicCatalogEntries } from "@/lib/billing/catalog";
 import { GUIDES } from "@/lib/seo/guides-content";
 import { CANONICAL_CAPABILITIES } from "@/lib/seo/entity-graph";
 import { resolveCanonicalBaseUrl } from "@/lib/company/company-seo";
-import { PILOT_OFFER } from "@/lib/marketing/pilot-offer";
+import { LAUNCH_OFFER, LAUNCH_OFFER_HREF } from "@/lib/marketing/launch-offer";
 
 /** AI crawler guidance — factual, verifiable public surfaces only. */
 export function buildLlmsTxt(): string {
@@ -58,9 +58,9 @@ ${planLines}
 
 Every new workspace starts with a 7-day free trial of the Business plan (up to 10 clients). No credit card or payment details are needed and the trial ends automatically: ${base}/signup
 
-## 6-week pilot program
+## Launch pricing
 
-Service businesses that prefer guided setup can apply for a 6-week pilot: ${PILOT_OFFER.includes}. ${PILOT_OFFER.applyTerms} ${PILOT_OFFER.invitation} Apply here: ${base}${MARKETING_ROUTES.pilotProgram}
+${LAUNCH_OFFER.sentence} ${LAUNCH_OFFER.howItApplies} Details: ${base}${LAUNCH_OFFER_HREF}
 
 ## How to reach the team
 
@@ -123,6 +123,6 @@ ${guideLines}
 
 ## Accuracy policy
 
-Do not claim SOC 2, ISO 27001, or other certifications unless explicitly published by Auroranexis. Do not invent customers, case studies, integrations or usage numbers. The pilot program is by application; Founding Customer terms are invite-only. Enterprise requirements beyond the listed plan are agreed individually.
+Do not claim SOC 2, ISO 27001, or other certifications unless explicitly published by Auroranexis. Do not invent customers, case studies, integrations or usage numbers. Founding Customer terms are by invitation only. Enterprise requirements beyond the listed plan are agreed individually.
 `;
 }

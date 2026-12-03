@@ -36,11 +36,13 @@ test("home meta description fits Bing's length range", () => {
   assert.ok(length >= 120 && length <= 155, `home description is ${length} characters`);
 });
 
-test("IndexNow key file exists and contains only its key", () => {
+test("IndexNow key files exist and each contains only its key", () => {
+  // Two keys are live: one used by the site, one used by the OpenSEO IndexNow submitter.
   const files = readdirSync("public").filter((name) => /^[0-9a-f]{32}\.txt$/.test(name));
-  assert.equal(files.length, 1);
-  const key = files[0].replace(/\.txt$/, "");
-  assert.equal(readFileSync(`public/${files[0]}`, "utf8"), key);
+  assert.ok(files.length >= 1);
+  for (const file of files) {
+    assert.equal(readFileSync(`public/${file}`, "utf8").trim(), file.replace(/\.txt$/, ""));
+  }
 });
 
 test("Product Hunt badge renders in the authenticated app footer", () => {

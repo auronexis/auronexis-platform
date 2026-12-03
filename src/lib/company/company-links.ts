@@ -188,7 +188,7 @@ export const FOOTER_SECTIONS = {
     { label: "Enterprise", href: MARKETING_ROUTES.enterprise },
     { label: "Security", href: MARKETING_ROUTES.security },
     { label: "Compliance", href: MARKETING_ROUTES.compliance },
-    { label: "Pilot Program", href: MARKETING_ROUTES.pilotProgram },
+    { label: "Launch pricing", href: `${MARKETING_ROUTES.pricing}#launch-pricing` },
   ],
   solutions: [
     { label: "All solutions", href: MARKETING_ROUTES.solutions },
@@ -272,13 +272,14 @@ export const FOOTER_LINKS = [
   { label: "Support", href: MARKETING_ROUTES.support },
   { label: "Status", href: MARKETING_ROUTES.status },
   { label: "Documentation", href: MARKETING_ROUTES.documentation },
-  { label: "Pilot Program", href: MARKETING_ROUTES.pilotProgram },
+  { label: "Launch pricing", href: `${MARKETING_ROUTES.pricing}#launch-pricing` },
 ] as const;
 
 export const PUBLIC_DOC_ROUTES = DOC_PAGE_SLUGS.map((slug) => `/docs/${slug}`) as readonly string[];
 
 export const PUBLIC_SITEMAP_ROUTES = [
-  ...Object.values(MARKETING_ROUTES),
+  // /pilot-program redirects to the launch pricing on /pricing (vercel.json).
+  ...Object.values(MARKETING_ROUTES).filter((route) => route !== MARKETING_ROUTES.pilotProgram),
   ...Object.values(LEGAL_ROUTES),
   ...Object.values(FEATURE_ROUTES),
   ...Object.values(USE_CASE_ROUTES),

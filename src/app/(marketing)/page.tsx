@@ -40,7 +40,7 @@ import {
 } from "@/lib/marketing/seo";
 import { cn } from "@/lib/utils/cn";
 import { focusRing } from "@/lib/ui/tokens";
-import { PILOT_OFFER } from "@/lib/marketing/pilot-offer";
+import { LAUNCH_OFFER, LAUNCH_OFFER_HREF } from "@/lib/marketing/launch-offer";
 
 export const metadata: Metadata = createPageMetadataForPath("/");
 
@@ -337,10 +337,10 @@ export default async function MarketingHomePage() {
       />
 
       <MarketingCta
-        title="Prefer guided setup? Join the 6-week pilot"
-        description={`Run Auroranexis with your own clients for six weeks: ${PILOT_OFFER.includes}. ${PILOT_OFFER.applyTerms}`}
-        href={MARKETING_ROUTES.pilotProgram}
-        label="Apply for the pilot"
+        title={LAUNCH_OFFER.headline}
+        description={`${LAUNCH_OFFER.sentence} ${LAUNCH_OFFER.howItApplies}`}
+        href={LAUNCH_OFFER_HREF}
+        label="See launch pricing"
       />
     </MarketingShell>
   );
