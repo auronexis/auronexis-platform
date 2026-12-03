@@ -4,7 +4,7 @@ import {
   SUPPORT_EMAIL,
 } from "@/lib/company/contact";
 import { COMPANY_NAME } from "@/lib/company/company-information";
-import { PILOT_OFFER } from "@/lib/marketing/pilot-offer";
+import { LAUNCH_OFFER, LAUNCH_OFFER_HREF } from "@/lib/marketing/launch-offer";
 
 export type FaqTopic = {
   id: string;
@@ -26,8 +26,8 @@ export const FAQ_TOPICS: readonly FaqTopic[] = [
         answer: `Create a workspace from the signup page, invite your team, and connect your first clients. Documentation is available at ${MARKETING_ROUTES.documentation}.`,
       },
       {
-        question: "Is there a pilot program?",
-        answer: `Yes. The ${PILOT_OFFER.durationLabel} includes ${PILOT_OFFER.includes}. ${PILOT_OFFER.applyTerms} Apply at ${MARKETING_ROUTES.pilotProgram}. ${PILOT_OFFER.invitation}`,
+        question: "Is there launch pricing?",
+        answer: `Yes. ${LAUNCH_OFFER.sentence} ${LAUNCH_OFFER.howItApplies} Details: ${LAUNCH_OFFER_HREF}.`,
       },
     ],
   },
@@ -202,7 +202,7 @@ export const FAQ_TOPICS: readonly FaqTopic[] = [
     items: [
       {
         question: "Is there a free trial?",
-        answer: "Yes. Every new workspace gets a 7-day free trial of the Business plan (up to 10 clients and 3 team members). No credit card or payment details are needed, and the trial ends automatically — nothing is charged unless you choose a plan. One trial per company. If you prefer guided setup, apply for the 6-week pilot program instead.",
+        answer: "Yes. Every new workspace gets a 7-day free trial of the Business plan (up to 10 clients and 3 team members). No credit card or payment details are needed, and the trial ends automatically — nothing is charged unless you choose a plan. One trial per company.",
       },
       {
         question: "What is included in Enterprise?",

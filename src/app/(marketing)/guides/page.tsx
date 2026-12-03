@@ -31,8 +31,8 @@ export default function GuidesHubPage() {
         eyebrow="Guides"
         title={GUIDES_HUB.title}
         description="Practical, vendor-neutral guides on client reporting, client profitability and service levels — written to be useful whether or not you use Auroranexis."
-        primaryHref={MARKETING_ROUTES.pilotProgram}
-        primaryLabel="Apply for the pilot"
+        primaryHref="/signup"
+        primaryLabel="Start 7-day free trial"
         secondaryHref={MARKETING_ROUTES.templates}
         secondaryLabel="Free templates"
       />

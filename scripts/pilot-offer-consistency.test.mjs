@@ -19,6 +19,8 @@ const { buildLlmsTxt } = await import("@/lib/seo/llms-txt");
 const { PAGE_SEO } = await import("@/lib/seo/routes");
 const { FAQ_ALL_ITEMS } = await import("@/lib/marketing/faq-content");
 const { FAQ_ITEMS, PILOT_PROGRAM } = await import("@/lib/marketing/content");
+const { LAUNCH_OFFER } = await import("@/lib/marketing/launch-offer");
+const { LAUNCH_OFFERS } = await import("@/lib/billing/launch-offers-policy");
 
 const pilotFaqAnswers = [...FAQ_ALL_ITEMS, ...FAQ_ITEMS]
   .filter((item) => /pilot program/i.test(item.question))
@@ -40,11 +42,20 @@ describe("pilot offer wording", () => {
     assert.ok(offer.description.includes(PILOT_OFFER.applyTerms));
   });
 
-  it("uses the shared wording in llms.txt", () => {
+  it("llms.txt describes the launch pricing, no longer the pilot", () => {
     const llms = buildLlmsTxt();
-    assert.ok(llms.includes(PILOT_OFFER.includes));
-    assert.ok(llms.includes(PILOT_OFFER.applyTerms));
-    assert.ok(llms.includes(PILOT_OFFER.invitation));
+    assert.ok(llms.includes(LAUNCH_OFFER.sentence));
+    assert.ok(!llms.includes(PILOT_OFFER.invitation));
+  });
+
+  it("marketing launch prices match the prices checkout charges", () => {
+    const fmt = (minor) => `€${minor / 100}`;
+    assert.equal(LAUNCH_OFFER.professional.introPrice, fmt(LAUNCH_OFFERS.pro_launch.introAmountMinor));
+    assert.equal(LAUNCH_OFFER.professional.months, LAUNCH_OFFERS.pro_launch.introMonths);
+    assert.equal(LAUNCH_OFFER.professional.places, LAUNCH_OFFERS.pro_launch.limit);
+    assert.equal(LAUNCH_OFFER.business.introPrice, fmt(LAUNCH_OFFERS.biz_launch.introAmountMinor));
+    assert.equal(LAUNCH_OFFER.business.months, LAUNCH_OFFERS.biz_launch.introMonths);
+    assert.equal(LAUNCH_OFFER.business.places, LAUNCH_OFFERS.biz_launch.limit);
   });
 
   it("uses the shared wording in the pilot page metadata, within the length limit", () => {
@@ -53,12 +64,8 @@ describe("pilot offer wording", () => {
     assert.ok(description.length <= 160, `${description.length} characters`);
   });
 
-  it("uses the shared wording in every pilot FAQ answer", () => {
-    assert.ok(pilotFaqAnswers.length >= 2);
-    for (const answer of pilotFaqAnswers) {
-      assert.ok(answer.includes(PILOT_OFFER.includes), answer);
-      assert.ok(answer.includes(PILOT_OFFER.invitation), answer);
-    }
+  it("FAQs no longer promote the pilot", () => {
+    assert.equal(pilotFaqAnswers.length, 0);
   });
 
   it("uses the shared terms in the application step", () => {
@@ -67,14 +74,11 @@ describe("pilot offer wording", () => {
   });
 
   it("has no hand-written copy of the promises left in pages and components", () => {
+    // Pages that still describe the pilot (the page itself stays, but /pilot-program redirects).
     const files = [
       "src/app/(marketing)/pilot-program/page.tsx",
-      "src/app/(marketing)/page.tsx",
-      "src/components/marketing/guide-page-view.tsx",
       "src/lib/company/company-schema.ts",
       "src/lib/seo/routes.ts",
-      "src/lib/seo/llms-txt.ts",
-      "src/lib/marketing/faq-content.ts",
       "src/lib/marketing/content.ts",
     ];
     for (const file of files) {

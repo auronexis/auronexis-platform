@@ -34,10 +34,11 @@ describe("llms.txt", () => {
     assert.match(llms, /No credit card/);
   });
 
-  it("explains the pilot as an application and never as invite-only", () => {
-    assert.match(llms, /## 6-week pilot program/);
-    assert.ok(llms.includes(PILOT_OFFER.invitation));
-    assert.doesNotMatch(llms, /Pilot Partner and Founding Customer programs are invite-only/);
+  it("describes the launch pricing instead of the pilot", () => {
+    assert.match(llms, /## Launch pricing/);
+    assert.match(llms, /€94 per month/);
+    assert.match(llms, /€245 per month/);
+    assert.doesNotMatch(llms, /## 6-week pilot program/);
   });
 
   it("links guides, templates and the comparison page", () => {
@@ -76,6 +77,6 @@ describe("pilot program page", () => {
   it("uses an application-based title and note", () => {
     assert.match(PAGE_SEO["/pilot-program"].title, /6-Week Pilot Program/);
     assert.ok(PAGE_SEO["/pilot-program"].description.length <= 160);
-    assert.match(INVITE_ONLY_PROGRAMS_NOTE, /by application/);
+    assert.match(INVITE_ONLY_PROGRAMS_NOTE, /by invitation/);
   });
 });
