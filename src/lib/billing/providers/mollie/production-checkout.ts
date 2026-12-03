@@ -43,6 +43,13 @@ import {
 } from "@/lib/billing/providers/mollie/rollout";
 import { createAdminClient } from "@/lib/supabase/admin";
 import type { OrganizationSubscription } from "@/types/database";
+import {
+  activateLaunchOffer,
+  findPendingLaunchOfferForSubscription,
+  reserveLaunchOfferForCheckout,
+} from "@/lib/billing/launch-offers";
+import { addMonthsUtc, toMollieDate } from "@/lib/billing/launch-offers-policy";
+import { formatMinorUnitsForMollie } from "@/lib/billing/price-catalog";
 
 async function readOrganizationSubscriptionRow(
   organizationId: string,
@@ -235,7 +242,15 @@ export async function createMollieProductionFirstPayment(input: {
     };
   }
 
-  const amountValue = formatMollieAmount(plan.priceMonthly);
+  // Launch price for the first customers (never blocks checkout; null = list price).
+  const launchOffer = await reserveLaunchOfferForCheckout({
+    organizationId: input.organizationId,
+    planKey: input.planKey,
+    livemode: credentialMode === "live",
+  });
+  const amountValue = launchOffer
+    ? formatMinorUnitsForMollie(launchOffer.introAmountMinor)
+    : formatMollieAmount(plan.priceMonthly);
   const client = createMollieBillingClient();
 
   const payment = await client.customerPayments.create({
@@ -247,7 +262,9 @@ export async function createMollieProductionFirstPayment(input: {
       attemptId: checkoutAttemptId,
     }),
     amount: { currency: plan.currency, value: amountValue },
-    description: `Auroranexis ${plan.name} — first payment`,
+    description: launchOffer
+      ? `Auroranexis ${plan.name} — first month (launch price)`
+      : `Auroranexis ${plan.name} — first payment`,
     sequenceType: SequenceType.first,
     redirectUrl: buildMollieProductionReturnUrl(checkoutAttemptId),
     webhookUrl: buildMollieWebhookUrl(),
@@ -258,6 +275,7 @@ export async function createMollieProductionFirstPayment(input: {
       [MOLLIE_METADATA_BILLING_SURFACE]: "production",
       auroranexis_billing_purpose: "initial_purchase",
       auroranexis_credential_mode: credentialMode,
+      ...(launchOffer ? { auroranexis_launch_offer: launchOffer.offer.key } : {}),
     },
   });
 
@@ -334,6 +352,30 @@ export async function createMollieProductionSubscriptionAfterMandate(input: {
     }
   }
 
+  // The paid first payment covers month 1. Without startDate Mollie would charge the
+  // subscription again on the same day, so the first subscription charge is one month later.
+  const paidAt = new Date();
+  const firstSubscriptionCharge = toMollieDate(addMonthsUtc(paidAt, 1));
+
+  // Launch price: only when the first payment was actually charged at the intro amount.
+  const pendingOffer = await findPendingLaunchOfferForSubscription({
+    organizationId: input.organizationId,
+    planKey: input.planKey,
+    livemode: getMollieCredentialMode() === "live",
+  });
+  let introAmountValue: string | null = null;
+  if (pendingOffer) {
+    const expectedIntro = formatMinorUnitsForMollie(pendingOffer.intro_amount_minor);
+    try {
+      const firstPayment = await client.payments.get(input.paymentId);
+      if (firstPayment.amount?.value === expectedIntro) {
+        introAmountValue = expectedIntro;
+      }
+    } catch {
+      introAmountValue = null;
+    }
+  }
+
   const subscription = await client.customerSubscriptions.create({
     customerId: input.customerId,
     idempotencyKey: buildMollieIdempotencyKey({
@@ -342,8 +384,9 @@ export async function createMollieProductionSubscriptionAfterMandate(input: {
       operation: "subscription",
       attemptId: input.paymentId,
     }),
-    amount: { currency: plan.currency, value: amountValue },
+    amount: { currency: plan.currency, value: introAmountValue ?? amountValue },
     interval: "1 month",
+    startDate: firstSubscriptionCharge,
     description: `Auroranexis ${plan.name} subscription`,
     webhookUrl: buildMollieWebhookUrl(),
     metadata: {
@@ -351,20 +394,29 @@ export async function createMollieProductionSubscriptionAfterMandate(input: {
       [MOLLIE_METADATA_PLAN_KEY]: input.planKey,
       [MOLLIE_METADATA_BILLING_SURFACE]: "production",
       auroranexis_first_payment_id: input.paymentId,
+      ...(introAmountValue && pendingOffer
+        ? { auroranexis_launch_offer: pendingOffer.offer_key }
+        : {}),
     },
   });
 
+  if (introAmountValue && pendingOffer) {
+    await activateLaunchOffer({
+      redemptionId: pendingOffer.id,
+      customerId: input.customerId,
+      subscriptionId: subscription.id,
+      paidAt,
+      introMonths: pendingOffer.intro_months,
+    });
+  }
+
   const nextPaymentDate =
     typeof subscription.nextPaymentDate === "string" ? subscription.nextPaymentDate : null;
-  const remoteStart =
-    typeof subscription.startDate === "string" && subscription.startDate.length > 0
-      ? subscription.startDate
-      : typeof subscription.createdAt === "string" && subscription.createdAt.length > 0
-        ? subscription.createdAt
-        : new Date().toISOString();
+  // Month 1 is covered by the first payment: the period runs from now to the first
+  // subscription charge (startDate is in the future, so it is not the period start).
   const period = resolveMollieInitialBillingPeriod({
-    periodStart: remoteStart,
-    nextPaymentDate,
+    periodStart: paidAt.toISOString(),
+    nextPaymentDate: nextPaymentDate ?? firstSubscriptionCharge,
   });
 
   await upsertMollieOrganizationSubscription({
