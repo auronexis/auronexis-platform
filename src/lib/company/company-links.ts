@@ -47,6 +47,8 @@ export const MARKETING_ROUTES = {
   agencyAnalyticsAlternative: "/alternatives/agencyanalytics",
   /** Free SLA / uptime calculator (src/lib/tools/sla-calculator.ts). */
   slaCalculator: "/tools/sla-calculator",
+  /** Public live demo on sample data, no sign-up (src/lib/demo/sample-workspace.ts). */
+  liveDemo: "/demo",
 } as const;
 
 export const FEATURE_ROUTES = {
@@ -223,6 +225,7 @@ export const FOOTER_SECTIONS = {
     { label: "Manufacturing", href: INDUSTRY_ROUTES.manufacturing },
   ],
   resources: [
+    { label: "Live demo (no sign-up)", href: MARKETING_ROUTES.liveDemo },
     { label: "Resources", href: MARKETING_ROUTES.resources },
     { label: "Guides", href: MARKETING_ROUTES.guides },
     { label: "Client churn warning signs", href: GUIDE_ROUTES.clientChurnWarningSigns },

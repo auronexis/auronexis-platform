@@ -20,6 +20,7 @@ export {
 } from "@/lib/seo/private-routes";
 import { AGENCYANALYTICS_ALTERNATIVE } from "@/lib/seo/comparison-content";
 import { SLA_CALCULATOR_PAGE } from "@/lib/seo/tools-content";
+import { LIVE_DEMO_PAGE } from "@/lib/seo/demo-content";
 import { PILOT_OFFER } from "@/lib/marketing/pilot-offer";
 
 export { PUBLIC_SITEMAP_ROUTES, SOLUTION_ROUTES, TEMPLATE_ROUTES };
@@ -140,6 +141,10 @@ const STATIC_PAGE_SEO: Record<string, { title: string; description: string }> = 
   [MARKETING_ROUTES.agencyAnalyticsAlternative]: {
     title: AGENCYANALYTICS_ALTERNATIVE.seoTitle,
     description: AGENCYANALYTICS_ALTERNATIVE.metaDescription,
+  },
+  [MARKETING_ROUTES.liveDemo]: {
+    title: LIVE_DEMO_PAGE.seoTitle,
+    description: LIVE_DEMO_PAGE.metaDescription,
   },
   [MARKETING_ROUTES.slaCalculator]: {
     title: SLA_CALCULATOR_PAGE.seoTitle,
