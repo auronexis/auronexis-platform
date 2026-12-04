@@ -18,7 +18,7 @@ test("MSP money page owns conversion CTA hierarchy and demo deep link", () => {
   assert.match(block, /tertiaryCta: "startFreeTrial"/);
   assert.match(block, /href: MARKETING_ROUTES\.pricing/);
   assert.match(block, /href: "\/signup"/);
-  assert.match(block, /href: MARKETING_ROUTES\.pilotProgram/);
+  assert.match(block, /href: "\/pricing#launch-pricing"/);
   assert.match(block, /Book an MSP demo/);
   assert.match(block, /Business or Enterprise/);
   assert.match(block, /up to 25 clients/);

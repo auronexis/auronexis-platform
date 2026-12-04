@@ -9,6 +9,7 @@ import { MarketingComparisonTable } from "@/components/marketing/marketing-compa
 import { MarketingCtaSection } from "@/components/marketing/marketing-cta-section";
 import { MarketingPlanCta } from "@/components/marketing/marketing-plan-cta";
 import { MarketingSection } from "@/components/marketing/marketing-sections";
+import { LaunchOfferBanner } from "@/components/marketing/launch-offer-banner";
 import {
   INVITE_ONLY_PROGRAMS_NOTE,
   PLAN_COMPARISON_ROWS,
@@ -22,6 +23,9 @@ import { cn } from "@/lib/utils/cn";
 import { focusRing } from "@/lib/ui/tokens";
 
 export const metadata: Metadata = createPageMetadataForPath("/pricing");
+
+/** Launch places left are read from the database; refresh every 10 minutes. */
+export const revalidate = 600;
 
 export default async function PublicPricingPage() {
   const { plans } = await loadPublicPricingPlanViews();
@@ -71,6 +75,7 @@ export default async function PublicPricingPage() {
             Start your free trial
           </AuthAwareMarketingLink>
         </p>
+        <LaunchOfferBanner />
         <div className="grid gap-4 lg:grid-cols-3">
           {plans.map((plan) => (
             <article
