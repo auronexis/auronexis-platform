@@ -120,6 +120,7 @@ ${guideLines}
 
 - AgencyAnalytics alternative (fair comparison with dated sources): ${base}${MARKETING_ROUTES.agencyAnalyticsAlternative}
 - Free SLA & uptime calculator (allowed downtime per period, achieved uptime, combined SLAs): ${base}${MARKETING_ROUTES.slaCalculator}
+- Live demo on sample data, no sign-up (client health scores, response times, incidents, drafted client update): ${base}${MARKETING_ROUTES.liveDemo}
 
 ## Accuracy policy
 

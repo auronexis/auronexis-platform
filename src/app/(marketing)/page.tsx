@@ -74,6 +74,16 @@ export default async function MarketingHomePage() {
         secondaryHref={MARKETING_ROUTES.pricing}
         secondaryLabel="See pricing"
       />
+      <p className="mx-auto -mt-6 max-w-6xl px-6 text-sm text-primary-foreground/80">
+        Want to look around first?{" "}
+        <Link
+          href={MARKETING_ROUTES.liveDemo}
+          className={cn("font-medium text-primary hover:underline", focusRing, "rounded")}
+        >
+          Open the live demo
+        </Link>{" "}
+        — sample data, no sign-up.
+      </p>
 
       <MarketingPace tone="muted">
         <MarketingSection eyebrow="Proof" title="Operations at portfolio scale">
