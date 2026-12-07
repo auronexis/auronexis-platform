@@ -51,7 +51,7 @@ export type ComparisonPageContent = {
  * own pricing page. Change it only together with the facts, and keep the page's entry in
  * content-dates.ts on the same day (a test enforces this).
  */
-export const AGENCYANALYTICS_FACTS_CHECKED_ON = "9 November 2026";
+export const AGENCYANALYTICS_FACTS_CHECKED_ON = "7 December 2026";
 const CHECKED = AGENCYANALYTICS_FACTS_CHECKED_ON;
 
 export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
@@ -198,6 +198,11 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
         `The pricing models differ: AgencyAnalytics charges per client (USD 20 per client per month on annual billing as of ${CHECKED}), Auroranexis charges per workspace (EUR 179 per month for up to 25 clients). Which is cheaper depends on your client count, team size and currency.`,
     },
     {
+      question: "What does AgencyAnalytics cost for 10 or 25 clients?",
+      answer:
+        `At the listed Core price (USD 20 per client per month, billed annually, as of ${CHECKED}), 10 clients cost USD 200 per month and 25 clients USD 500 per month, before any volume discount AgencyAnalytics offers from 25 clients on request. Auroranexis Professional costs EUR 179 per month for up to 25 clients and 3 team members, whatever the client count. The two prices are in different currencies and the products cover different jobs, so compare them on the work you need done.`,
+    },
+    {
       question: "Can Auroranexis pull data from Google Analytics or Google Ads?",
       answer:
         "No. Auroranexis has no marketing data connectors. It focuses on delivery and relationship data: SLAs, incidents, risks, reports and health per client.",
@@ -205,7 +210,7 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     {
       question: "Can I try Auroranexis for free?",
       answer:
-        "Yes. The 7-day trial gives you the Business plan without payment details and ends automatically. One trial per company.",
+        "Yes. The 7-day trial gives you the Business plan without payment details and ends automatically. One trial per company. To look around first, the live demo at auroranexis.com/demo runs on sample data and needs no sign-up.",
     },
     {
       question: "Can I move my clients from AgencyAnalytics to Auroranexis?",
@@ -250,8 +255,8 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
       {
         name: "Databox",
         href: "https://databox.com/pricing",
-        bestFor: "KPI dashboards and analytics across business tools, not only marketing",
-        pricing: "Free plan available; paid plans listed from USD 71 per month billed annually; 14-day trial",
+        bestFor: "KPI dashboards and AI analytics across business tools, not only marketing; an Agency plan for many clients",
+        pricing: "No free plan; Agency plan from USD 79 per month billed annually, plus USD 20 per month for each extra account pack; Business plan USD 399 per month billed annually (USD 499 monthly); 14-day trial, no credit card",
       },
       {
         name: "Whatagraph",
@@ -275,6 +280,7 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     { label: "Client portal", href: FEATURE_ROUTES.clientPortal },
     { label: "Quarterly business review template", href: TEMPLATE_ROUTES.quarterlyBusinessReview },
     { label: "Pricing", href: MARKETING_ROUTES.pricing },
+    { label: "Live demo (no sign-up)", href: MARKETING_ROUTES.liveDemo },
   ],
   trademarkNote:
     "AgencyAnalytics, Swydo, DashThis, Databox and Whatagraph are trademarks of their owners. Auroranexis is not affiliated with or endorsed by any of them. Competitor information is taken from its public website on the date shown and may have changed since — check the source before deciding.",
