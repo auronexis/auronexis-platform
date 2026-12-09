@@ -116,6 +116,7 @@ export const GUIDE_ROUTES = {
   quarterlyBusinessReview: "/guides/quarterly-business-review",
   monthlyClientReportTemplate: "/guides/monthly-client-report-template",
   mspClientReporting: "/guides/msp-client-reporting",
+  clientDeadlineTrackingAccounting: "/guides/client-deadline-tracking-accounting",
 } as const;
 
 export const TEMPLATE_ROUTES = {

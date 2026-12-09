@@ -2,6 +2,7 @@ import { COMPANY_INFORMATION } from "@/lib/company/company-information";
 import {
   FEATURE_ROUTES,
   GUIDE_ROUTES,
+  INDUSTRY_ROUTES,
   MARKETING_ROUTES,
   SOLUTION_ROUTES,
   TEMPLATE_ROUTES,
@@ -1226,6 +1227,207 @@ const monthlyClientReportTemplate: GuideContent = {
   ],
 };
 
+const clientDeadlineTrackingAccounting: GuideContent = {
+  slug: "client-deadline-tracking-accounting",
+  path: GUIDE_ROUTES.clientDeadlineTrackingAccounting,
+  title: "Client deadline tracking for accounting and payroll firms",
+  seoTitle: "Client Deadline Tracking for Accounting Firms",
+  description:
+    "How accounting, bookkeeping and payroll firms track deadlines across many clients: one register, internal target dates, client chasing and a weekly review.",
+  summary:
+    "A practical system for tracking filing, payroll and client deadlines across a large client book: one register, internal targets, owners, chasing and a weekly review.",
+  published: "2026-12-09",
+  updated: "2026-12-09",
+  readingMinutes: 9,
+  intro: [
+    "An accounting or payroll firm rarely misses a deadline because nobody cared. It misses one because the deadline lived in one person's head, in a calendar nobody else could see, or in a spreadsheet that stopped being updated in a busy month. With ten clients, memory and a good calendar are enough. With a hundred clients, each with payroll runs, tax returns, sales tax or VAT returns, annual accounts and their own internal dates, they are not.",
+    "The fix is not a particular piece of software. It is a simple system: one list of every obligation, a clear owner for each item, an internal target date well before the official one, a routine for chasing clients who have not sent what you need, and a short weekly review where someone looks at the whole picture. Software can make each part easier, but the system has to exist first.",
+    "This guide explains how to set up that system, which dates to track, how to handle the clients who are always late, and how to show partners and clients where things stand. It does not list official due dates, because they depend on your country, the type of client and the year. Always take them from the official source for each obligation.",
+  ],
+  sections: [
+    {
+      heading: "Why deadlines slip in multi-client firms",
+      paragraphs: [
+        "Most missed deadlines start weeks before the due date. The work itself usually takes hours, not weeks. What takes weeks is waiting: for the client's bank statements, for a signed approval, for the hours of new employees, for an answer to a question asked by email and then forgotten.",
+      ],
+      bullets: [
+        "Deadlines are spread across several places: practice software, tax software, payroll software, personal calendars and inboxes.",
+        "Only the official due date is tracked, so the work starts too late when a client is slow.",
+        "Nobody owns the item when the usual person is ill, on holiday or has left the firm.",
+        "The status \"in progress\" hides the real problem, which is often \"waiting for the client for three weeks\".",
+        "Partners only hear about a problem when it is already urgent.",
+      ],
+      closing:
+        "Each of these causes has a simple countermeasure. The steps below address them one by one.",
+    },
+    {
+      heading: "Step 1: build one deadline register",
+      paragraphs: [
+        "Start with a single list of every recurring obligation for every client. Whether it lives in practice management software, a workflow tool or a shared spreadsheet matters less than the rule that there is only one list, and everyone works from it.",
+        "Think of the register in two parts. The first part describes the obligations: which client, which obligation, how often it recurs and who is responsible. The second part is the list of individual deadline items that each obligation creates, for example the payroll run for one client for one month.",
+      ],
+      bullets: [
+        "Client and obligation, for example \"Client A – monthly payroll\" or \"Client B – annual accounts\".",
+        "Official due date, with a note of where the date comes from.",
+        "Internal target date (see step 2).",
+        "Owner and backup owner, by name.",
+        "Records needed from the client, and the date you asked for them.",
+        "Status, using a short fixed list (see step 4).",
+        "Date completed or filed, and where the confirmation is stored.",
+      ],
+      closing:
+        "When you take on a new client, adding their obligations to the register should be part of onboarding, not something done later. When a client leaves, close their items on purpose, so nobody assumes someone else is still looking after them.",
+    },
+    {
+      heading: "Step 2: work to internal target dates",
+      paragraphs: [
+        "The official due date is the last possible moment, not the plan. Give every item an internal target date that leaves room for review, client approval and the unexpected. Then work backwards from that target to the date by which you need the client's records.",
+        "Official rules about when a deadline moves are not the same everywhere, which is another reason to keep a buffer. For example, the IRS explains in Publication 509 (Tax Calendars) that, generally, an act due on a Saturday, Sunday or legal holiday is on time if it is done on the next day that is not one of those days. UK guidance for employers says the Full Payment Submission to HMRC is sent on or before the employees' payday. Do not assume one rule applies to every obligation; check the official source for each one.",
+      ],
+      example: {
+        title: "Example — working back from a due date (dates invented for illustration)",
+        lines: [
+          "Official due date: 31 January.",
+          "Internal target: 10 days earlier = 21 January.",
+          "Records needed from the client: 14 days before the target = 7 January.",
+          "Request sent to the client: 15 December, with the 7 January date in the first line.",
+          "First reminder: 8 January. Second reminder, and the item goes to the partner: 12 January.",
+        ],
+      },
+      closing:
+        "Choose buffers that fit the work. A simple bookkeeping submission may need a few days; annual accounts with several review steps need more. What matters is that the buffers are written down and used the same way for every client.",
+      links: [
+        { label: "IRS Publication 509, Tax Calendars", href: "https://www.irs.gov/publications/p509" },
+        { label: "GOV.UK: Reporting to HMRC (FPS)", href: "https://www.gov.uk/running-payroll/reporting-to-hmrc" },
+      ],
+    },
+    {
+      heading: "Step 3: give every item an owner and a backup",
+      paragraphs: [
+        "An item without a named owner belongs to nobody. Assign each client's obligations to one person, and name a backup who knows where the files are and can take over at short notice. Holidays, illness and staff changes are the moments when deadlines are most often missed, so the backup is not optional.",
+        "Ownership also means the owner can see their own list of upcoming items, sorted by internal target date, without asking anyone. If people need to search several systems to find out what is due next week, the register is not doing its job.",
+      ],
+    },
+    {
+      heading: "Step 4: use a small set of statuses",
+      paragraphs: [
+        "A long list of statuses looks precise but is used inconsistently. Five are enough for most firms, as long as everyone uses them the same way:",
+      ],
+      steps: [
+        { title: "Not started", text: "Nothing has happened yet, and the request date has not been reached." },
+        { title: "Waiting on client", text: "You have asked for records or an approval and do not have them. Always record since when." },
+        { title: "In progress", text: "You have what you need and the work is being done." },
+        { title: "In review", text: "The work is done and waits for a second check or for the client's sign-off." },
+        { title: "Done", text: "Filed, submitted or delivered, with the date and the place where the confirmation is stored." },
+      ],
+      closing:
+        "\"Waiting on client\" is the most useful status in the list. It separates delays you control from delays you do not, and it tells you exactly whom to chase.",
+    },
+    {
+      heading: "Step 5: chase clients on a fixed schedule",
+      paragraphs: [
+        "Most late items are late because of missing records. Chasing works better when it follows a schedule that the client can see coming, instead of depending on how busy the owner is that week.",
+      ],
+      bullets: [
+        "Send the first request early, and put the date you need the records by in the first line, not at the end.",
+        "List exactly what is missing. \"Please send the December bank statement for the business account\" gets a faster answer than \"please send your records\".",
+        "Send reminders on fixed days before the records date, using the same wording for every client.",
+        "After the second reminder, raise it with the partner or relationship owner, who can contact the client directly.",
+        "Tell the client in writing what happens if the records arrive late, for example that the work may be filed close to the due date or that an extension may be needed, where one is possible.",
+      ],
+      closing:
+        "Keep a note of which clients are late again and again. A client who sends records late every month is a pricing and relationship conversation, not only a scheduling problem.",
+      links: [{ label: "Client churn warning signs", href: GUIDE_ROUTES.clientChurnWarningSigns }],
+    },
+    {
+      heading: "Step 6: review the whole register every week",
+      paragraphs: [
+        "A short weekly review stops problems from being discovered on the due date. Keep it to fifteen or twenty minutes and always look at the same things:",
+      ],
+      bullets: [
+        "Items whose internal target date has passed and that are not done.",
+        "Items waiting on the client for longer than your chasing schedule allows.",
+        "The number of items due in each of the next four weeks, by owner, so you can see where one person is overloaded.",
+        "New clients and new obligations that still need to be added to the register.",
+      ],
+      example: {
+        title: "Example — weekly summary for a firm with 120 clients (figures invented)",
+        lines: [
+          "Items with an internal target date this month: 96.",
+          "Done on or before the internal target: 81 of 96 = 84.4%.",
+          "In progress: 9. Waiting on client: 6, of which 4 have had two reminders and are now with the partner.",
+          "Check: 81 + 9 + 6 = 96.",
+          "Next week: 31 items due; 14 of them belong to one person, so 5 move to the backup owner.",
+        ],
+      },
+      closing:
+        "Measure against the internal target, not only the official due date. A firm that meets every official deadline but misses most internal targets is working on the edge, and one illness or one slow client away from a late filing.",
+    },
+    {
+      heading: "Keep clients and partners informed",
+      paragraphs: [
+        "Clients do not need to see your whole register, but they appreciate knowing what you need from them and when. A short regular update with three lines works well: what you have completed, what you are waiting for from them, and the next dates that matter.",
+        "Partners need a different view: which clients are behind, which are repeatedly late with records, and where the team is short of capacity. If this view has to be put together by hand before every partner meeting, it will be out of date by the time it is discussed.",
+      ],
+      links: [
+        { label: "Monthly client report outline", href: GUIDE_ROUTES.monthlyClientReportTemplate },
+        { label: "Automated client reporting guide", href: GUIDE_ROUTES.automatedClientReporting },
+      ],
+    },
+    {
+      heading: "Common mistakes",
+      bullets: [
+        "Copying last year's dates without checking them against this year's official calendar.",
+        "Tracking only government deadlines and forgetting the client's own dates, such as a bank's request for accounts or a board meeting.",
+        "Letting people keep private lists next to the shared register.",
+        "Marking an item done before the confirmation of filing or submission is saved.",
+        "Not reviewing the register after a client changes their year-end, payroll frequency or registration.",
+      ],
+    },
+  ],
+  productFit: {
+    heading: "Where Auroranexis fits",
+    paragraphs: [
+      "Auroranexis is client operations software for service businesses, including accounting, bookkeeping and payroll firms. It is not a deadline calendar or practice management tool, and it does not calculate or import official due dates; keep your deadline register in the system you use for that work. Auroranexis sits next to it as a client operations layer: a record of open issues and risks per client (for example, a client who keeps sending records late), response commitments per client tier, a portfolio dashboard that shows partners which clients need attention, scheduled client reports with PDF export, a client portal for sharing status and reports, and automation workflows with triggers and actions for operational follow-up.",
+      "Plans start at €179 per month for up to 25 clients. The Business plan, from €599 per month for up to 100 clients, adds SLA tracking per contract and risk and incident management; larger client books are covered by the Enterprise plan with custom limits. You can start a 7-day free trial of the Business plan without a credit card, and the first customers get launch pricing for 3 months.",
+    ],
+    links: [
+      { label: "Auroranexis for accounting and bookkeeping firms", href: INDUSTRY_ROUTES.accounting },
+      { label: "Automation workflows", href: FEATURE_ROUTES.automation },
+      { label: "Client portal", href: FEATURE_ROUTES.clientPortal },
+      { label: "Pricing", href: MARKETING_ROUTES.pricing },
+      { label: "Launch pricing", href: "/pricing#launch-pricing" },
+    ],
+  },
+  faq: [
+    {
+      question: "How do accounting firms keep track of client deadlines?",
+      answer:
+        "With one shared register of every recurring obligation per client, an internal target date before each official due date, a named owner and backup for every item, a fixed schedule for chasing missing records, and a short weekly review of overdue and upcoming items.",
+    },
+    {
+      question: "Can I track client deadlines in a spreadsheet?",
+      answer:
+        "Yes, for a small client book, as long as it is the only list, it has an owner, and it is reviewed every week. As the number of clients grows, recurring items, reminders and per-person views become hard to keep up to date by hand, which is when firms usually move to dedicated software.",
+    },
+    {
+      question: "How far before the due date should the internal target be?",
+      answer:
+        "Long enough for review, client approval and one unexpected delay. Simple recurring submissions may need a few days; annual work with several review steps usually needs more. Write the buffers down and use them the same way for every client.",
+    },
+    {
+      question: "What should we do about clients who always send records late?",
+      answer:
+        "Send requests earlier, list exactly what is missing, follow a fixed reminder schedule, and involve the partner after the second reminder. If the pattern continues, discuss the scope, the timetable or the fee with the client.",
+    },
+    {
+      question: "Where do I find the official due dates?",
+      answer:
+        "From the tax authority or regulator responsible for each obligation, for the current year. For example, the IRS publishes Publication 509, Tax Calendars, and GOV.UK explains when employers report payroll to HMRC. Check the source again when rules or a client's details change.",
+    },
+  ],
+};
+
 const mspClientReporting: GuideContent = {
   slug: "msp-client-reporting",
   path: GUIDE_ROUTES.mspClientReporting,
@@ -1417,6 +1619,7 @@ export const GUIDES: readonly GuideContent[] = [
   quarterlyBusinessReview,
   monthlyClientReportTemplate,
   mspClientReporting,
+  clientDeadlineTrackingAccounting,
 ];
 
 export const GUIDE_PAGES: Record<string, GuideContent> = Object.fromEntries(
