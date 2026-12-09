@@ -45,6 +45,7 @@ const GUIDE_SLUGS = new Set([
   "quarterly-business-review",
   "monthly-client-report-template",
   "msp-client-reporting",
+  "client-deadline-tracking-accounting",
 ]);
 
 const TEMPLATE_SLUGS = new Set([
