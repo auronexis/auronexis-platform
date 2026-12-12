@@ -64,7 +64,7 @@ describe("AgencyAnalytics alternative page", () => {
 
   it("has a public, indexable route with its own title", () => {
     assert.equal(page.path, "/alternatives/agencyanalytics");
-    assert.equal(PAGE_SEO[page.path]?.title, "AgencyAnalytics Alternatives & Pricing (2026)");
+    assert.equal(PAGE_SEO[page.path]?.title, "5 AgencyAnalytics Alternatives & Prices (2026)");
     assert.ok(PAGE_SEO[page.path].title.length + " | Auroranexis".length <= 60);
     assert.equal(isMarketingPublicPath(page.path), true);
     assert.match(readSource("src/app/(marketing)/alternatives/agencyanalytics/page.tsx"), /createPageMetadataForPath\(page\.path\)/);
