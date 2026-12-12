@@ -12,9 +12,27 @@ import { AGENCYANALYTICS_ALTERNATIVE as page } from "@/lib/seo/comparison-conten
 import { JsonLdScript, breadcrumbJsonLd, faqJsonLd } from "@/lib/marketing/seo";
 import { cn } from "@/lib/utils/cn";
 import { focusRing } from "@/lib/ui/tokens";
+import { resolveCanonicalBaseUrl } from "@/lib/company/company-seo";
 import type { ComparisonRow } from "@/lib/seo/comparison-content";
 
 export const metadata: Metadata = createPageMetadataForPath(page.path);
+
+/** ItemList of the alternatives shown on the page, in the same order as the visible list. */
+function alternativesItemListJsonLd() {
+  const base = resolveCanonicalBaseUrl();
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: page.otherAlternatives.heading,
+    numberOfItems: page.otherAlternatives.items.length,
+    itemListElement: page.otherAlternatives.items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      url: new URL(item.href, base).toString(),
+    })),
+  };
+}
 
 function ComparisonTable({
   rows,
@@ -121,6 +139,7 @@ export default function AgencyAnalyticsAlternativePage() {
             { name: page.title, path: page.path },
           ]),
           faqJsonLd(page.faq),
+          alternativesItemListJsonLd(),
         ]}
       />
 
@@ -141,6 +160,56 @@ export default function AgencyAnalyticsAlternativePage() {
         <p className="mt-3 max-w-3xl text-xs text-primary-foreground/65">
           Facts checked on {page.checkedOn}. Sources are listed at the end of
           the page.
+        </p>
+      </MarketingSection>
+
+      <MarketingSection
+        title={page.otherAlternatives.heading}
+        className="border-t border-white/10"
+      >
+        <p className="max-w-3xl text-sm leading-relaxed text-primary-foreground/80">
+          {page.otherAlternatives.intro}
+        </p>
+        <ol className="mt-4 grid gap-3 md:grid-cols-2">
+          {page.otherAlternatives.items.map((item, index) => (
+            <li
+              key={item.name}
+              className="rounded-xl border border-white/10 p-4 text-sm"
+            >
+              <h3 className="font-semibold text-white">
+                {index + 1}. {item.name}
+              </h3>
+              <p className="mt-2 text-primary-foreground/80">
+                <span className="font-medium text-primary-foreground">Best for: </span>
+                {item.bestFor}
+              </p>
+              <p className="mt-1 text-primary-foreground/80">
+                <span className="font-medium text-primary-foreground">Pricing: </span>
+                {item.pricing}
+              </p>
+              {item.href.startsWith("http") ? (
+                <a
+                  href={item.href}
+                  rel="nofollow noopener noreferrer"
+                  target="_blank"
+                  className={cn(linkClass, "mt-2 inline-block text-xs")}
+                >
+                  {item.name} pricing page
+                </a>
+              ) : (
+                <Link
+                  href={item.href}
+                  className={cn(linkClass, "mt-2 inline-block text-xs")}
+                >
+                  Auroranexis pricing
+                </Link>
+              )}
+            </li>
+          ))}
+        </ol>
+        <p className="mt-3 max-w-3xl text-xs text-primary-foreground/65">
+          Checked on {page.otherAlternatives.checkedOn}. Entry prices only; check
+          each vendor for current terms.
         </p>
       </MarketingSection>
 
@@ -186,54 +255,6 @@ export default function AgencyAnalyticsAlternativePage() {
           rows={page.costExample.rows}
           caption={page.costExample.note}
         />
-      </MarketingSection>
-
-      <MarketingSection
-        title={page.otherAlternatives.heading}
-        className="border-t border-white/10"
-      >
-        <p className="max-w-3xl text-sm leading-relaxed text-primary-foreground/80">
-          {page.otherAlternatives.intro}
-        </p>
-        <ul className="mt-4 grid gap-3 md:grid-cols-2">
-          {page.otherAlternatives.items.map((item) => (
-            <li
-              key={item.name}
-              className="rounded-xl border border-white/10 p-4 text-sm"
-            >
-              <h3 className="font-semibold text-white">{item.name}</h3>
-              <p className="mt-2 text-primary-foreground/80">
-                <span className="font-medium text-primary-foreground">Best for: </span>
-                {item.bestFor}
-              </p>
-              <p className="mt-1 text-primary-foreground/80">
-                <span className="font-medium text-primary-foreground">Pricing: </span>
-                {item.pricing}
-              </p>
-              {item.href.startsWith("http") ? (
-                <a
-                  href={item.href}
-                  rel="nofollow noopener noreferrer"
-                  target="_blank"
-                  className={cn(linkClass, "mt-2 inline-block text-xs")}
-                >
-                  {item.name} pricing page
-                </a>
-              ) : (
-                <Link
-                  href={item.href}
-                  className={cn(linkClass, "mt-2 inline-block text-xs")}
-                >
-                  Auroranexis pricing
-                </Link>
-              )}
-            </li>
-          ))}
-        </ul>
-        <p className="mt-3 max-w-3xl text-xs text-primary-foreground/65">
-          Checked on {page.otherAlternatives.checkedOn}. Entry prices only; check
-          each vendor for current terms.
-        </p>
       </MarketingSection>
 
       <MarketingSection

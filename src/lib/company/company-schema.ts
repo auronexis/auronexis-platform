@@ -109,6 +109,9 @@ export function organizationJsonLd() {
     sameAs: [
       "https://www.tiktok.com/@auroranexis.ai.au",
       "https://www.instagram.com/auroranexis.ai.solutions/",
+      // Independent software directories with a claimed Auroranexis profile.
+      "https://www.g2.com/products/auroranexis/reviews",
+      "https://www.saashub.com/auroranexis",
     ],
     email: COMPANY_CONTACT.supportEmail,
     telephone: COMPANY_CONTACT.phone,

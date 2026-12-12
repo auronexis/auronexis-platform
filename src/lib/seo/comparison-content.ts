@@ -51,21 +51,21 @@ export type ComparisonPageContent = {
  * own pricing page. Change it only together with the facts, and keep the page's entry in
  * content-dates.ts on the same day (a test enforces this).
  */
-export const AGENCYANALYTICS_FACTS_CHECKED_ON = "7 December 2026";
+export const AGENCYANALYTICS_FACTS_CHECKED_ON = "12 December 2026";
 const CHECKED = AGENCYANALYTICS_FACTS_CHECKED_ON;
 
 export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
   path: MARKETING_ROUTES.agencyAnalyticsAlternative,
   competitorName: "AgencyAnalytics",
   checkedOn: CHECKED,
-  title: "AgencyAnalytics alternatives and pricing: a fair comparison",
-  seoTitle: "AgencyAnalytics Alternatives & Pricing (2026)",
+  title: "5 AgencyAnalytics alternatives in 2026, compared by price",
+  seoTitle: "5 AgencyAnalytics Alternatives & Prices (2026)",
   description:
-    "AgencyAnalytics is built for marketing reports. Auroranexis is built for running client accounts: health scores, SLAs, incidents, risks and client reports in one workspace. Here is an honest comparison, including when AgencyAnalytics is the better choice.",
+    "Swydo, DashThis, Databox, Whatagraph and Auroranexis: what each AgencyAnalytics alternative is for, what it costs, and when AgencyAnalytics itself is the better choice. Every price is taken from the vendor's own pricing page and dated.",
   metaDescription:
-    "AgencyAnalytics pricing in 2026, the main alternatives by need (Swydo, DashThis, Databox, Whatagraph, Auroranexis) and a fair, dated comparison.",
+    "5 AgencyAnalytics alternatives and competitors (Swydo, DashThis, Databox, Whatagraph, Auroranexis) with prices from each vendor, plus AgencyAnalytics pricing.",
   intro:
-    "Agencies usually search for an AgencyAnalytics alternative for one of two reasons: the per-client price adds up as the client list grows, or they need more than marketing dashboards — a way to see which clients are at risk, whether service levels are met and what was delivered. The two products overlap only partly. This page compares them on published facts so you can decide which one fits your work.",
+    "Agencies usually search for an AgencyAnalytics alternative for one of two reasons: the per-client price adds up as the client list grows, or they need more than marketing dashboards — a way to see which clients are at risk, whether service levels are met and what was delivered. Below are five alternatives with their published prices, followed by AgencyAnalytics pricing and a closer comparison with Auroranexis, so you can decide which one fits your work.",
   rows: [
     {
       criterion: "Main focus",
@@ -160,7 +160,7 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     "You prefer a longer trial (14 days) or a money-back guarantee",
   ],
   chooseAuroranexis: [
-    "You deliver ongoing services — managed IT, accounting, facility, recruitment, BPO or agency retainers — and need to see which clients are at risk",
+    "You run an agency, an MSP or IT service provider, or a recruitment firm with ongoing client accounts and need to see which clients are at risk",
     "You promise response or resolution times and need to prove them per client",
     "You want incidents, risks, reports and the client portal for each account in one place",
     "You want one price for the workspace instead of a price per client",
@@ -235,10 +235,10 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     sourceHref: "https://agencyanalytics.com/pricing",
   },
   otherAlternatives: {
-    heading: "Other AgencyAnalytics alternatives, by need",
+    heading: "5 AgencyAnalytics alternatives and competitors, by need",
     checkedOn: CHECKED,
     intro:
-      "Most AgencyAnalytics alternatives are marketing reporting tools. Pick by what you need to show clients. Prices are the entry prices on each vendor's own pricing page on the date shown.",
+      "Four of these are marketing reporting tools, like AgencyAnalytics itself; the fifth, Auroranexis, covers client operations instead of marketing data. Pick by what you need to show clients and how you want to be billed: per client, per data source, per dashboard, per account pack or per workspace. Prices are the entry prices on each vendor's own pricing page on the date shown.",
     items: [
       {
         name: "Swydo",
