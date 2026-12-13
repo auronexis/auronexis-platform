@@ -41,12 +41,11 @@ test("automation-agencies does not claim to demonstrate or prove ROI without an 
     /Executive reports summarizing automation performance and operational value evidence/,
   );
 
+  // The homepage use-case cards now cover the core segments only (no automation-agency card);
+  // whatever the marketing copy says, it must never promise ROI.
   const marketing = readSource("src/lib/marketing/content.ts");
   assert.doesNotMatch(marketing, /Show automation ROI/);
-  assert.match(
-    marketing,
-    /Support ROI discussions with operational performance evidence, workflow reliability/,
-  );
+  assert.doesNotMatch(marketing, /prove ROI|calculate ROI|guarantee ROI/i);
 });
 
 test("monitoring docs keep optional auto-incident creation and scope the Manual example", () => {
