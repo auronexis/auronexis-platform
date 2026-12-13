@@ -151,25 +151,24 @@ export const FEATURES: readonly MarketingFeature[] = [
 
 export const USE_CASES = [
   {
-    title: "MSPs",
-    description: "Monitor multi-client operations, track and report SLA performance, and standardize reporting.",
+    title: "Marketing & digital agencies",
+    description: "Show retainer clients the value of your work with a monthly report drafted from your data, and see which accounts are cooling off.",
+    href: "/use-cases/marketing-agencies",
+  },
+  {
+    title: "MSPs & IT service providers",
+    description: "Keep incident records per contract, and track and report SLA performance (response and resolution times) for every client.",
     href: "/use-cases/msps",
   },
   {
-    title: "IT Agencies",
-    description: "Deliver client dashboards, incident transparency, and recurring value reports.",
-    href: "/use-cases/it-service-providers",
+    title: "Web & software agencies",
+    description: "Keep maintenance and support contracts in view: incidents, risks, response times, and the next client update.",
+    href: "/use-cases/software-agencies",
   },
   {
-    title: "Consultancies",
-    description: "Package operational insights for retainers and transformation programs.",
-    href: "/use-cases/consultancies",
-  },
-  {
-    title: "Automation Firms",
-    description:
-      "Support ROI discussions with operational performance evidence, workflow reliability, and client health in one command center.",
-    href: "/use-cases/automation-agencies",
+    title: "Recruitment & staffing firms",
+    description: "See the status of every hiring client at a glance and send each one a regular update. A tool for your team, not an outsourcing service.",
+    href: "/industries/recruitment",
   },
 ] as const;
 
@@ -255,7 +254,7 @@ export const COMPLIANCE_READINESS = [
 export const FAQ_ITEMS = [
   {
     question: "Who is Auroranexis for?",
-    answer: `${COMPANY_NAME} is built for service businesses that look after many clients at once: agencies, accounting and payroll firms, MSPs and IT providers, facility and property managers, recruiters and outsourcing providers.`,
+    answer: `${COMPANY_NAME} is built for service businesses that look after many clients at once: marketing and digital agencies, MSPs and IT service providers, and recruitment and staffing firms. It is software your own team uses, not an outsourcing service.`,
   },
   {
     question: "Is there launch pricing?",

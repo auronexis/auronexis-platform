@@ -68,7 +68,7 @@ export default async function MarketingHomePage() {
         withBanner
         eyebrow="Operations Command Center"
         title="Client operations software for service businesses"
-        description="Know which clients need attention, document every service commitment, and report with confidence. Health scores, SLA tracking, incident records, and automated client reporting in one workspace — for agencies, MSPs, accounting firms, facility and property managers, recruitment firms, and outsourcing providers."
+        description="Know which clients need attention, document every service commitment, and report with confidence. Health scores, SLA tracking, incident records, and automated client reporting in one workspace — for marketing and digital agencies, MSPs and IT service providers, and recruitment and staffing firms."
         primaryHref="/signup"
         primaryLabel="Get started"
         secondaryHref={MARKETING_ROUTES.pricing}
@@ -86,7 +86,7 @@ export default async function MarketingHomePage() {
       </p>
 
       <MarketingPace tone="muted">
-        <MarketingSection eyebrow="Proof" title="Operations at portfolio scale">
+        <MarketingSection eyebrow="At a glance" title="Operations at portfolio scale">
           <MarketingStats stats={MARKETING_STATS} />
         </MarketingSection>
       </MarketingPace>
@@ -121,7 +121,7 @@ export default async function MarketingHomePage() {
           <article className="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
             <h3 className="text-sm font-semibold text-white">Who it is for</h3>
             <p className="mt-2 text-sm leading-relaxed text-primary-foreground/75">
-              Agencies, MSPs, accounting and bookkeeping firms, facility and property managers, recruitment agencies, and outsourcing providers — any service business delivering recurring work across a client portfolio.
+              Marketing and digital agencies, MSPs and IT service providers, and recruitment and staffing firms — teams that look after many ongoing client accounts at once.
             </p>
           </article>
         </div>
@@ -167,33 +167,23 @@ export default async function MarketingHomePage() {
             </Link>
           </li>
           <li>
+            <Link href="/use-cases/marketing-agencies" className={cn("font-medium text-primary hover:underline", focusRing, "rounded")}>
+              Client reporting and account health for marketing agencies
+            </Link>
+          </li>
+          <li>
             <Link href="/industries/marketing" className={cn("font-medium text-primary hover:underline", focusRing, "rounded")}>
               Client operations for marketing agencies
             </Link>
           </li>
           <li>
-            <Link href="/industries/accounting" className={cn("font-medium text-primary hover:underline", focusRing, "rounded")}>
-              Client operations for accounting and bookkeeping firms
-            </Link>
-          </li>
-          <li>
-            <Link href="/industries/facility-services" className={cn("font-medium text-primary hover:underline", focusRing, "rounded")}>
-              SLA tracking for facility and security services
-            </Link>
-          </li>
-          <li>
-            <Link href="/industries/property-management" className={cn("font-medium text-primary hover:underline", focusRing, "rounded")}>
-              Owner reporting for property management
+            <Link href="/use-cases/software-agencies" className={cn("font-medium text-primary hover:underline", focusRing, "rounded")}>
+              Client operations for web and software agencies
             </Link>
           </li>
           <li>
             <Link href="/industries/recruitment" className={cn("font-medium text-primary hover:underline", focusRing, "rounded")}>
               Account health for recruitment agencies
-            </Link>
-          </li>
-          <li>
-            <Link href="/industries/outsourcing" className={cn("font-medium text-primary hover:underline", focusRing, "rounded")}>
-              SLA operations for outsourcing and BPO providers
             </Link>
           </li>
           <li>
@@ -219,7 +209,7 @@ export default async function MarketingHomePage() {
         <MarketingSection
           eyebrow="Use Cases"
           title="Designed for service providers"
-          description="From agencies and MSPs to accounting, facility, and outsourcing firms — standardize delivery and document operational outcomes."
+          description="For marketing agencies, MSPs and IT service providers, web and software agencies, and recruitment firms — standardize delivery and document operational outcomes."
         >
           <MarketingCardGrid items={USE_CASES} />
         </MarketingSection>

@@ -210,7 +210,7 @@ export function softwareApplicationJsonLd() {
     },
     audience: {
       "@type": "BusinessAudience",
-      audienceType: "Service businesses with recurring clients: agencies, MSPs, accounting firms, facility and property managers, recruitment firms, and outsourcing providers",
+      audienceType: "Service businesses with recurring clients: marketing and digital agencies, MSPs and IT service providers, and recruitment and staffing firms",
     },
   };
 }

@@ -161,7 +161,20 @@ function initGa4(): void {
   captureGa4Pageview();
 }
 
+/**
+ * Automated browsers (headless Chrome, Playwright, Selenium, link scanners that drive a real browser)
+ * set navigator.webdriver. Their visits are not people, so they are left out of every analytics tool.
+ */
+function isAutomatedBrowser(): boolean {
+  try {
+    return typeof navigator !== "undefined" && navigator.webdriver === true;
+  } catch {
+    return false;
+  }
+}
+
 function loadConfiguredAnalytics(): void {
+  if (isAutomatedBrowser()) return;
   registerSinksOnce();
   initPostHog();
   initGa4();
