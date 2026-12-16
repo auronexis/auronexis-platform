@@ -1610,6 +1610,240 @@ const mspClientReporting: GuideContent = {
   ],
 };
 
+const facilityServicesSlaReporting: GuideContent = {
+  slug: "facility-services-sla-reporting",
+  path: GUIDE_ROUTES.facilityServicesSlaReporting,
+  title: "Facility management SLA reporting: how to prove your performance",
+  seoTitle: "Facility Management SLA Reporting Guide",
+  description:
+    "How cleaning and facility contractors prove SLA performance: what to measure, which records to keep, how to calculate results per site, and an example.",
+  summary:
+    "What cleaning and facility contractors should measure, which evidence holds up at a contract review, and a one-page monthly report with worked numbers.",
+  published: "2026-12-16",
+  updated: "2026-12-16",
+  readingMinutes: 11,
+  intro: [
+    "Cleaning and facility work is mostly invisible when it goes well. The floors are clean in the morning, the bins are empty, the lights work, and nobody thinks about it. What the client does remember is the one washroom that was missed before an important visit. At the contract review, that memory competes with months of good work that nobody wrote down.",
+    "Service level reporting closes this gap. It shows, with records instead of opinions, what was agreed, what was delivered, what was missed and what you did about it. This guide is written for the contractor, not the client: cleaning companies, facility management providers, maintenance firms and security companies that serve several sites and want to prove their performance every month.",
+    "It covers which measures suit site-based services, what evidence to keep, how to calculate the results fairly, how to handle disputed items, and what a one-page monthly report can look like.",
+  ],
+  sections: [
+    {
+      heading: "Why site-based services are harder to prove",
+      paragraphs: [
+        "An IT provider has a ticket system that records most of the work by itself. A cleaning or facility contractor works in someone else's building, often at night, with teams spread over many sites. The proof has to be created on purpose.",
+      ],
+      bullets: [
+        "Much of the work is routine. Nobody raises a request for it, so nothing is recorded unless you plan for it.",
+        "Complaints arrive by phone, by email, through the reception desk or in a conversation with a supervisor, and many are never logged.",
+        "Quality is partly a matter of opinion. \"Not clean\" can mean different things to two people looking at the same floor.",
+        "Results differ by site, but the client's head office sees one contract and one invoice.",
+        "Some problems are caused by the building or the client, such as locked rooms, events or broken equipment.",
+      ],
+      closing:
+        "A useful report deals with all five points: it records routine work, captures every complaint in one place, defines quality, shows each site, and separates what you control from what you do not.",
+    },
+    {
+      heading: "Start with the contract, not with the data",
+      paragraphs: [
+        "Before you choose any measure, read the service specification and list every promise that can be checked. Many contracts mix clear targets, such as \"respond to spills within 30 minutes\", with vague ones, such as \"maintain a high standard of cleanliness\". Clear targets can go straight into your report. Vague ones need a written definition that both sides accept.",
+        "For each promise, write down four things and ask the client to confirm them in writing:",
+      ],
+      bullets: [
+        "What is measured, in one sentence that a new supervisor would understand.",
+        "The target, and the period it applies to.",
+        "Where the evidence comes from, for example an attendance record, an inspection form or a request log.",
+        "What does not count, for example visits cancelled by the client or rooms that were locked.",
+      ],
+      closing:
+        "Do this at the start of a contract if you can. If the contract is already running, the next review meeting is a good moment. Agreeing on definitions is much easier before there is a disagreement about a result.",
+      links: [{ label: "SLA policy template", href: TEMPLATE_ROUTES.slaPolicy }],
+    },
+    {
+      heading: "Five measures that suit cleaning and facility contracts",
+      paragraphs: [
+        "You do not need twenty indicators. These five cover most contracts. Use only the ones that match a promise you have made.",
+      ],
+      steps: [
+        { title: "1. Visits delivered", text: "Scheduled visits that took place in the agreed time window, divided by all scheduled visits. Count a visit that was made up later as missed, and add a note that it was made up." },
+        { title: "2. Inspection result", text: "Checks passed, divided by all checks made, using the same checklist every time. Each check is a simple pass or fail against a written standard." },
+        { title: "3. Response time", text: "Requests and complaints that were answered or attended within the agreed time, divided by all requests with a response target." },
+        { title: "4. Resolution time", text: "Requests and complaints that were solved within the agreed time. Report it separately from response, because a fast reply does not mean the problem is fixed." },
+        { title: "5. Periodic work", text: "Planned tasks that do not happen at every visit, such as window cleaning, floor treatment or planned maintenance: completed on time, divided by all tasks due." },
+      ],
+      closing:
+        "The general guide to SLA reporting explains response, resolution and attainment in more detail. The measures above add the parts that matter for work on site.",
+      links: [{ label: "SLA reporting guide", href: GUIDE_ROUTES.slaReporting }],
+    },
+    {
+      heading: "Collect evidence that holds up",
+      paragraphs: [
+        "A percentage is only as good as the record behind it. When a client questions a number, you should be able to show the entry it came from within a few minutes. Evidence is strongest when it is created at the time of the work, not rebuilt at the end of the month.",
+      ],
+      bullets: [
+        "Visits: a start and end record per site, from your time recording system or a signed log sheet.",
+        "Inspections: date, site, area, inspector, result per check, and a photo of each failed check.",
+        "Requests and complaints: who reported it, when, through which channel, when someone responded, when it was solved, and what was done.",
+        "Periodic work: the planned date, the completion date and the name of the person who confirmed it.",
+        "Exceptions: anything that prevented the work, recorded on the same day, with the name of the person you told.",
+      ],
+      closing:
+        "Keep people's privacy in mind. Photos should show the area, not staff or visitors, and records about individual workers do not belong in a client report. Before you introduce location tracking or similar tools for employees, check the data protection and employment rules that apply to you.",
+    },
+    {
+      heading: "Make inspections comparable",
+      paragraphs: [
+        "Inspections are the part clients question most, because they seem subjective. Three habits make them credible.",
+        "First, describe what a pass looks like. \"Washroom clean\" is an opinion. \"Soap and paper filled, no visible marks on mirrors, floor dry and free of litter\" can be checked by anyone. Second, choose the areas before the visit, so that nobody can say you only inspected the good ones. Rotate through all areas over the quarter. Third, invite the client to join an inspection from time to time, for example once a quarter, and compare the two results. If they differ, fix the definition, not just the score.",
+        "Always show the number of checks next to the percentage. A result of 100% from ten checks says much less than 94% from two hundred.",
+      ],
+    },
+    {
+      heading: "Agree when the clock runs",
+      paragraphs: [
+        "Response times cause arguments when the contract does not say which hours count. Write down the service hours, the time zone, and whether urgent requests are handled outside those hours.",
+      ],
+      example: {
+        title: "Example — the same request, two ways to count",
+        lines: [
+          "Response target: 2 hours. Service hours: Monday to Friday, 8:00 to 17:00.",
+          "A request arrives on Friday at 16:40.",
+          "Counted in service hours: 20 minutes on Friday, the remaining 1 hour 40 minutes on Monday. Due Monday at 9:40.",
+          "Counted around the clock: due on Friday at 18:40.",
+        ],
+      },
+      closing:
+        "Neither way is wrong, but only one of them is in your contract. Use that one in every report, and name it in a footnote.",
+      links: [{ label: "SLA & uptime calculator", href: MARKETING_ROUTES.slaCalculator }],
+    },
+    {
+      heading: "Report per site, then for the whole contract",
+      paragraphs: [
+        "An overall figure is useful for the client's head office, but it can hide a site that is failing. Always show the total and the sites behind it. The example below is invented and shows why.",
+      ],
+      example: {
+        title: "Example — one month, one client, four sites (figures invented)",
+        lines: [
+          "Visits delivered: Site A 22 of 22, Site B 22 of 22, Site C 20 of 22, Site D 22 of 22. Total 86 of 88 = 97.7%.",
+          "Inspection checks passed: Site A 48 of 50, Site B 49 of 50, Site C 42 of 50, Site D 49 of 50. Total 188 of 200 = 94.0%.",
+          "Site C alone: visits 20 of 22 = 90.9%, inspection checks 42 of 50 = 84.0%.",
+        ],
+      },
+      closing:
+        "The totals look healthy, while Site C clearly needs attention. If you point this out first, together with a plan, you look in control. If the site manager at Site C tells head office first, the healthy total looks like an attempt to hide something. To get the total, add up the visits and checks from all sites, as in the example. Do not average the percentages of the sites, because a small site would then count as much as a large one.",
+    },
+    {
+      heading: "Be careful with a single overall score",
+      paragraphs: [
+        "Some contracts combine several measures into one weighted score, sometimes linked to a payment deduction or a bonus. If yours does, report the score exactly as the contract defines it, and show the parts as well. With invented weights of 40% for visits, 40% for inspections and 20% for response, results of 97.7%, 94.0% and 91.7% give a score of 95.0%. That single number does not tell the client that the response target of 95% was missed.",
+        "If your contract does not require a combined score, you are usually better off without one.",
+      ],
+    },
+    {
+      heading: "Example: a one-page monthly report",
+      paragraphs: [
+        "This example continues the invented month above. It opens with the overall result, states the missed target openly, and ends with decisions the client has to make.",
+      ],
+      example: {
+        title: "Example — monthly service report for a client with four sites (figures invented)",
+        lines: [
+          "Overall: three of four targets met. Response time was below target, and Site C needs attention.",
+          "Visits delivered: 86 of 88 = 97.7% (target 97%). Both missed visits were at Site C, on two days when a team member was ill. Both were made up the next day.",
+          "Inspections: 188 of 200 checks passed = 94.0% (target 90%). 8 of the 12 failed checks were at Site C, mostly in the washrooms.",
+          "Response within 2 service hours: 11 of 12 requests = 91.7% (target 95%, missed). One request was sent to a supervisor who was on holiday. Requests now go to a shared address with a named deputy.",
+          "Periodic work: 10 of 10 planned tasks completed on time = 100% (target 100%).",
+          "Plan for Site C: a second trained person as cover, and an extra inspection in each of the next four weeks.",
+          "Decisions for you: please confirm the closing days over the holidays, and whether the new meeting rooms at Site B should be added to the cleaning plan.",
+        ],
+      },
+      closing:
+        "Keep inspection forms, photos and the request list as an appendix or share them separately. The first page is for the person who decides about the contract.",
+      links: [
+        { label: "Monthly client report outline", href: GUIDE_ROUTES.monthlyClientReportTemplate },
+        { label: "Automated client reporting guide", href: GUIDE_ROUTES.automatedClientReporting },
+      ],
+    },
+    {
+      heading: "Handle exceptions and disputes openly",
+      paragraphs: [
+        "Not every miss is your fault, but a report full of excuses convinces nobody. A simple rule works well: show the result with everything included, then show which items you believe should not count, and why. Let the client agree or disagree before you remove anything from the calculation.",
+      ],
+      bullets: [
+        "Record the reason on the day it happens, not when the report is due.",
+        "Only exclude what the agreed definition allows, such as a visit the client cancelled.",
+        "Mark disputed items as \"under discussion\" and settle them before the next report.",
+        "Use the same rule when an exception would work in the client's favour.",
+      ],
+      closing:
+        "If the contract includes service credits or deductions, calculate them as agreed and show them yourself. If the client has to find them, the rest of your report loses credibility.",
+    },
+    {
+      heading: "A monthly routine that works across many sites",
+      steps: [
+        { title: "Every day: log it once", text: "Every request, complaint and exception goes into one log, whichever channel it came through. Supervisors need a way to do this in under a minute." },
+        { title: "Every week: look at the weak spots", text: "Review missed visits, failed checks and open requests per site. Act on them now, instead of explaining them at the end of the month." },
+        { title: "First working days of the month: check the numbers", text: "Close the previous month, recalculate every percentage, and compare the totals with the sum of the sites." },
+        { title: "Before sending: write the summary", text: "The contract manager writes the first lines, the explanation for every missed target and the decisions needed." },
+        { title: "Every quarter: review the pattern", text: "Compare three months per site with the client, and check whether targets, areas and service hours still fit the contract." },
+      ],
+      links: [{ label: "How to run a quarterly business review", href: GUIDE_ROUTES.quarterlyBusinessReview }],
+    },
+    {
+      heading: "Common mistakes",
+      bullets: [
+        "Reporting only complaints. A month without complaints then looks like a month without work.",
+        "Changing the checklist or a definition without telling the client, so that months can no longer be compared.",
+        "Showing one total and waiting for the client to discover the weak site.",
+        "Counting a visit that was made up later as delivered on time.",
+        "Collecting hundreds of photos that nobody can match to a date, a site and a check.",
+        "Preparing evidence only in the weeks before the contract renewal.",
+      ],
+      links: [{ label: "Client churn warning signs", href: GUIDE_ROUTES.clientChurnWarningSigns }],
+    },
+  ],
+  productFit: {
+    heading: "Where Auroranexis fits",
+    paragraphs: [
+      "Auroranexis is client operations software for service businesses, including facility management, cleaning, maintenance and security providers. It does not replace your field service or workforce app: scheduling, time recording and inspection checklists stay in the tools you use for them. Auroranexis adds the layer per client. You set response and resolution targets per client and service tier, record incidents and risks with their history, see all contracts on one dashboard, and share scheduled reports with PDF export through a client portal. SLA tracking in Auroranexis covers response and resolution times; visit and inspection results come from your own records.",
+      "SLA tracking and the risk and incident modules are part of the Business plan, at €599 per month for up to 100 clients, and the Enterprise plan. The Professional plan, at €179 per month for up to 25 clients, includes the client portal and reporting but not SLA tracking. You can try the Business plan free for 7 days with up to 10 clients and without a credit card, and the first customers get launch pricing for 3 months.",
+    ],
+    links: [
+      { label: "Auroranexis for facility services", href: INDUSTRY_ROUTES.facilityServices },
+      { label: "SLA tracking", href: SOLUTION_ROUTES.slaManagement },
+      { label: "Incident records", href: FEATURE_ROUTES.incidents },
+      { label: "Pricing", href: MARKETING_ROUTES.pricing },
+      { label: "Launch pricing", href: "/pricing#launch-pricing" },
+    ],
+  },
+  faq: [
+    {
+      question: "What should a facility management SLA report include?",
+      answer:
+        "The result for each agreed target, the figures behind it, a breakdown per site, an explanation for every missed target, the corrective action, and any decision the client has to make. Inspection forms, photos and request lists belong in an appendix.",
+    },
+    {
+      question: "How do you measure the quality of cleaning?",
+      answer:
+        "With regular inspections against a written checklist in which every check is a pass or a fail. Divide the checks passed by all checks made, show the number of checks next to the percentage, and invite the client to join an inspection from time to time.",
+    },
+    {
+      question: "How often should a cleaning contractor report to clients?",
+      answer:
+        "Monthly works for most recurring contracts, with a quarterly review of trends per site. Serious problems should be communicated when they happen, not first in the monthly report.",
+    },
+    {
+      question: "Does a missed visit count if it was made up the next day?",
+      answer:
+        "It should normally count as missed, because it did not take place in the agreed time window, with a note that it was made up. If your contract defines this differently, follow the contract and use the same rule every month.",
+    },
+    {
+      question: "Can I do SLA reporting for cleaning contracts in a spreadsheet?",
+      answer:
+        "Yes, for a few sites, as long as requests, visits and inspections are recorded at the time and one person owns the file. With many sites and clients, collecting records and calculating results by hand every month takes more and more time and leads to errors, and dedicated software starts to make sense.",
+    },
+  ],
+};
+
 export const GUIDES: readonly GuideContent[] = [
   automatedClientReporting,
   clientProfitabilityAnalysis,
@@ -1620,6 +1854,7 @@ export const GUIDES: readonly GuideContent[] = [
   monthlyClientReportTemplate,
   mspClientReporting,
   clientDeadlineTrackingAccounting,
+  facilityServicesSlaReporting,
 ];
 
 export const GUIDE_PAGES: Record<string, GuideContent> = Object.fromEntries(
