@@ -44,7 +44,6 @@ when that data is available. Move a topic to "Published" when its PR is opened.
 
 | # | Slug | Working title | Target searches |
 |---|---|---|---|
-| 7 | facility-services-sla-reporting | Proving SLA performance on cleaning and facility contracts | facility management SLA reporting |
 | 8 | agency-retainer-reporting | How agencies show retainer value every month | retainer client reporting, agency client retention |
 | 9 | client-incident-report | How to report an incident to a client | incident report to client, client incident communication |
 | 10 | property-management-owner-reporting | Owner and board reporting for property managers | property management owner report |
@@ -64,3 +63,4 @@ when that data is available. Move a topic to "Published" when its PR is opened.
 | 2026-11-18 | monthly-client-report-template |
 | 2026-11-25 | msp-client-reporting |
 | 2026-12-09 | client-deadline-tracking-accounting |
+| 2026-12-16 | facility-services-sla-reporting |
