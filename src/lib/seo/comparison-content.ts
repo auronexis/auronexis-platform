@@ -51,21 +51,21 @@ export type ComparisonPageContent = {
  * own pricing page. Change it only together with the facts, and keep the page's entry in
  * content-dates.ts on the same day (a test enforces this).
  */
-export const AGENCYANALYTICS_FACTS_CHECKED_ON = "12 December 2026";
+export const AGENCYANALYTICS_FACTS_CHECKED_ON = "17 December 2026";
 const CHECKED = AGENCYANALYTICS_FACTS_CHECKED_ON;
 
 export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
   path: MARKETING_ROUTES.agencyAnalyticsAlternative,
   competitorName: "AgencyAnalytics",
   checkedOn: CHECKED,
-  title: "5 AgencyAnalytics alternatives in 2026, compared by price",
-  seoTitle: "5 AgencyAnalytics Alternatives & Prices (2026)",
+  title: "10 AgencyAnalytics alternatives in 2026, compared by price",
+  seoTitle: "10 AgencyAnalytics Alternatives & Prices 2026",
   description:
-    "Swydo, DashThis, Databox, Whatagraph and Auroranexis: what each AgencyAnalytics alternative is for, what it costs, and when AgencyAnalytics itself is the better choice. Every price is taken from the vendor's own pricing page and dated.",
+    "Swydo, DashThis, Databox, Whatagraph, Klipfolio, Porter Metrics, Supermetrics, ReportGarden, Google Data Studio and Auroranexis: what each AgencyAnalytics alternative is for, what it costs, and when AgencyAnalytics itself is the better choice. Every price is taken from the vendor's own pricing page and dated.",
   metaDescription:
-    "5 AgencyAnalytics alternatives and competitors (Swydo, DashThis, Databox, Whatagraph, Auroranexis) with prices from each vendor, plus AgencyAnalytics pricing.",
+    "10 AgencyAnalytics alternatives with prices from each vendor: Swydo, DashThis, Databox, Klipfolio, Porter Metrics, free options and more. Checked December 2026.",
   intro:
-    "Agencies usually search for an AgencyAnalytics alternative for one of two reasons: the per-client price adds up as the client list grows, or they need more than marketing dashboards — a way to see which clients are at risk, whether service levels are met and what was delivered. Below are five alternatives with their published prices, followed by AgencyAnalytics pricing and a closer comparison with Auroranexis, so you can decide which one fits your work.",
+    "Agencies usually search for an AgencyAnalytics alternative for one of two reasons: the per-client price adds up as the client list grows, or they need more than marketing dashboards — a way to see which clients are at risk, whether service levels are met and what was delivered. Below are ten alternatives with their published prices, including two free options, followed by AgencyAnalytics pricing and a closer comparison with Auroranexis, so you can decide which one fits your work.",
   rows: [
     {
       criterion: "Main focus",
@@ -173,6 +173,11 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     { label: `DashThis pricing (checked ${CHECKED})`, href: "https://dashthis.com/pricing/" },
     { label: `Databox pricing (checked ${CHECKED})`, href: "https://databox.com/pricing" },
     { label: `Whatagraph pricing (checked ${CHECKED})`, href: "https://whatagraph.com/pricing" },
+    { label: `Klipfolio pricing (checked ${CHECKED})`, href: "https://www.klipfolio.com/pricing" },
+    { label: `Porter Metrics pricing (checked ${CHECKED})`, href: "https://portermetrics.com/en/pricing/" },
+    { label: `Supermetrics pricing (checked ${CHECKED})`, href: "https://supermetrics.com/pricing" },
+    { label: `ReportGarden pricing (checked ${CHECKED})`, href: "https://www.reportgarden.com/pricing" },
+    { label: `Google Data Studio pricing (checked ${CHECKED})`, href: "https://cloud.google.com/looker-studio" },
     { label: "Auroranexis pricing", href: MARKETING_ROUTES.pricing },
     { label: "Auroranexis integrations", href: MARKETING_ROUTES.integrations },
   ],
@@ -185,12 +190,22 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     {
       question: "What are the main AgencyAnalytics competitors?",
       answer:
-        "For marketing reporting, people most often compare Swydo, DashThis, Databox and Whatagraph. Auroranexis is an alternative when the need is running client accounts — health scores, SLAs, incidents and client reports — rather than marketing dashboards.",
+        "For marketing reporting, people most often compare Swydo, DashThis, Databox and Whatagraph, followed by Klipfolio, Porter Metrics, Supermetrics, ReportGarden and Google Data Studio (formerly Looker Studio). Auroranexis is an alternative when the need is running client accounts — health scores, SLAs, incidents and client reports — rather than marketing dashboards.",
     },
     {
       question: "What is the best AgencyAnalytics alternative?",
       answer:
         "It depends on what you need. For marketing performance reports, look at other marketing reporting tools. If you need to run client accounts — health scores, SLAs, incidents, risks and client reports — Auroranexis covers that, but it does not import marketing data.",
+    },
+    {
+      question: "Is there a free AgencyAnalytics alternative?",
+      answer:
+        `Yes, with limits. As of ${CHECKED}, Google Data Studio (formerly Looker Studio) is available at no charge for report creators and viewers; marketing data from sources other than Google usually needs a paid connector. Porter Metrics has a free plan with 3 connected accounts and 30 days of historical data. Neither includes the scheduled, white-labeled client reports AgencyAnalytics sells.`,
+    },
+    {
+      question: "What is the difference between DashThis and AgencyAnalytics?",
+      answer:
+        `Mainly the pricing model. As of ${CHECKED}, DashThis charges by dashboard (Individual plan: 3 dashboards and 15 data sources for USD 44 per month billed annually), while AgencyAnalytics charges per client (USD 20 per client per month, billed annually) with unlimited staff and client users. Both offer a 14-day free trial.`,
     },
     {
       question: "Is Auroranexis cheaper than AgencyAnalytics?",
@@ -235,16 +250,16 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     sourceHref: "https://agencyanalytics.com/pricing",
   },
   otherAlternatives: {
-    heading: "5 AgencyAnalytics alternatives and competitors, by need",
+    heading: "10 AgencyAnalytics alternatives and competitors, by need",
     checkedOn: CHECKED,
     intro:
-      "Four of these are marketing reporting tools, like AgencyAnalytics itself; the fifth, Auroranexis, covers client operations instead of marketing data. Pick by what you need to show clients and how you want to be billed: per client, per data source, per dashboard, per account pack or per workspace. Prices are the entry prices on each vendor's own pricing page on the date shown.",
+      "Nine of these are marketing reporting or data tools, like AgencyAnalytics itself; the tenth, Auroranexis, covers client operations instead of marketing data. Pick by what you need to show clients and how you want to be billed: per client, per data source, per dashboard, per connected account or per workspace. Prices are the entry prices on each vendor's own pricing page on the date shown; some vendors show prices in USD or EUR depending on where you open the page.",
     items: [
       {
         name: "Swydo",
         href: "https://www.swydo.com/pricing/",
         bestFor: "Marketing reports priced by data source instead of by client, with unlimited clients, users and reports",
-        pricing: "From USD 69 per month, or USD 62 per month billed annually, for the first 10 data sources; 14-day free trial, no credit card",
+        pricing: "From 69 per month, or from 62 per month billed annually, for the first 10 data sources (shown in USD or EUR depending on region); 14-day free trial, no credit card",
       },
       {
         name: "DashThis",
@@ -262,7 +277,37 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
         name: "Whatagraph",
         href: "https://whatagraph.com/pricing",
         bestFor: "Larger agencies that want cross-channel marketing data in one governed layer",
-        pricing: "Max plan from USD 812 per month billed annually (the price shown can differ by region and currency); Prime on request; demo instead of a listed free trial",
+        pricing: "Max plan from EUR 699 per month billed annually in the euro view (the price shown differs by region and currency); Prime on request; demo instead of a listed free trial",
+      },
+      {
+        name: "Klipfolio",
+        href: "https://www.klipfolio.com/pricing",
+        bestFor: "Agencies that build their own dashboards from many data sources and want unlimited users",
+        pricing: "Base plan USD 120 per month billed annually (USD 140 monthly) for 3 dashboards; Grow USD 190 per month billed annually for 10 dashboards; 14-day free trial, no credit card",
+      },
+      {
+        name: "Porter Metrics",
+        href: "https://portermetrics.com/en/pricing/",
+        bestFor: "Marketing data in Google Data Studio, Sheets or AI tools, priced by connected account",
+        pricing: "Free plan with 3 connected accounts and 30 days of history; paid from USD 12.50 per connected account per month",
+      },
+      {
+        name: "Supermetrics",
+        href: "https://supermetrics.com/pricing",
+        bestFor: "Pulling marketing data into Google Data Studio, Sheets, Excel or Power BI rather than a separate reporting app",
+        pricing: "Starter USD 59 per month, or USD 44 per month billed yearly, for 2 data sources and 1 destination; Growth USD 222 per month (USD 177 billed yearly) for 7 data sources; 14-day free trial on data source connectors",
+      },
+      {
+        name: "ReportGarden",
+        href: "https://www.reportgarden.com/pricing",
+        bestFor: "Small agencies that want a fixed price for a small number of clients",
+        pricing: "Standard 75 per month for up to 5 clients; Professional 125 per month for up to 10 clients (the page shows a $ sign without naming the currency); 14-day free trial, no credit card",
+      },
+      {
+        name: "Google Data Studio (formerly Looker Studio)",
+        href: "https://cloud.google.com/looker-studio",
+        bestFor: "Free, do-it-yourself report building, mainly on Google data such as GA4 and Google Ads",
+        pricing: "No charge for creators and report viewers; Data Studio Pro USD 9 per user per project per month; other data sources often need a paid connector",
       },
       {
         name: "Auroranexis",
@@ -283,5 +328,5 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     { label: "Live demo (no sign-up)", href: MARKETING_ROUTES.liveDemo },
   ],
   trademarkNote:
-    "AgencyAnalytics, Swydo, DashThis, Databox and Whatagraph are trademarks of their owners. Auroranexis is not affiliated with or endorsed by any of them. Competitor information is taken from its public website on the date shown and may have changed since — check the source before deciding.",
+    "AgencyAnalytics, Swydo, DashThis, Databox and Whatagraph are trademarks of their owners, as are Klipfolio, Porter Metrics, Supermetrics, ReportGarden, Google Data Studio and Looker Studio. Auroranexis is not affiliated with or endorsed by any of them. Competitor information is taken from its public website on the date shown and may have changed since — check the source before deciding.",
 };

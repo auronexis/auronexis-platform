@@ -50,7 +50,19 @@ describe("AgencyAnalytics alternative page", () => {
     assert.ok(page.pricingSnapshot.items.some((item) => /USD 20 per client per month/.test(item)));
     assert.equal(page.pricingSnapshot.sourceHref, "https://agencyanalytics.com/pricing");
     const names = page.otherAlternatives.items.map((item) => item.name);
-    assert.deepEqual(names, ["Swydo", "DashThis", "Databox", "Whatagraph", "Auroranexis"]);
+    assert.deepEqual(names, [
+      "Swydo",
+      "DashThis",
+      "Databox",
+      "Whatagraph",
+      "Klipfolio",
+      "Porter Metrics",
+      "Supermetrics",
+      "ReportGarden",
+      "Google Data Studio (formerly Looker Studio)",
+      "Auroranexis",
+    ]);
+    assert.match(page.title, new RegExp(`^${names.length} AgencyAnalytics alternatives`));
     for (const item of page.otherAlternatives.items) {
       assert.ok(item.pricing.length > 10 && item.bestFor.length > 10, item.name);
       if (item.name !== "Auroranexis") {
@@ -64,7 +76,7 @@ describe("AgencyAnalytics alternative page", () => {
 
   it("has a public, indexable route with its own title", () => {
     assert.equal(page.path, "/alternatives/agencyanalytics");
-    assert.equal(PAGE_SEO[page.path]?.title, "5 AgencyAnalytics Alternatives & Prices (2026)");
+    assert.equal(PAGE_SEO[page.path]?.title, "10 AgencyAnalytics Alternatives & Prices 2026");
     assert.ok(PAGE_SEO[page.path].title.length + " | Auroranexis".length <= 60);
     assert.equal(isMarketingPublicPath(page.path), true);
     assert.match(readSource("src/app/(marketing)/alternatives/agencyanalytics/page.tsx"), /createPageMetadataForPath\(page\.path\)/);
