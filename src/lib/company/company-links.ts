@@ -51,6 +51,8 @@ export const MARKETING_ROUTES = {
   churnCalculator: "/tools/churn-rate-calculator",
   /** Free billable hours, utilization & retainer rate calculator (src/lib/tools/billable-hours-calculator.ts). */
   billableHoursCalculator: "/tools/billable-hours-calculator",
+  /** Free MSP per-user / per-device pricing, margin & markup calculator (src/lib/tools/msp-pricing-calculator.ts). */
+  mspPricingCalculator: "/tools/msp-pricing-calculator",
   /** Public live demo on sample data, no sign-up (src/lib/demo/sample-workspace.ts). */
   liveDemo: "/demo",
 } as const;
@@ -247,6 +249,7 @@ export const FOOTER_SECTIONS = {
     { label: "SLA & uptime calculator", href: MARKETING_ROUTES.slaCalculator },
     { label: "Churn & retention calculator", href: MARKETING_ROUTES.churnCalculator },
     { label: "Billable hours calculator", href: MARKETING_ROUTES.billableHoursCalculator },
+    { label: "MSP pricing calculator", href: MARKETING_ROUTES.mspPricingCalculator },
     { label: "Executive report template", href: TEMPLATE_ROUTES.executiveReport },
     { label: "QBR template", href: TEMPLATE_ROUTES.quarterlyBusinessReview },
     { label: "AgencyAnalytics alternative", href: MARKETING_ROUTES.agencyAnalyticsAlternative },

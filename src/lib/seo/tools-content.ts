@@ -373,3 +373,114 @@ export const BILLABLE_HOURS_CALCULATOR_PAGE: ToolPageContent = {
     credit: "by Auroranexis",
   },
 };
+
+export const MSP_PRICING_CALCULATOR_PAGE: ToolPageContent = {
+  path: MARKETING_ROUTES.mspPricingCalculator,
+  title: "MSP pricing calculator: per-user price, margin and markup",
+  seoTitle: "MSP Pricing Calculator: Per User & Margin",
+  metaDescription:
+    "Free MSP pricing calculator: build your per-user or per-device price from support hours, tools and overhead, hit a target margin and check client quotes.",
+  description:
+    "Work out what one user (or device) really costs you to support each month, the price that gives your target margin, and what a client agreement is worth, without mixing up margin and markup.",
+  intro:
+    "Most managed service providers price per user or per device. The price only works if it covers three things: the technician time a user needs, the licences and tools you pay for per user, and a fair share of your overheads. Enter your own costs below. The calculator gives the per-user price for the margin you want and shows how far a 40% markup falls short of a 40% margin.",
+  formula: [
+    {
+      label: "Cost per user per month",
+      expression: "support hours × loaded hourly cost + tools + overhead",
+      example: "0.75 h × €45 + €18 + €12 = €63.75",
+    },
+    {
+      label: "Price at target margin",
+      expression: "cost ÷ (1 − margin)",
+      example: "€63.75 ÷ (1 − 0.40) = €106.25 per user",
+    },
+    {
+      label: "Margin of a price",
+      expression: "(price − cost) ÷ price × 100",
+      example: "(€85 − €63.75) ÷ €85 = 25%",
+    },
+    {
+      label: "Markup is not margin",
+      expression: "margin = markup ÷ (1 + markup)",
+      example: "€63.75 + 40% markup = €89.25, a margin of only 28.57%",
+    },
+    {
+      label: "Client agreement",
+      expression: "users × price per user (+ fixed fees)",
+      example: "25 users × €106.25 = €2,656.25 a month, €1,062.50 gross profit",
+    },
+  ],
+  assumptions: [
+    "Support hours are the average technician time one user needs per month: tickets, maintenance, patching, onboarding and offboarding, and proactive work. Take them from your PSA or ticket history where you can.",
+    "Loaded hourly cost is a technician's salary plus employer costs, divided by the hours they actually work, not just billable hours.",
+    "Tool cost is everything you pay per user or device: RMM, PSA seat share, endpoint security, backup, email security and similar licences.",
+    "Overhead per user is a share of costs that do not scale directly with users, such as management, sales, office and insurance, divided by the users you support.",
+    "Prices are excluding VAT. Projects, hardware and one-off work are priced separately.",
+  ],
+  guidance: [
+    {
+      heading: "Per user or per device?",
+      paragraphs: [
+        "Per-user pricing follows how clients think: people, not machines. It stays simple when users have several devices and makes growth easy to price. Per-device pricing fits clients with shared machines, servers and network gear, or where the device count drives your tool costs.",
+        "Many MSPs combine both: a per-user price for the people and a per-device price for servers and network devices. The calculator works the same way for either unit.",
+      ],
+    },
+    {
+      heading: "The margin and markup mistake",
+      paragraphs: [
+        "Adding 40% to your cost does not give you a 40% margin. A 40% markup on €63.75 is €89.25, which leaves a margin of 28.57%. To keep 40% of the price as gross profit you need a markup of about 66.7%.",
+        "Decide in margin terms, because that is how profit and loss reports show it, and convert to a price with cost ÷ (1 − margin).",
+      ],
+    },
+    {
+      heading: "Keep the price honest after the contract is signed",
+      paragraphs: [
+        "A per-user price is set once but the effort behind it moves every month. One client starts raising twice the tickets, another adds devices without telling you, and a third needs more security tools. Compare the actual hours and costs per client with the price at least every quarter, and adjust at renewal with the numbers in hand.",
+      ],
+    },
+  ],
+  faq: [
+    {
+      question: "How do you price managed IT services?",
+      answer:
+        "Start from your cost per user or device per month: technician time, tools and licences, and a share of overheads. Then set the price that leaves your target margin with price = cost ÷ (1 − margin). At €63.75 cost and a 40% target margin the price is €106.25 per user.",
+    },
+    {
+      question: "How much should an MSP charge per user?",
+      answer:
+        "There is no single right number: it depends on what is included, the support time your clients need, your tool stack and your region. Work out your own cost per user first, then choose the margin you need. A price copied from a competitor can be loss-making if your costs are higher.",
+    },
+    {
+      question: "What is the difference between margin and markup?",
+      answer:
+        "Markup is profit as a share of cost; margin is profit as a share of price. The same euro of profit is a bigger markup than margin: a 40% markup gives a 28.57% margin, and a 40% margin needs a 66.7% markup.",
+    },
+    {
+      question: "What should be included in the cost per user?",
+      answer:
+        "Average technician hours per user per month at a fully loaded hourly cost, every per-user licence and tool (RMM, PSA, security, backup, email protection), and a share of overheads such as management, sales and office costs.",
+    },
+    {
+      question: "Should MSPs charge per user or per device?",
+      answer:
+        "Per user is simpler and matches how clients think about their team. Per device fits shared machines and infrastructure. Many providers charge per user for people and add a per-device price for servers and network equipment.",
+    },
+    {
+      question: "How often should an MSP review its prices?",
+      answer:
+        "Check the real hours and tool costs per client at least quarterly and review the price at each renewal. Clients change over time, and a price that was profitable at signing can drift below your target margin.",
+    },
+  ],
+  relatedLinks: [
+    { label: "Client operations for MSPs", href: USE_CASE_ROUTES.msps },
+    { label: "Billable hours & retainer rate calculator", href: MARKETING_ROUTES.billableHoursCalculator },
+    { label: "Client profitability analysis", href: GUIDE_ROUTES.clientProfitabilityAnalysis },
+    { label: "SLA & uptime calculator", href: MARKETING_ROUTES.slaCalculator },
+    { label: "Churn rate & client lifetime value calculator", href: MARKETING_ROUTES.churnCalculator },
+  ],
+  citation: {
+    anchor: "MSP pricing calculator",
+    credit: "by Auroranexis",
+  },
+};
