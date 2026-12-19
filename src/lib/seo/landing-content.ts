@@ -88,6 +88,7 @@ export const SOLUTION_PAGES: Record<string, SolutionPageContent> = {
       { label: "Health monitoring feature", href: FEATURE_ROUTES.healthMonitoring },
       { label: "Customer success tools", href: FEATURE_ROUTES.customerSuccess },
       { label: "Health score template", href: TEMPLATE_ROUTES.customerHealthScore },
+      { label: "Free churn rate & LTV calculator", href: MARKETING_ROUTES.churnCalculator },
       { label: "Automated client reporting for agencies", href: SOLUTION_ROUTES.aiReporting },
       { label: "SLA tracking for MSPs", href: SOLUTION_ROUTES.slaManagement },
       { label: "MSP portfolio operations", href: USE_CASE_ROUTES.msps },
@@ -682,6 +683,7 @@ export const TEMPLATE_PAGES: Record<string, TemplatePageContent> = {
     relatedLinks: [
       { label: "Customer health score guide", href: GUIDE_ROUTES.customerHealthScore },
       { label: "Customer health score software", href: SOLUTION_ROUTES.customerHealthScore },
+      { label: "Churn rate & client lifetime value calculator", href: MARKETING_ROUTES.churnCalculator },
       { label: "Quarterly business review template", href: TEMPLATE_ROUTES.quarterlyBusinessReview },
     ],
   },

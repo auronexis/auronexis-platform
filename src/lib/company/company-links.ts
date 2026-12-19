@@ -47,6 +47,10 @@ export const MARKETING_ROUTES = {
   agencyAnalyticsAlternative: "/alternatives/agencyanalytics",
   /** Free SLA / uptime calculator (src/lib/tools/sla-calculator.ts). */
   slaCalculator: "/tools/sla-calculator",
+  /** Free churn, retention & client lifetime value calculator (src/lib/tools/churn-calculator.ts). */
+  churnCalculator: "/tools/churn-rate-calculator",
+  /** Free billable hours, utilization & retainer rate calculator (src/lib/tools/billable-hours-calculator.ts). */
+  billableHoursCalculator: "/tools/billable-hours-calculator",
   /** Public live demo on sample data, no sign-up (src/lib/demo/sample-workspace.ts). */
   liveDemo: "/demo",
 } as const;
@@ -241,6 +245,8 @@ export const FOOTER_SECTIONS = {
     { label: "Incident response template", href: TEMPLATE_ROUTES.incidentResponse },
     { label: "SLA policy template", href: TEMPLATE_ROUTES.slaPolicy },
     { label: "SLA & uptime calculator", href: MARKETING_ROUTES.slaCalculator },
+    { label: "Churn & retention calculator", href: MARKETING_ROUTES.churnCalculator },
+    { label: "Billable hours calculator", href: MARKETING_ROUTES.billableHoursCalculator },
     { label: "Executive report template", href: TEMPLATE_ROUTES.executiveReport },
     { label: "QBR template", href: TEMPLATE_ROUTES.quarterlyBusinessReview },
     { label: "AgencyAnalytics alternative", href: MARKETING_ROUTES.agencyAnalyticsAlternative },
