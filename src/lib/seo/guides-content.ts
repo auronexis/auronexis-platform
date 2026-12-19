@@ -846,6 +846,7 @@ const clientChurnWarningSigns: GuideContent = {
       links: [
         { label: "Client profitability analysis", href: GUIDE_ROUTES.clientProfitabilityAnalysis },
         { label: "Customer health score", href: GUIDE_ROUTES.customerHealthScore },
+        { label: "Churn rate & client lifetime value calculator", href: MARKETING_ROUTES.churnCalculator },
       ],
     },
     {

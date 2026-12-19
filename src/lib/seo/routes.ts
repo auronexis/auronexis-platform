@@ -19,7 +19,7 @@ export {
   isPrivateRoute,
 } from "@/lib/seo/private-routes";
 import { AGENCYANALYTICS_ALTERNATIVE } from "@/lib/seo/comparison-content";
-import { SLA_CALCULATOR_PAGE } from "@/lib/seo/tools-content";
+import { CHURN_CALCULATOR_PAGE, SLA_CALCULATOR_PAGE } from "@/lib/seo/tools-content";
 import { LIVE_DEMO_PAGE } from "@/lib/seo/demo-content";
 import { PILOT_OFFER } from "@/lib/marketing/pilot-offer";
 
@@ -149,6 +149,10 @@ const STATIC_PAGE_SEO: Record<string, { title: string; description: string }> = 
   [MARKETING_ROUTES.slaCalculator]: {
     title: SLA_CALCULATOR_PAGE.seoTitle,
     description: SLA_CALCULATOR_PAGE.metaDescription,
+  },
+  [MARKETING_ROUTES.churnCalculator]: {
+    title: CHURN_CALCULATOR_PAGE.seoTitle,
+    description: CHURN_CALCULATOR_PAGE.metaDescription,
   },
   [MARKETING_ROUTES.pilotProgram]: {
     title: "6-Week Pilot Program for Service Businesses",
