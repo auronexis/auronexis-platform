@@ -129,6 +129,7 @@ ${guideLines}
 - 10 AgencyAnalytics alternatives compared by price (vendor pricing pages, dated): ${base}${MARKETING_ROUTES.agencyAnalyticsAlternative}
 - Free SLA & uptime calculator (allowed downtime per period, achieved uptime, combined SLAs): ${base}${MARKETING_ROUTES.slaCalculator}
 - Free churn rate, retention & client lifetime value calculator (client churn, NRR/GRR, monthly-to-annual churn, LTV): ${base}${MARKETING_ROUTES.churnCalculator}
+- Free billable hours, utilization & retainer rate calculator (utilization rate, billable hours per year, effective hourly rate and margin of a retainer): ${base}${MARKETING_ROUTES.billableHoursCalculator}
 - Live demo on sample data, no sign-up (client health scores, response times, incidents, drafted client update): ${base}${MARKETING_ROUTES.liveDemo}
 
 ## Accuracy policy

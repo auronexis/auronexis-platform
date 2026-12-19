@@ -27,7 +27,7 @@ export const CONTENT_DATE_RULES: readonly ContentDateRule[] = [
   // Long-form guides — keep in sync with `updated` in guides-content.ts. The hub uses the
   // newest guide date; guides added later get their own exact rule above the prefix rule.
   { match: exact("/tools/sla-calculator"), date: "2026-11-12" },
-  { match: exact("/tools/churn-rate-calculator"), date: "2026-12-19" },
+  { match: exact("/tools/churn-rate-calculator", "/tools/billable-hours-calculator"), date: "2026-12-19" },
   { match: exact("/demo"), date: "2026-12-04" },
   { match: exact("/guides", "/guides/automated-client-reporting", "/guides/client-profitability-analysis", "/guides/client-churn-warning-signs"), date: "2026-12-19" },
   { match: exact("/guides/facility-services-sla-reporting"), date: "2026-12-16" },

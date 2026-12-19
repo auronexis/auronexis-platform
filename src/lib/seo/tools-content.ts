@@ -8,6 +8,7 @@ import {
   MARKETING_ROUTES,
   SOLUTION_ROUTES,
   TEMPLATE_ROUTES,
+  USE_CASE_ROUTES,
 } from "@/lib/company/company-links";
 
 export type ToolPageContent = {
@@ -253,6 +254,122 @@ export const CHURN_CALCULATOR_PAGE: ToolPageContent = {
   ],
   citation: {
     anchor: "Churn rate, retention & LTV calculator",
+    credit: "by Auroranexis",
+  },
+};
+
+export const BILLABLE_HOURS_CALCULATOR_PAGE: ToolPageContent = {
+  path: MARKETING_ROUTES.billableHoursCalculator,
+  title: "Billable hours, utilization & retainer rate calculator",
+  seoTitle: "Billable Hours & Utilization Calculator",
+  metaDescription:
+    "Free calculator for agencies, MSPs and consultancies: utilization rate, billable hours per year, revenue capacity, and the real hourly rate of a retainer.",
+  description:
+    "Work out your utilization rate, how many billable hours a person or team really has in a year, what that capacity is worth, and what hourly rate a monthly retainer actually pays once you count the hours spent.",
+  intro:
+    "A 40-hour week does not mean 2,080 billable hours a year. After holidays, meetings, sales and admin, a full-time person at 75% utilization bills about 1,380 hours. And a €3,000 retainer that takes 40 hours a month pays €75 an hour, whatever the rate card says. Enter your own numbers below.",
+  formula: [
+    {
+      label: "Utilization rate",
+      expression: "billable hours ÷ hours worked × 100",
+      example: "30 h ÷ 40 h × 100 = 75%",
+    },
+    {
+      label: "Available hours per year",
+      expression: "(52 − weeks off) × hours per week",
+      example: "(52 − 6) × 40 h = 1,840 h",
+    },
+    {
+      label: "Billable hours per year",
+      expression: "available hours × target utilization",
+      example: "1,840 h × 75% = 1,380 h (30 h a week)",
+    },
+    {
+      label: "Revenue capacity",
+      expression: "billable hours × hourly rate",
+      example: "1,380 h × €95 = €131,100",
+    },
+    {
+      label: "Effective hourly rate of a retainer",
+      expression: "monthly fee ÷ hours spent",
+      example: "€3,000 ÷ 40 h = €75 per hour",
+    },
+    {
+      label: "Retainer margin",
+      expression: "(fee − hours × cost per hour) ÷ fee × 100",
+      example: "(€3,000 − 40 h × €45) ÷ €3,000 = 40%",
+    },
+  ],
+  assumptions: [
+    "A year has 52 weeks. Weeks off covers public holidays, vacation and expected sick leave together; 6 weeks is a common starting point in Europe.",
+    "Hours worked are all paid working hours, including internal meetings, sales, training and admin. Billable hours are the hours you can charge to a client or attribute to a client's retainer.",
+    "Cost per hour should be fully loaded: salary, employer costs and a share of overheads such as tools, office and management, divided by the hours a person works.",
+    "Revenue capacity is the maximum at that rate and utilization. Real revenue also depends on having enough client work to fill the hours.",
+  ],
+  guidance: [
+    {
+      heading: "Retainers hide their real hourly rate",
+      paragraphs: [
+        "A fixed monthly fee feels safe, but the work behind it tends to grow: an extra report here, a quick change there, a meeting that becomes weekly. If nobody compares the hours spent with the fee, a retainer can drift well below your target rate without anyone noticing.",
+        "Check the effective rate per client every month or quarter. Where it falls below your target, either agree a new scope, raise the fee at renewal, or plan the work differently.",
+      ],
+    },
+    {
+      heading: "What utilization target is realistic?",
+      paragraphs: [
+        "It depends on the role. Delivery staff who spend most of the day on client work can carry a much higher target than team leads, account managers or founders, who also sell, hire and manage. A single target for everyone usually means some people are overloaded and others are measured against work they are not meant to do.",
+        "Set the target per role, track it per person and month, and look at the trend rather than single weeks.",
+      ],
+    },
+    {
+      heading: "From hours to client profitability",
+      paragraphs: [
+        "Utilization tells you how busy the team is; it does not tell you which clients pay for that time. The next step is to compare, per client, the revenue with the hours and costs spent, together with signals such as scope creep, escalations and SLA pressure.",
+      ],
+    },
+  ],
+  faq: [
+    {
+      question: "How do you calculate utilization rate?",
+      answer:
+        "Divide billable hours by total hours worked in the same period and multiply by 100. Someone who billed 30 of 40 hours in a week has a 75% utilization rate.",
+    },
+    {
+      question: "How many billable hours are there in a year?",
+      answer:
+        "With a 40-hour week and 6 weeks off for holidays, vacation and sickness, one person has about 1,840 working hours. At 75% utilization that is about 1,380 billable hours, or 30 hours a week.",
+    },
+    {
+      question: "How do you calculate billable hours?",
+      answer:
+        "Multiply the available working hours in a period by your target utilization. Available hours are the working weeks (52 minus weeks off) times the hours per week.",
+    },
+    {
+      question: "How do you calculate the effective hourly rate of a retainer?",
+      answer:
+        "Divide the monthly retainer fee by the hours actually spent on that client in the month. A €3,000 retainer that took 40 hours pays €75 per hour.",
+    },
+    {
+      question: "How do you know if a retainer is profitable?",
+      answer:
+        "Subtract the cost of the hours spent (hours × fully loaded cost per hour) from the fee and divide by the fee. €3,000 minus 40 hours at €45 leaves €1,200, a 40% margin. Compare the result across clients and over time.",
+    },
+    {
+      question: "What is the difference between utilization and productivity?",
+      answer:
+        "Utilization measures how much working time was billable. It says nothing about the value of that time. A team can be highly utilized on underpriced work and still be unprofitable.",
+    },
+  ],
+  relatedLinks: [
+    { label: "Client profitability analysis", href: GUIDE_ROUTES.clientProfitabilityAnalysis },
+    { label: "Churn rate & client lifetime value calculator", href: MARKETING_ROUTES.churnCalculator },
+    { label: "13 client churn warning signs", href: GUIDE_ROUTES.clientChurnWarningSigns },
+    { label: "Operations for marketing agencies", href: USE_CASE_ROUTES.marketingAgencies },
+    { label: "Operations for MSPs", href: USE_CASE_ROUTES.msps },
+    { label: "SLA & uptime calculator", href: MARKETING_ROUTES.slaCalculator },
+  ],
+  citation: {
+    anchor: "Billable hours & utilization calculator",
     credit: "by Auroranexis",
   },
 };

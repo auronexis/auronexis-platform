@@ -352,6 +352,7 @@ const clientProfitabilityAnalysis: GuideContent = {
     ],
     links: [
       { label: "Client profitability reporting", href: FEATURE_ROUTES.profitability },
+      { label: "Billable hours & retainer rate calculator", href: MARKETING_ROUTES.billableHoursCalculator },
       { label: "Customer health score template", href: TEMPLATE_ROUTES.customerHealthScore },
       { label: "Pricing", href: MARKETING_ROUTES.pricing },
     ],
