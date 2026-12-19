@@ -61,6 +61,7 @@ export function isMarketingPublicPath(pathname: string): boolean {
     pathname === "/sub-processors" ||
     pathname === "/dpa" ||
     pathname === "/demo" ||
+    pathname === "/tools" ||
     // Legacy loser hub — must stay public so permanentRedirect("/docs") can run
     // (session middleware otherwise hard-404s unknown non-private paths).
     pathname === "/documentation" ||

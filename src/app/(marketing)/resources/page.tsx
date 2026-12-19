@@ -13,6 +13,7 @@ import {
 } from "@/lib/seo/resource-pillars";
 import { MARKETING_ROUTES } from "@/lib/company/company-links";
 import { GUIDES } from "@/lib/seo/guides-content";
+import { FREE_TOOLS } from "@/lib/seo/tools-content";
 import { cn } from "@/lib/utils/cn";
 import { focusRing } from "@/lib/ui/tokens";
 import { marketingCardHover } from "@/lib/ui/marketing-motion";
@@ -70,6 +71,35 @@ export default function ResourcesHubPage() {
         <p className="mt-6 text-sm">
           <Link href={MARKETING_ROUTES.guides} className={cn("font-medium text-primary hover:underline", focusRing)}>
             All guides →
+          </Link>
+        </p>
+      </MarketingSection>
+
+      <MarketingSection
+        title="Free calculators"
+        description="Quick numbers for pricing, retention, utilization and SLAs. Formulas shown, no sign-up."
+        className="border-t border-white/10"
+      >
+        <ul className="grid gap-4 md:grid-cols-2">
+          {FREE_TOOLS.map(({ page, summary }) => (
+            <li key={page.path}>
+              <Link
+                href={page.path}
+                className={cn(
+                  "block h-full rounded-2xl border border-white/10 bg-white/[0.03] p-5 transition hover:border-primary/25",
+                  focusRing,
+                )}
+              >
+                <h3 className="font-semibold text-white">{page.title}</h3>
+                <p className="mt-2 text-sm text-primary-foreground/75">{summary}</p>
+                <span className="mt-4 inline-block text-sm font-medium text-primary">Open calculator →</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-6 text-sm">
+          <Link href={MARKETING_ROUTES.tools} className={cn("font-medium text-primary hover:underline", focusRing)}>
+            All free calculators →
           </Link>
         </p>
       </MarketingSection>
