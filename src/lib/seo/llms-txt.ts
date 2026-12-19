@@ -5,6 +5,7 @@ import {
   MARKETING_ROUTES,
   SOLUTION_ROUTES,
   TEMPLATE_ROUTES,
+  USE_CASE_ROUTES,
 } from "@/lib/company/company-links";
 import { listPublicCatalogEntries } from "@/lib/billing/catalog";
 import { GUIDES } from "@/lib/seo/guides-content";
@@ -25,6 +26,9 @@ export function buildLlmsTxt(): string {
     .map((plan) => `- ${plan.displayName}: ${euro(plan.amountMinor)} per month — ${plan.highlights[0] ?? plan.description}`)
     .join("\n");
 
+  const professional = listPublicCatalogEntries().find((plan) => plan.displayName === "Professional");
+  const PROFESSIONAL_PRICE = professional ? euro(professional.amountMinor) : "see the pricing page";
+
   const guideLines = GUIDES.map((guide) => `- ${guide.title}: ${base}${guide.path}`).join("\n");
 
   return `# ${COMPANY_INFORMATION.productName}
@@ -37,18 +41,22 @@ ${COMPANY_INFORMATION.productName} is a client operations workspace for service 
 
 ## Who it is for
 
-Service businesses with roughly 10 to 250 people and many active clients, for example:
+Service businesses with roughly 10 to 200 people that look after many ongoing clients at once and have to show them results, response times or progress regularly. The three core groups:
 
-- Marketing, digital, SEO, PR and social media agencies with retainer clients: ${base}${INDUSTRY_ROUTES.marketing}
-- Accounting, bookkeeping and payroll firms: ${base}${INDUSTRY_ROUTES.accounting}
-- MSPs and IT service providers: ${base}${INDUSTRY_ROUTES.it}
-- Facility services, commercial cleaning and security companies with service contracts: ${base}${INDUSTRY_ROUTES.facilityServices}
-- Property, block and community management firms: ${base}${INDUSTRY_ROUTES.propertyManagement}
-- Recruitment and staffing agencies with ongoing employer clients: ${base}${INDUSTRY_ROUTES.recruitment}
-- Outsourcing, BPO and call centre providers: ${base}${INDUSTRY_ROUTES.outsourcing}
-- Consultancies: ${base}${INDUSTRY_ROUTES.consulting}
+- Marketing, digital, SEO, PPC and social media agencies with retainer clients and monthly client reports: ${base}${USE_CASE_ROUTES.marketingAgencies}
+- MSPs, IT service providers and web or software agencies with support or maintenance contracts and response-time commitments: ${base}${USE_CASE_ROUTES.msps}
+- Recruitment and staffing firms with ongoing employer clients and many open roles per client: ${base}${INDUSTRY_ROUTES.recruitment}
 
-It is not a replacement for accounting, ticketing or project-management software; it sits across them as the client-level overview.
+It is software that a service business's own team uses, not an outsourcing service. It is not a replacement for accounting, ticketing or project-management software; it sits across them as the client-level overview.
+
+## Quick answers
+
+- What is Auroranexis? Client operations software: one workspace with a health score per client (with the reasons behind it), SLA tracking per contract, incident and risk records, client reports and a client portal.
+- How is it priced? Per workspace, not per client. Professional is ${PROFESSIONAL_PRICE} per month for up to 25 clients and 3 team members; all plans are listed at ${base}${MARKETING_ROUTES.pricing}.
+- Can I try it without talking to sales? Yes: a live demo on sample data without sign-up (${base}${MARKETING_ROUTES.liveDemo}) and a 7-day free trial without a credit card (${base}/signup).
+- Does it send reports to clients automatically? It drafts client reports and updates from workspace data on a schedule; the team reviews them before anything is sent.
+- Is it a marketing analytics dashboard? No. It reports on the service itself (work delivered, response and resolution times, incidents, risks). For ad, SEO and social metrics, a marketing reporting tool is the better fit.
+- How do I contact the team? By email: ${SALES_EMAIL}; questions are answered in writing.
 
 ## Pricing and trial
 
@@ -118,7 +126,7 @@ ${guideLines}
 
 ## Comparisons
 
-- AgencyAnalytics alternative (fair comparison with dated sources): ${base}${MARKETING_ROUTES.agencyAnalyticsAlternative}
+- 10 AgencyAnalytics alternatives compared by price (vendor pricing pages, dated): ${base}${MARKETING_ROUTES.agencyAnalyticsAlternative}
 - Free SLA & uptime calculator (allowed downtime per period, achieved uptime, combined SLAs): ${base}${MARKETING_ROUTES.slaCalculator}
 - Live demo on sample data, no sign-up (client health scores, response times, incidents, drafted client update): ${base}${MARKETING_ROUTES.liveDemo}
 
