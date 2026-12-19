@@ -21,7 +21,11 @@ describe("llms.txt", () => {
 
   it("describes the current positioning for service businesses, not only MSPs", () => {
     assert.match(llms, /client operations workspace for service businesses/);
-    assert.match(llms, /Accounting, bookkeeping and payroll firms/);
+    assert.match(llms, /The three core groups/);
+    assert.match(llms, /Recruitment and staffing firms/);
+    assert.doesNotMatch(llms, /Accounting, bookkeeping and payroll firms|BPO and call centre/);
+    assert.match(llms, /## Quick answers/);
+    assert.match(llms, /Per workspace, not per client\. Professional is €179 per month/);
     assert.doesNotMatch(llms, /AI Operations Platform for MSPs/);
   });
 

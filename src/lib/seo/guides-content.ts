@@ -64,20 +64,38 @@ export const GUIDES_AUTHOR = {
 const automatedClientReporting: GuideContent = {
   slug: "automated-client-reporting",
   path: GUIDE_ROUTES.automatedClientReporting,
-  title: "Automated client reporting: a practical guide for service businesses",
-  seoTitle: "Automated Client Reporting: A Practical Guide",
+  title: "Client reporting: what it is, what to include and how to automate it",
+  seoTitle: "Client Reporting: What It Is & How to Automate",
   description:
-    "How service businesses automate recurring client reports: what to automate, what to keep human, a five-step setup, and the mistakes that cost renewals.",
+    "What client reporting is, what a client report should include, the client reporting process step by step, and how to automate it with a human review.",
   summary:
-    "What to automate in recurring client reports, what must stay human, and a five-step setup you can start this month.",
+    "What client reporting is, what every report should contain, the process step by step, and what to automate without losing the human review.",
   published: "2026-10-23",
-  updated: "2026-10-23",
-  readingMinutes: 8,
+  updated: "2026-12-19",
+  readingMinutes: 10,
   intro: [
-    "If you run a service business with recurring clients, you probably send some kind of monthly or quarterly report: what was done, what went wrong, what comes next. Most teams build these by hand — copying numbers from a ticket system, a spreadsheet and last month's slides into a new document for every client.",
+    "Client reporting is the regular update a service business gives each client about the work delivered, the results against what was agreed, any problems, and what happens next. For a marketing agency it is usually a monthly performance report; for an MSP or IT service provider, a service report with response times and incidents; for a recruitment firm, a status update per open role.",
+    "If you run a service business with recurring clients, you probably send some kind of monthly or quarterly report. Most teams build these by hand — copying numbers from a ticket system, a spreadsheet and last month's slides into a new document for every client.",
     "Automated client reporting means the structure, the numbers and the delivery are prepared for you, so a person only has to check the draft and add judgement. Done well, it saves hours every month and makes every client report consistent. Done badly, it sends clients a wall of numbers nobody reads. This guide shows the difference.",
   ],
   sections: [
+    {
+      heading: "What is client reporting?",
+      paragraphs: [
+        "Client reporting is the recurring, structured account of what you did for a client and how well it went. A good client report answers three questions in the first minute: is the service working, was there a problem and what was done about it, and does the client need to decide anything.",
+        "There are four common types. Most service businesses use one or two of them:",
+      ],
+      bullets: [
+        "Marketing performance reports: campaign, SEO, ads and social results for retainer clients, usually built in a marketing dashboard tool.",
+        "Service or operational reports: work delivered, response and resolution times against the contract, incidents and open risks. Common for MSPs, IT service providers and web or software agencies.",
+        "Account status updates: progress per open role, project or deliverable, typical in recruitment and staffing.",
+        "Quarterly business reviews (QBRs): a less frequent, forward-looking review of trends, results and plans with the client's decision makers.",
+      ],
+      links: [
+        { label: "How to run a quarterly business review", href: GUIDE_ROUTES.quarterlyBusinessReview },
+        { label: "Monthly client report outline", href: GUIDE_ROUTES.monthlyClientReportTemplate },
+      ],
+    },
     {
       heading: "What should be automated — and what should not",
       paragraphs: [
@@ -92,7 +110,7 @@ const automatedClientReporting: GuideContent = {
     {
       heading: "What belongs in a recurring client report",
       paragraphs: [
-        "Clients rarely read long reports. They want to know three things: is the service working, was there a problem, and do they need to decide anything. A structure that answers those questions works for almost any service business — IT services, agencies, accounting firms, facility services or property management.",
+        "Clients rarely read long reports. They want to know three things: is the service working, was there a problem, and do they need to decide anything. A structure that answers those questions works for almost any service business — marketing and digital agencies, MSPs and IT service providers, web and software agencies, or recruitment firms.",
       ],
       steps: [
         { title: "Summary", text: "Three to five sentences in plain language: how the period went and the one thing the client should know." },
@@ -105,7 +123,10 @@ const automatedClientReporting: GuideContent = {
       links: [{ label: "Executive report template", href: TEMPLATE_ROUTES.executiveReport }],
     },
     {
-      heading: "A five-step setup",
+      heading: "The client reporting process, step by step",
+      paragraphs: [
+        "The same five steps work whether you report monthly or quarterly. Steps 2, 3 and 5 are the ones worth automating; step 4 is the one that must stay with a person.",
+      ],
       steps: [
         {
           title: "Start with one template",
@@ -130,7 +151,7 @@ const automatedClientReporting: GuideContent = {
       ],
     },
     {
-      heading: "Marketing dashboards versus operational reports",
+      heading: "Client reporting software: marketing dashboards or operational reports",
       paragraphs: [
         "When you search for client reporting software, most results are marketing dashboards. They connect to advertising, SEO and social media accounts and chart those metrics for agency clients. If your reports are mainly campaign performance, that is the right kind of tool.",
         "If your reports are about the service itself — work delivered, response times, incidents, open risks — you need operational reporting: reports built from your delivery records, with a review step and a history of what each client received. Ask these questions before you choose:",
@@ -144,7 +165,10 @@ const automatedClientReporting: GuideContent = {
       ],
     },
     {
-      heading: "Common mistakes that cost renewals",
+      heading: "Client reporting best practices (and the mistakes that cost renewals)",
+      paragraphs: [
+        "Most client reporting best practices come down to five habits: lead with a short summary, make sure your numbers match the client's, report problems openly together with the fix, deliver on the same date every period, and keep a record of everything you sent. Each habit is the answer to one of these common mistakes:",
+      ],
       bullets: [
         "Reports nobody reads: twenty pages of charts with no summary. Lead with the summary and keep the rest short.",
         "Numbers that do not match: if your report says one thing and the client's own records say another, the report loses all credibility.",
@@ -168,6 +192,11 @@ const automatedClientReporting: GuideContent = {
   },
   faq: [
     {
+      question: "What is client reporting?",
+      answer:
+        "Client reporting is the regular, structured update a service business sends each client about the work delivered, results against what was agreed, problems and what was done about them, and the plan for the next period. Monthly is the most common cadence.",
+    },
+    {
       question: "What is automated client reporting?",
       answer:
         "It means the data, structure and delivery of recurring client reports are prepared by software, so a person only reviews the draft, adds the summary and approves it, instead of building every report by hand.",
@@ -187,6 +216,16 @@ const automatedClientReporting: GuideContent = {
       answer:
         "A plain-language summary, work delivered against what was agreed, service levels against targets, issues and what was done about them, open risks or decisions, and the plan for the next period.",
     },
+    {
+      question: "What is the difference between a client report and a QBR?",
+      answer:
+        "A client report is the regular, usually monthly, record of what happened in the period. A quarterly business review is a meeting or document every three months that looks at trends across several reports and agrees on priorities for the next quarter.",
+    },
+    {
+      question: "What is client reporting software?",
+      answer:
+        "Software that collects the data for each client's report, fills a fixed structure and delivers it on a schedule. Marketing dashboard tools chart ad, SEO and social metrics; operational reporting tools build reports from delivery records such as work done, response times and incidents, with a review step before sending.",
+    },
   ],
 };
 
@@ -194,15 +233,16 @@ const clientProfitabilityAnalysis: GuideContent = {
   slug: "client-profitability-analysis",
   path: GUIDE_ROUTES.clientProfitabilityAnalysis,
   title: "Client profitability analysis: how to find out which clients make you money",
-  seoTitle: "Client Profitability Analysis: Step by Step",
+  seoTitle: "Client Profitability Analysis: Formula & Steps",
   description:
-    "A step-by-step client profitability analysis for service businesses: the formula, a worked example, hidden cost drivers and what to do with the results.",
+    "Client profitability analysis step by step: the formula, a worked example, hidden cost drivers, spreadsheet or software, and what to do with the results.",
   summary:
     "A simple formula and worked example to find out which clients really make you money — and what to do about the ones that do not.",
   published: "2026-10-23",
-  updated: "2026-10-23",
-  readingMinutes: 9,
+  updated: "2026-12-19",
+  readingMinutes: 10,
   intro: [
+    "Client profitability analysis compares what each client pays you with what it costs to serve that client, so you can see which clients earn money, which only look valuable, and where your team's effort really goes. It is also called customer profitability analysis.",
     "In most service businesses, the clients who pay the most are not automatically the ones who earn you the most. A large client who calls every day, changes scope every week and needs urgent fixes at night can be worth less than a smaller client who simply pays and lets you work.",
     "A client profitability analysis tells you which is which. You do not need an accounting system or a finance team for a first version — a spreadsheet and three months of data are enough. This guide walks through the calculation, a worked example, and what to do with the result.",
   ],
@@ -284,6 +324,19 @@ const clientProfitabilityAnalysis: GuideContent = {
       ],
     },
     {
+      heading: "Spreadsheet or client profitability software?",
+      paragraphs: [
+        "For a first analysis, a spreadsheet is enough. It becomes hard to keep up when you want to repeat the analysis every quarter, see effort signals next to the margin, and compare how a client changes over time.",
+        "Accounting software usually knows revenue and costs but not the effort per client. Time-tracking tools know the hours but often not the incidents, unplanned requests or service history behind them. Whatever you use, check that it can do four things:",
+      ],
+      bullets: [
+        "Show revenue, direct cost and margin per client in one view.",
+        "Use effort data you already record, such as hours, incidents and unplanned requests, instead of a separate manual list.",
+        "Compare the same client across several periods, not just one month.",
+        "Export a summary for leadership reviews and renewal conversations.",
+      ],
+    },
+    {
       heading: "How to talk to a client about price",
       paragraphs: [
         "A price conversation goes better with evidence than with opinions. Instead of saying that the client is \"a lot of work\", show what changed: how many unplanned requests there were, how many incidents, how much time they took compared with what the contract covers. Then offer options — a higher fee, a smaller scope, or extra services billed separately — so the client can choose.",
@@ -318,6 +371,16 @@ const clientProfitabilityAnalysis: GuideContent = {
       question: "Do I need time tracking for a client profitability analysis?",
       answer:
         "It makes the result much more reliable, but you can start with honest estimates from the team for the last three months and introduce time tracking for the next quarter.",
+    },
+    {
+      question: "Is client profitability analysis the same as customer profitability analysis?",
+      answer:
+        "Yes. Both compare the revenue from each client or customer with the cost of serving them. Service businesses tend to say client; product companies and finance textbooks tend to say customer.",
+    },
+    {
+      question: "Do I need client profitability software?",
+      answer:
+        "Not for the first analysis: a spreadsheet and three months of data are enough. Software helps when you want to repeat it every quarter and see effort signals such as incidents and unplanned work next to each client's margin without rebuilding the sheet.",
     },
     {
       question: "How often should I analyse client profitability?",
