@@ -700,17 +700,18 @@ const customerHealthScore: GuideContent = {
 const clientChurnWarningSigns: GuideContent = {
   slug: "client-churn-warning-signs",
   path: GUIDE_ROUTES.clientChurnWarningSigns,
-  title: "Warning signs a client is about to leave, and what to do about them",
-  seoTitle: "Client Churn Warning Signs and What to Do",
+  title: "13 warning signs a client is about to leave, and what to do about them",
+  seoTitle: "13 Client Churn Warning Signs & What to Do",
   description:
-    "The warning signs that a service client is about to leave, how to check them, and a step-by-step plan to keep the account or let it go well.",
+    "13 warning signs a client is about to leave, grouped by communication, people, delivery and money, how to confirm them, and what to do in week one.",
   summary:
     "Thirteen warning signs that a recurring client may leave, how to tell a real signal from noise, and what to do in the first week after you spot one.",
   published: "2026-11-04",
-  updated: "2026-11-04",
-  readingMinutes: 9,
+  updated: "2026-12-19",
+  readingMinutes: 10,
   intro: [
-    "Clients of service businesses rarely leave without warning. An agency, an IT service provider, an accounting firm or a facility services company usually loses a client after weeks or months of small changes: shorter replies, a cancelled review meeting, a new contact who asks basic questions, an invoice that is suddenly questioned. Each change looks harmless on its own. Together, they are a pattern.",
+    "The most common warning signs that a client is about to leave are slower and shorter replies, cancelled or downgraded review meetings, a new main contact or decision-maker, questions about invoices or scope, later payments, and requests for data exports, access or the exit terms of the contract. One sign alone is a reason to pay attention; two or more from different areas within a few weeks is a reason to act.",
+    "Clients of service businesses rarely leave without warning. A marketing agency, an MSP, a web agency or a recruitment firm usually loses a client after weeks or months of small changes: shorter replies, a cancelled review meeting, a new contact who asks basic questions, an invoice that is suddenly questioned. Each change looks harmless on its own. Together, they are a pattern.",
     "The problem is that these signals are spread across different people and tools. The account manager notices the tone, finance notices the late payment, and the delivery team notices the extra escalations — but nobody puts the pieces together until the notice of termination arrives. This guide lists the warning signs that matter most, shows how to check whether they are real, and gives you a practical plan for the first week after you spot one.",
   ],
   sections: [
@@ -730,30 +731,30 @@ const clientChurnWarningSigns: GuideContent = {
         "Only the last two are mostly outside your control. The first three are where warning signs appear early and where your response makes the biggest difference.",
     },
     {
-      heading: "Thirteen warning signs to watch",
+      heading: "13 warning signs a client is about to leave",
       paragraphs: [
-        "Group the signs by where they appear. One sign alone is a reason to pay attention, not to panic. Two or more from different groups within a few weeks is a reason to act.",
+        "Group the signs by where they appear: communication, people, delivery, money, information and engagement. One sign alone is a reason to pay attention, not to panic. Two or more from different groups within a few weeks is a reason to act.",
       ],
-      bullets: [
-        "Communication: replies get shorter and slower, or questions stay unanswered.",
-        "Communication: review meetings are cancelled, moved again and again, or attended by someone more junior.",
-        "Communication: feedback stops. A client who used to complain about details and now says nothing is not necessarily happy.",
-        "People: your main contact leaves, changes role or is replaced by someone who does not know your history.",
-        "People: a new decision-maker, such as a new head of marketing, IT or finance, appears in conversations.",
-        "Delivery: escalations increase, or the client starts copying their manager into routine emails.",
-        "Delivery: the same type of incident or mistake happens more than once in a short period.",
-        "Commercial: the client questions invoices, asks for a discount or wants to reduce the scope.",
-        "Commercial: payments arrive later than usual without an explanation.",
-        "Commercial: renewal talks are postponed, or the client asks for a shorter contract term.",
-        "Information: the client asks for exports of their data, copies of documents, passwords or admin access to accounts you manage.",
-        "Information: the client asks detailed questions about the notice period or the exit terms in the contract.",
-        "Engagement: reports are no longer opened, portal logins stop, and nobody gives input on plans.",
+      steps: [
+        { title: "Replies get shorter and slower", text: "Communication: answers that used to come the same day now take a week, or questions stay unanswered." },
+        { title: "Review meetings are cancelled or downgraded", text: "Communication: reviews are moved again and again, or a more junior person attends instead of the decision-maker." },
+        { title: "Feedback stops", text: "Communication: a client who used to comment on details now says nothing. Silence is not the same as satisfaction." },
+        { title: "Your main contact leaves or changes role", text: "People: the person who chose you is replaced by someone who does not know your history." },
+        { title: "A new decision-maker appears", text: "People: a new head of marketing, IT, operations or finance joins conversations and starts asking basic questions." },
+        { title: "Escalations increase", text: "Delivery: the client copies their manager into routine emails or escalates issues that used to be handled quietly." },
+        { title: "The same problem happens again", text: "Delivery: the same type of incident, missed deadline or mistake repeats within a short period." },
+        { title: "Invoices and scope are questioned", text: "Money: the client asks about line items, wants a discount or proposes reducing the scope." },
+        { title: "Payments arrive later than usual", text: "Money: invoices are paid later than this client's normal pattern, without an explanation." },
+        { title: "Renewal talks are postponed", text: "Money: the renewal conversation keeps moving, or the client asks for a shorter contract term." },
+        { title: "Requests for data, documents or access", text: "Information: the client asks for exports, copies of documents, passwords or admin access to accounts you manage." },
+        { title: "Questions about notice period and exit terms", text: "Information: detailed questions about how and when the contract can be ended." },
+        { title: "Reports and portal go unused", text: "Engagement: reports are no longer opened, portal logins stop, and nobody gives input on plans." },
       ],
       closing:
         "Requests for data, access or exit terms deserve the fastest response. They do not always mean the client is leaving — some clients simply tidy up their documentation — but they are among the clearest signs, because they are exactly what a client needs to prepare an exit.",
     },
     {
-      heading: "How to tell a real signal from noise",
+      heading: "How to identify churn risk: a real signal or noise?",
       paragraphs: [
         "Not every short email means trouble. People go on holiday, have busy quarters and change their habits. To avoid both overreacting and ignoring a real problem, check each sign against three questions.",
       ],
@@ -875,6 +876,16 @@ const clientChurnWarningSigns: GuideContent = {
       question: "What are the most common signs that a client is about to leave?",
       answer:
         "Slower and shorter communication, cancelled review meetings, a new main contact or decision-maker, questioned invoices or late payments, more escalations, and requests for data exports, access or the exit terms of the contract.",
+    },
+    {
+      question: "Which client behaviours signal churn risk?",
+      answer:
+        "Changes from the client's own normal pattern: slower or shorter replies, skipped or downgraded reviews, more escalations, later payments, questions about invoices, scope or notice periods, and requests for data or admin access. Two or more of these within a few weeks are a stronger signal than any single one.",
+    },
+    {
+      question: "How do you identify client churn risk early?",
+      answer:
+        "Keep a simple signal log per client in which everyone who works with the client records what they notice, check each entry against the client's own history, and review the log before every monthly report and every renewal. A customer health score can summarise the measurable part of it.",
     },
     {
       question: "How early can you spot client churn?",
