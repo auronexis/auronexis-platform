@@ -297,6 +297,7 @@ export const AUDIENCE_PAGES: Record<string, LandingPageContent> = {
       { label: "Automated client reporting", href: SOLUTION_ROUTES.aiReporting },
       { label: "Portfolio profitability reporting", href: FEATURE_ROUTES.profitability },
       { label: "Client portal", href: FEATURE_ROUTES.clientPortal },
+      { label: "Free MSP pricing calculator", href: MARKETING_ROUTES.mspPricingCalculator },
       { label: "Compare plans", href: MARKETING_ROUTES.pricing },
       { label: "Create workspace", href: "/signup" },
       { label: "Launch pricing", href: "/pricing#launch-pricing" },

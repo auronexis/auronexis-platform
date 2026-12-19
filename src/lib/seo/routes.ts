@@ -22,6 +22,7 @@ import { AGENCYANALYTICS_ALTERNATIVE } from "@/lib/seo/comparison-content";
 import {
   BILLABLE_HOURS_CALCULATOR_PAGE,
   CHURN_CALCULATOR_PAGE,
+  MSP_PRICING_CALCULATOR_PAGE,
   SLA_CALCULATOR_PAGE,
 } from "@/lib/seo/tools-content";
 import { LIVE_DEMO_PAGE } from "@/lib/seo/demo-content";
@@ -161,6 +162,10 @@ const STATIC_PAGE_SEO: Record<string, { title: string; description: string }> = 
   [MARKETING_ROUTES.billableHoursCalculator]: {
     title: BILLABLE_HOURS_CALCULATOR_PAGE.seoTitle,
     description: BILLABLE_HOURS_CALCULATOR_PAGE.metaDescription,
+  },
+  [MARKETING_ROUTES.mspPricingCalculator]: {
+    title: MSP_PRICING_CALCULATOR_PAGE.seoTitle,
+    description: MSP_PRICING_CALCULATOR_PAGE.metaDescription,
   },
   [MARKETING_ROUTES.pilotProgram]: {
     title: "6-Week Pilot Program for Service Businesses",
