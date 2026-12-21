@@ -46,6 +46,8 @@ export const MARKETING_ROUTES = {
   /** Fair comparison page (src/lib/seo/comparison-content.ts). */
   agencyAnalyticsAlternative: "/alternatives/agencyanalytics",
   /** Free SLA / uptime calculator (src/lib/tools/sla-calculator.ts). */
+  /** Hub listing every free calculator (FREE_TOOLS in src/lib/seo/tools-content.ts). */
+  tools: "/tools",
   slaCalculator: "/tools/sla-calculator",
   /** Free churn, retention & client lifetime value calculator (src/lib/tools/churn-calculator.ts). */
   churnCalculator: "/tools/churn-rate-calculator",
@@ -246,6 +248,7 @@ export const FOOTER_SECTIONS = {
     { label: "Risk register template", href: TEMPLATE_ROUTES.riskRegister },
     { label: "Incident response template", href: TEMPLATE_ROUTES.incidentResponse },
     { label: "SLA policy template", href: TEMPLATE_ROUTES.slaPolicy },
+    { label: "Free calculators", href: MARKETING_ROUTES.tools },
     { label: "SLA & uptime calculator", href: MARKETING_ROUTES.slaCalculator },
     { label: "Churn & retention calculator", href: MARKETING_ROUTES.churnCalculator },
     { label: "Billable hours calculator", href: MARKETING_ROUTES.billableHoursCalculator },

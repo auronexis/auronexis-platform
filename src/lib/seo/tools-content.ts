@@ -484,3 +484,33 @@ export const MSP_PRICING_CALCULATOR_PAGE: ToolPageContent = {
     credit: "by Auroranexis",
   },
 };
+
+/** All free calculators, in the order the /tools hub and /resources list them. */
+export const FREE_TOOLS: ReadonlyArray<{ page: ToolPageContent; summary: string }> = [
+  {
+    page: MSP_PRICING_CALCULATOR_PAGE,
+    summary: "Per-user or per-device cost, the price for your target margin, and why a 40% markup is not a 40% margin.",
+  },
+  {
+    page: CHURN_CALCULATOR_PAGE,
+    summary: "Client retention and churn, NRR and GRR, monthly churn over a year, and client lifetime value.",
+  },
+  {
+    page: BILLABLE_HOURS_CALCULATOR_PAGE,
+    summary: "Utilization rate, billable hours per year, revenue capacity, and the real hourly rate of a retainer.",
+  },
+  {
+    page: SLA_CALCULATOR_PAGE,
+    summary: "Allowed downtime for any SLA percentage, achieved uptime from real outages, and combined SLAs.",
+  },
+];
+
+export const TOOLS_HUB = {
+  path: MARKETING_ROUTES.tools,
+  title: "Free calculators for agencies, MSPs and service businesses",
+  seoTitle: "Free Calculators for Agencies & MSPs",
+  metaDescription:
+    "Free calculators for agencies and MSPs: MSP pricing and margin, client churn and lifetime value, billable hours and utilization, SLA uptime. No sign-up.",
+  description:
+    "Small, free tools for the numbers service businesses work with every month: pricing, retention, utilization and SLAs. Every formula is shown on the page, no sign-up is needed and the numbers you enter are not saved.",
+} as const;
