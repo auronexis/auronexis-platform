@@ -474,6 +474,7 @@ export const MSP_PRICING_CALCULATOR_PAGE: ToolPageContent = {
   ],
   relatedLinks: [
     { label: "Client operations for MSPs", href: USE_CASE_ROUTES.msps },
+    { label: "MSP pricing models guide", href: GUIDE_ROUTES.mspPricingModels },
     { label: "Billable hours & retainer rate calculator", href: MARKETING_ROUTES.billableHoursCalculator },
     { label: "Client profitability analysis", href: GUIDE_ROUTES.clientProfitabilityAnalysis },
     { label: "SLA & uptime calculator", href: MARKETING_ROUTES.slaCalculator },

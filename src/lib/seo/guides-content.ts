@@ -1920,6 +1920,183 @@ const facilityServicesSlaReporting: GuideContent = {
   ],
 };
 
+const mspPricingModels: GuideContent = {
+  slug: "msp-pricing-models",
+  path: GUIDE_ROUTES.mspPricingModels,
+  title: "MSP pricing models: per user, per device, tiered, and how to set your price",
+  seoTitle: "MSP Pricing Models: Per User, Device & Tiered",
+  description:
+    "MSP pricing models compared: per user, per device, tiered packages and all-inclusive. How to build a per-user price from your costs and target margin.",
+  summary:
+    "The main managed services pricing models, when each one fits, and how to turn your real costs into a per-user price with the margin you need.",
+  published: "2026-12-20",
+  updated: "2026-12-20",
+  readingMinutes: 9,
+  intro: [
+    "MSP pricing is how a managed service provider charges clients for ongoing IT support, monitoring, security and maintenance. Most providers charge a fixed monthly fee, calculated per user, per device, or as a package, so that clients know what they pay and the provider has predictable recurring revenue.",
+    "The model you choose matters less than the number behind it. A per-user price only works if it covers the technician time a user needs, the licences and tools you pay for per user, a share of your overheads, and the margin you want to keep. This guide walks through the common MSP pricing models, then shows how to build your own price from your costs, with a worked example you can repeat in the free MSP pricing calculator.",
+  ],
+  sections: [
+    {
+      heading: "What an MSP price has to cover",
+      paragraphs: [
+        "Before choosing a model, list what one client really costs you each month. For most MSPs the cost falls into four groups. Prices copied from a competitor or a forum thread skip this step, which is why the same price can be healthy for one provider and loss-making for another.",
+      ],
+      bullets: [
+        "Technician time: tickets, patching, maintenance, onboarding and offboarding users, and proactive work, at a fully loaded hourly cost (salary plus employer costs, divided by the hours actually worked).",
+        "Tools and licences per user or device: remote monitoring and management, a share of your PSA, endpoint security, backup, email security and similar per-seat costs.",
+        "Overheads: management, sales, admin, office, insurance and training, spread across the users or devices you support.",
+        "Margin: the share of the price you keep as gross profit to fund growth, cover risk and pay for the months when a client needs more help than usual.",
+      ],
+    },
+    {
+      heading: "The common MSP pricing models",
+      steps: [
+        {
+          title: "Monitoring only",
+          text: "A low fee per device for monitoring and alerting, with fixes billed by the hour. Easy to sell, but revenue swings with the number of incidents, and the client never knows the monthly bill in advance.",
+        },
+        {
+          title: "Per device",
+          text: "A fixed monthly price per workstation, server or network device. Fits clients with shared machines and a lot of infrastructure, and follows your tool costs closely when those are billed per endpoint. It gets harder to explain when each person uses a laptop, a phone and a tablet.",
+        },
+        {
+          title: "Per user",
+          text: "A fixed monthly price per person, covering all of that person's devices. It matches how clients think about their team, makes growth easy to price, and is the model most MSPs move towards. It needs a reliable estimate of support time per user.",
+        },
+        {
+          title: "Tiered packages",
+          text: "Two or three bundles, for example essentials, standard and complete, each with a per-user price and a clearly listed scope. Tiers make it easy for clients to choose and to upgrade, but every tier still needs its own cost calculation.",
+        },
+        {
+          title: "All-inclusive",
+          text: "One flat monthly fee for everything in an agreed scope, sometimes with a minimum term. Predictable for the client, but the provider carries the risk if usage grows, so the scope and the price review clause matter.",
+        },
+        {
+          title: "Hybrid",
+          text: "Many providers combine models: a per-user price for people, a per-device price for servers and network gear, and fixed fees for things like a compliance review. Projects, hardware and one-off work are quoted separately.",
+        },
+      ],
+    },
+    {
+      heading: "How to set your per-user price, step by step",
+      steps: [
+        {
+          title: "Measure support time per user",
+          text: "Take the last three to six months from your ticket system or PSA and divide technician hours by the number of users supported. Include proactive work, not only tickets.",
+        },
+        {
+          title: "Work out a fully loaded hourly cost",
+          text: "Add salary and employer costs for your technicians and divide by the hours they actually work in a year, not only the hours you can bill.",
+        },
+        {
+          title: "Add tools and licences per user",
+          text: "List every per-seat or per-device cost in your stack and convert it to a monthly figure per user.",
+        },
+        {
+          title: "Spread your overheads",
+          text: "Take the monthly overheads that do not scale directly with users and divide them by the number of users you support.",
+        },
+        {
+          title: "Choose a target margin and convert it to a price",
+          text: "Use price = cost ÷ (1 − margin). Decide the margin in percent of price, because that is how your profit and loss report shows it.",
+        },
+        {
+          title: "Check every client against it",
+          text: "Compare each client's actual hours and costs with the price at least quarterly, and adjust at renewal with the numbers in hand.",
+        },
+      ],
+      example: {
+        title: "Worked example",
+        lines: [
+          "Support time: 0.75 hours per user per month × €45 loaded hourly cost = €33.75",
+          "Tools and licences: €18 per user per month",
+          "Overheads: €12 per user per month",
+          "Cost per user: €33.75 + €18 + €12 = €63.75",
+          "Price at a 40% target margin: €63.75 ÷ (1 − 0.40) = €106.25 per user per month",
+          "Client with 25 users: €2,656.25 a month, of which €1,062.50 is gross profit",
+        ],
+      },
+      closing:
+        "The numbers in this example are illustrations, not market prices. Use your own figures: your support time, tool stack and region decide what your price has to be.",
+      links: [{ label: "Free MSP pricing calculator", href: MARKETING_ROUTES.mspPricingCalculator }],
+    },
+    {
+      heading: "Margin is not markup",
+      paragraphs: [
+        "The most common pricing mistake is adding a percentage to cost and calling it margin. A 40% markup on €63.75 gives €89.25, which leaves a margin of only 28.57%. To keep 40% of the price as gross profit, you need a markup of about 66.7%.",
+        "On 25 users the difference between those two prices is €425 a month, or €5,100 a year, from one client. Decide in margin terms and convert with cost ÷ (1 − margin), or use the margin and markup table in the calculator.",
+      ],
+    },
+    {
+      heading: "What to put in, and keep out of, a per-user price",
+      bullets: [
+        "In: remote and on-site support within agreed hours, monitoring, patching, the security and backup tools in your standard stack, user onboarding and offboarding, and a regular review with the client.",
+        "Out, or priced separately: projects such as migrations, hardware and its installation, licences the client buys directly, after-hours work outside the agreed scope, and work for systems you do not manage.",
+        "Write the scope down in the agreement. A price is only as clear as the list of what it includes.",
+      ],
+    },
+    {
+      heading: "When and how to review your prices",
+      paragraphs: [
+        "A per-user price is set once, but the effort behind it changes every month. One client starts raising twice the tickets, another adds devices without telling you, a third needs more security tooling after an incident. Without a regular check, a profitable agreement can drift below your target margin long before the renewal.",
+        "Review each client at least every quarter: hours spent against the price, open incidents and risks, how the service levels went, and whether the scope still matches the agreement. Bring those numbers to the renewal conversation. A price change backed by a clear record of the work delivered is far easier to agree than a percentage increase without context.",
+      ],
+    },
+    {
+      heading: "Common MSP pricing mistakes",
+      bullets: [
+        "Copying a competitor's price without knowing your own cost per user.",
+        "Confusing markup with margin.",
+        "Counting only ticket time and forgetting proactive work, onboarding and overheads.",
+        "Leaving the scope vague, so every extra request becomes a discussion or free work.",
+        "Never reviewing a client's real effort until it is time to renew.",
+      ],
+    },
+  ],
+  productFit: {
+    heading: "Where Auroranexis fits",
+    paragraphs: [
+      "Auroranexis is client operations software for service businesses, including MSPs and IT service providers. It is not a PSA, billing or remote monitoring tool and does not replace them. It keeps the client relationship in one place: SLA tracking per contract, incidents and risks, client health scores with the reasons behind them, reports and a client portal, and profitability context that shows which clients take more effort than their contract value suggests. That is the record you need when a price review or renewal comes up.",
+      "Plans start at €179 per month for up to 25 clients. SLA tracking per contract and the risk and incident modules are part of the Business and Enterprise plans, starting at €599 per month. You can start a 7-day free trial of the Business plan without a credit card, or look around the live demo with sample data first.",
+    ],
+    links: [
+      { label: "Free MSP pricing calculator", href: MARKETING_ROUTES.mspPricingCalculator },
+      { label: "Auroranexis for MSPs", href: USE_CASE_ROUTES.msps },
+      { label: "Client profitability reporting", href: FEATURE_ROUTES.profitability },
+      { label: "Client reporting for MSPs", href: GUIDE_ROUTES.mspClientReporting },
+      { label: "Pricing", href: MARKETING_ROUTES.pricing },
+    ],
+  },
+  faq: [
+    {
+      question: "What are the main MSP pricing models?",
+      answer:
+        "Monitoring only, per device, per user, tiered packages and all-inclusive flat fees. Many providers combine them, for example a per-user price for people and a per-device price for servers and network equipment.",
+    },
+    {
+      question: "How do you calculate an MSP price per user?",
+      answer:
+        "Add up the monthly cost of one user: support hours × fully loaded hourly cost, tools and licences per user, and a share of overheads. Then divide by (1 − target margin). At €63.75 cost and a 40% margin, the price is €106.25 per user per month.",
+    },
+    {
+      question: "Is per-user or per-device pricing better for an MSP?",
+      answer:
+        "Per-user pricing is simpler for clients and follows how they think about their team; per-device pricing fits shared machines and heavy infrastructure. Neither is better in general: choose the one that matches what drives your costs, or combine them.",
+    },
+    {
+      question: "How much should an MSP charge?",
+      answer:
+        "Enough to cover your cost per user or device and leave your target margin. That number depends on your support time, tool stack, overheads and region, so a price from another provider is not a reliable guide. Work out your own cost first.",
+    },
+    {
+      question: "What is the difference between margin and markup in MSP pricing?",
+      answer:
+        "Markup is profit as a share of cost, margin is profit as a share of price. A 40% markup gives a 28.57% margin; a 40% margin needs a markup of about 66.7%.",
+    },
+  ],
+};
+
 export const GUIDES: readonly GuideContent[] = [
   automatedClientReporting,
   clientProfitabilityAnalysis,
@@ -1931,6 +2108,7 @@ export const GUIDES: readonly GuideContent[] = [
   mspClientReporting,
   clientDeadlineTrackingAccounting,
   facilityServicesSlaReporting,
+  mspPricingModels,
 ];
 
 export const GUIDE_PAGES: Record<string, GuideContent> = Object.fromEntries(

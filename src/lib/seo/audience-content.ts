@@ -1,5 +1,6 @@
 import {
   FEATURE_ROUTES,
+  GUIDE_ROUTES,
   INDUSTRY_ROUTES,
   MARKETING_ROUTES,
   SOLUTION_ROUTES,
@@ -298,6 +299,7 @@ export const AUDIENCE_PAGES: Record<string, LandingPageContent> = {
       { label: "Portfolio profitability reporting", href: FEATURE_ROUTES.profitability },
       { label: "Client portal", href: FEATURE_ROUTES.clientPortal },
       { label: "Free MSP pricing calculator", href: MARKETING_ROUTES.mspPricingCalculator },
+      { label: "MSP pricing models guide", href: GUIDE_ROUTES.mspPricingModels },
       { label: "Compare plans", href: MARKETING_ROUTES.pricing },
       { label: "Create workspace", href: "/signup" },
       { label: "Launch pricing", href: "/pricing#launch-pricing" },
