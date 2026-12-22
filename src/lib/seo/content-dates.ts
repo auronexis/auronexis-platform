@@ -27,14 +27,15 @@ export const CONTENT_DATE_RULES: readonly ContentDateRule[] = [
   // Long-form guides — keep in sync with `updated` in guides-content.ts. The hub uses the
   // newest guide date; guides added later get their own exact rule above the prefix rule.
   { match: exact("/tools/sla-calculator"), date: "2026-11-12" },
-  { match: exact("/tools", "/tools/churn-rate-calculator", "/tools/billable-hours-calculator", "/tools/msp-pricing-calculator"), date: "2026-12-19" },
+  { match: exact("/tools", "/tools/billable-hours-calculator", "/tools/msp-pricing-calculator"), date: "2026-12-19" },
   { match: exact("/demo"), date: "2026-12-04" },
   { match: exact("/guides/automated-client-reporting", "/guides/client-profitability-analysis", "/guides/client-churn-warning-signs"), date: "2026-12-19" },
-  { match: exact("/guides"), date: "2026-12-20" },
+  { match: exact("/guides"), date: "2026-12-22" },
   { match: exact("/guides/facility-services-sla-reporting"), date: "2026-12-16" },
   { match: exact("/guides/client-deadline-tracking-accounting"), date: "2026-12-09" },
   { match: exact("/guides/msp-client-reporting"), date: "2026-11-25" },
   { match: exact("/guides/msp-pricing-models"), date: "2026-12-20" },
+  { match: exact("/guides/client-retention-strategies", "/tools/churn-rate-calculator"), date: "2026-12-22" },
   { match: exact("/guides/monthly-client-report-template"), date: "2026-11-18" },
   { match: exact("/guides/quarterly-business-review"), date: "2026-11-11" },
   { match: exact("/guides/customer-health-score"), date: "2026-10-28" },

@@ -127,6 +127,7 @@ export const GUIDE_ROUTES = {
   clientDeadlineTrackingAccounting: "/guides/client-deadline-tracking-accounting",
   facilityServicesSlaReporting: "/guides/facility-services-sla-reporting",
   mspPricingModels: "/guides/msp-pricing-models",
+  clientRetentionStrategies: "/guides/client-retention-strategies",
 } as const;
 
 export const TEMPLATE_ROUTES = {
