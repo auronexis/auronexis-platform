@@ -139,7 +139,7 @@ export const SLA_CALCULATOR_PAGE: ToolPageContent = {
 export const CHURN_CALCULATOR_PAGE: ToolPageContent = {
   path: MARKETING_ROUTES.churnCalculator,
   title: "Churn rate, retention & client lifetime value calculator",
-  seoTitle: "Churn Rate, Retention & LTV Calculator",
+  seoTitle: "Client Retention & Churn Rate Calculator",
   metaDescription:
     "Free calculator for service businesses: client retention and churn rate, revenue churn, NRR and GRR, monthly to annual churn, and client lifetime value (LTV).",
   description:
@@ -246,6 +246,7 @@ export const CHURN_CALCULATOR_PAGE: ToolPageContent = {
   ],
   relatedLinks: [
     { label: "13 client churn warning signs", href: GUIDE_ROUTES.clientChurnWarningSigns },
+    { label: "12 client retention strategies", href: GUIDE_ROUTES.clientRetentionStrategies },
     { label: "Customer health score guide", href: GUIDE_ROUTES.customerHealthScore },
     { label: "Customer health score template", href: TEMPLATE_ROUTES.customerHealthScore },
     { label: "Client profitability analysis", href: GUIDE_ROUTES.clientProfitabilityAnalysis },

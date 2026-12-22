@@ -849,6 +849,7 @@ const clientChurnWarningSigns: GuideContent = {
         { label: "Client profitability analysis", href: GUIDE_ROUTES.clientProfitabilityAnalysis },
         { label: "Customer health score", href: GUIDE_ROUTES.customerHealthScore },
         { label: "Churn rate & client lifetime value calculator", href: MARKETING_ROUTES.churnCalculator },
+        { label: "12 client retention strategies", href: GUIDE_ROUTES.clientRetentionStrategies },
       ],
     },
     {
@@ -2099,6 +2100,173 @@ const mspPricingModels: GuideContent = {
   ],
 };
 
+const clientRetentionStrategies: GuideContent = {
+  slug: "client-retention-strategies",
+  path: GUIDE_ROUTES.clientRetentionStrategies,
+  title: "Client retention strategies for agencies and MSPs: 12 that work after the contract is signed",
+  seoTitle: "12 Client Retention Strategies for Agencies",
+  description:
+    "12 client retention strategies for agencies, MSPs and service firms: onboarding, reporting, reviews, early warning signs and renewals, with a 90-day plan.",
+  summary:
+    "Practical ways for service businesses to keep clients longer: what to do in onboarding, every month, every quarter and before each renewal.",
+  published: "2026-12-22",
+  updated: "2026-12-22",
+  readingMinutes: 10,
+  intro: [
+    "Client retention is a service business's ability to keep its existing clients and renew their contracts over time. For an agency, MSP or consultancy it usually decides profitability more than new sales do: a client who stays for years pays back the cost of winning and onboarding them many times over, while a client who leaves after one contract often never does.",
+    "Client retention strategies are the habits that make clients stay: clear expectations at the start, proof of value every month, honest reviews every quarter, early action when signals turn negative, and a renewal that is prepared long before the notice period. This guide lists twelve that fit agencies and MSPs, shows how to measure retention, and ends with a 90-day plan before each renewal.",
+  ],
+  sections: [
+    {
+      heading: "How to measure client retention",
+      paragraphs: [
+        "Client retention rate is the share of clients you had at the start of a period who are still clients at the end. New clients won during the period are left out, so growth does not hide losses.",
+        "Track it together with revenue retention. Losing two small clients and keeping your largest one looks very different in client count and in revenue, and net revenue retention also shows whether existing clients grow with you.",
+      ],
+      example: {
+        title: "Worked example",
+        lines: [
+          "Clients at the start of the quarter: 40",
+          "New clients won during the quarter: 6",
+          "Clients at the end of the quarter: 42",
+          "Client retention rate: (42 − 6) ÷ 40 × 100 = 90%",
+          "Client churn rate: 4 ÷ 40 × 100 = 10%",
+        ],
+      },
+      links: [{ label: "Client retention & churn rate calculator", href: MARKETING_ROUTES.churnCalculator }],
+    },
+    {
+      heading: "12 client retention strategies",
+      steps: [
+        {
+          title: "Agree what success means before work starts",
+          text: "Write down two or three outcomes the client expects in the first six months, how you will measure them, and what is out of scope. Most early churn comes from expectations that were never said out loud.",
+        },
+        {
+          title: "Run a structured onboarding",
+          text: "Plan the first 30 days: access, contacts on both sides, a kickoff, the first visible result and a check-in at the end of the month. The first weeks set the tone for the whole relationship.",
+        },
+        {
+          title: "Give every client one named owner",
+          text: "One person on your side knows the account, its history and its risks. Clients who are passed between people notice it, and warning signs get lost between handovers.",
+        },
+        {
+          title: "Report on outcomes, not only activity",
+          text: "A monthly report should start with what changed for the client and what needs a decision, followed by the work delivered. A list of tasks does not show value; a short summary in the client's language does.",
+        },
+        {
+          title: "Hold a quarterly business review",
+          text: "Once a quarter, step back from daily work: results against the agreed goals, service levels, open risks and the plan for the next quarter. It is also the meeting where scope and price can be discussed calmly.",
+        },
+        {
+          title: "Make service levels visible",
+          text: "If you work under an SLA, show response and resolution times per period, including the misses and what you did about them. Clients trust numbers they can see more than promises.",
+        },
+        {
+          title: "Communicate incidents before the client asks",
+          text: "When something goes wrong, tell the client what happened, what it affects and what you are doing, then close the loop with the cause and the fix. A well-handled incident can strengthen a relationship.",
+        },
+        {
+          title: "Watch early warning signs",
+          text: "Slower replies, cancelled meetings, a new decision-maker, unread reports, scope questions or a sudden interest in the notice period are signals worth recording. Review them per client every month, not only when a renewal is near.",
+        },
+        {
+          title: "Build relationships with more than one person",
+          text: "If your only contact leaves, the account is at risk. Know the decision-maker, the day-to-day contact and, where possible, the person who signs the invoice.",
+        },
+        {
+          title: "Manage scope openly",
+          text: "Small extra requests are part of good service, but untracked scope creep turns into frustration on both sides. Keep a simple record of requests outside the agreement and talk about it in the quarterly review.",
+        },
+        {
+          title: "Review price and effort with evidence",
+          text: "Compare the hours and costs a client really takes with what they pay, at least every quarter. A price change backed by a clear record of the work delivered is easier to agree than a percentage increase without context.",
+        },
+        {
+          title: "Learn from every client who leaves",
+          text: "Ask for a short exit conversation, record the real reason and look for patterns across clients. The same causes tend to repeat: unclear value, a missed expectation, a changed contact or price.",
+        },
+      ],
+    },
+    {
+      heading: "A 90-day retention plan before each renewal",
+      steps: [
+        {
+          title: "90 days before renewal",
+          text: "Check the client's health: results against goals, service levels, open incidents and risks, report engagement and any changes on the client side. Decide whether the account is healthy, needs attention or is at risk.",
+        },
+        {
+          title: "60 days before renewal",
+          text: "Hold a review with the decision-maker. Show what was delivered, what improved and what did not, and agree priorities for the next term. Raise scope or price changes here, with the numbers.",
+        },
+        {
+          title: "30 days before renewal",
+          text: "Send the renewal proposal with the agreed scope, any changes and the start date. Leave time for questions before the notice period ends.",
+        },
+        {
+          title: "After renewal",
+          text: "Record what was agreed and set the goals for the next term, so the next review starts from the same page.",
+        },
+      ],
+    },
+    {
+      heading: "Common client retention mistakes",
+      bullets: [
+        "Starting to think about retention when the client gives notice.",
+        "Reporting activity instead of results.",
+        "Depending on a single contact at the client.",
+        "Letting scope creep grow without talking about it.",
+        "Treating every client the same, instead of giving more attention to accounts that show warning signs.",
+        "Never asking why clients left.",
+      ],
+      links: [
+        { label: "13 client churn warning signs", href: GUIDE_ROUTES.clientChurnWarningSigns },
+        { label: "How to run a quarterly business review", href: GUIDE_ROUTES.quarterlyBusinessReview },
+      ],
+    },
+  ],
+  productFit: {
+    heading: "Where Auroranexis fits",
+    paragraphs: [
+      "Auroranexis is client operations software for service businesses. It brings many of the signals in this guide into one workspace: client health indicators built from operational records, incidents, open risks, SLA performance and report engagement, plus an activity history for every client. Health scoring is rule-based and shows the evidence behind each rating, so your team can see which clients need attention and why, and prepare reviews and renewals with facts.",
+      "Auroranexis is not a CRM and does not read your email; signals such as a changed contact still need to be recorded by your team. Plans start at €179 per month for up to 25 clients; the incident, risk and SLA modules are part of the Business and Enterprise plans, starting at €599 per month. You can start a 7-day free trial, or look around the live demo with sample data first.",
+    ],
+    links: [
+      { label: "Customer health score software", href: SOLUTION_ROUTES.customerHealthScore },
+      { label: "Customer success tools", href: FEATURE_ROUTES.customerSuccess },
+      { label: "Customer health score guide", href: GUIDE_ROUTES.customerHealthScore },
+      { label: "Pricing", href: MARKETING_ROUTES.pricing },
+    ],
+  },
+  faq: [
+    {
+      question: "What are client retention strategies?",
+      answer:
+        "Client retention strategies are the practices a business uses to keep existing clients and renew their contracts: clear expectations at the start, structured onboarding, regular reporting on outcomes, quarterly reviews, early action on warning signs and a renewal process that starts months before the notice period.",
+    },
+    {
+      question: "How can an agency improve client retention?",
+      answer:
+        "Agree measurable goals before work starts, report on outcomes every month, hold a quarterly review with the decision-maker, track early warning signs per client, manage scope openly and start renewal conversations about 90 days before the contract ends.",
+    },
+    {
+      question: "How do you calculate client retention rate?",
+      answer:
+        "Subtract the new clients won during the period from the clients at the end, divide by the clients at the start and multiply by 100. With 40 clients at the start, 6 new and 42 at the end, retention is (42 − 6) ÷ 40 × 100 = 90%.",
+    },
+    {
+      question: "What is a good client retention rate?",
+      answer:
+        "It depends on contract length, the type of service and client size, so a single benchmark is not very useful. Compare your own rate over time, calculated the same way each period, and look at which clients left and why.",
+    },
+    {
+      question: "When should you start working on a renewal?",
+      answer:
+        "About 90 days before the contract ends: check the client's health, hold a review with the decision-maker around 60 days before, and send the renewal proposal about 30 days before, leaving time before the notice period.",
+    },
+  ],
+};
+
 export const GUIDES: readonly GuideContent[] = [
   automatedClientReporting,
   clientProfitabilityAnalysis,
@@ -2111,6 +2279,7 @@ export const GUIDES: readonly GuideContent[] = [
   clientDeadlineTrackingAccounting,
   facilityServicesSlaReporting,
   mspPricingModels,
+  clientRetentionStrategies,
 ];
 
 export const GUIDE_PAGES: Record<string, GuideContent> = Object.fromEntries(
