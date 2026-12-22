@@ -163,6 +163,7 @@ const automatedClientReporting: GuideContent = {
         "Is there a history of every report you delivered, for renewals and disputes?",
         "How does the price grow with the number of clients you serve?",
       ],
+      links: [{ label: "10 AgencyAnalytics alternatives compared by price", href: MARKETING_ROUTES.agencyAnalyticsAlternative }],
     },
     {
       heading: "Client reporting best practices (and the mistakes that cost renewals)",
@@ -1072,7 +1073,7 @@ const quarterlyBusinessReview: GuideContent = {
         "Only good news: leaving out problems the client already knows about makes the whole review less credible.",
       ],
       links: [
-        { label: "Automated client reporting", href: GUIDE_ROUTES.automatedClientReporting },
+        { label: "Client reporting: what it is and how to automate it", href: GUIDE_ROUTES.automatedClientReporting },
         { label: "Customer health score", href: GUIDE_ROUTES.customerHealthScore },
       ],
     },
@@ -1247,7 +1248,8 @@ const monthlyClientReportTemplate: GuideContent = {
       ],
       links: [
         { label: "Executive report template", href: TEMPLATE_ROUTES.executiveReport },
-        { label: "Automated client reporting guide", href: GUIDE_ROUTES.automatedClientReporting },
+        { label: "What is client reporting?", href: GUIDE_ROUTES.automatedClientReporting },
+        { label: "AgencyAnalytics alternatives for client reports", href: MARKETING_ROUTES.agencyAnalyticsAlternative },
       ],
     },
     {
@@ -1447,7 +1449,7 @@ const clientDeadlineTrackingAccounting: GuideContent = {
       ],
       links: [
         { label: "Monthly client report outline", href: GUIDE_ROUTES.monthlyClientReportTemplate },
-        { label: "Automated client reporting guide", href: GUIDE_ROUTES.automatedClientReporting },
+        { label: "The client reporting process, step by step", href: GUIDE_ROUTES.automatedClientReporting },
       ],
     },
     {
@@ -1629,7 +1631,7 @@ const mspClientReporting: GuideContent = {
         "Use working days and pick a delivery date you can keep for every client. Regular delivery is part of the message: it shows that the service is under control.",
       links: [
         { label: "Monthly client report outline", href: GUIDE_ROUTES.monthlyClientReportTemplate },
-        { label: "Automated client reporting guide", href: GUIDE_ROUTES.automatedClientReporting },
+        { label: "Client reporting guide", href: GUIDE_ROUTES.automatedClientReporting },
       ],
     },
     {
@@ -1836,7 +1838,7 @@ const facilityServicesSlaReporting: GuideContent = {
         "Keep inspection forms, photos and the request list as an appendix or share them separately. The first page is for the person who decides about the contract.",
       links: [
         { label: "Monthly client report outline", href: GUIDE_ROUTES.monthlyClientReportTemplate },
-        { label: "Automated client reporting guide", href: GUIDE_ROUTES.automatedClientReporting },
+        { label: "Client reporting guide", href: GUIDE_ROUTES.automatedClientReporting },
       ],
     },
     {

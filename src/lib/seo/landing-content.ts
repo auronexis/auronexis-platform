@@ -1033,7 +1033,7 @@ export const TEMPLATE_PAGES: Record<string, TemplatePageContent> = {
     relatedLinks: [
       { label: "Quarterly business review template", href: TEMPLATE_ROUTES.quarterlyBusinessReview },
       { label: "Automated client reporting", href: SOLUTION_ROUTES.aiReporting },
-      { label: "Automated client reporting guide", href: GUIDE_ROUTES.automatedClientReporting },
+      { label: "Client reporting guide", href: GUIDE_ROUTES.automatedClientReporting },
     ],
   },
 };
