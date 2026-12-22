@@ -101,6 +101,8 @@ export const AUDIENCE_PAGES: Record<string, LandingPageContent> = {
       { label: "Marketing industry", href: INDUSTRY_ROUTES.marketing },
       { label: "Digital agencies", href: USE_CASE_ROUTES.digitalAgencies },
       { label: "Customer health score", href: SOLUTION_ROUTES.customerHealthScore },
+      { label: "Client reporting guide", href: GUIDE_ROUTES.automatedClientReporting },
+      { label: "AgencyAnalytics alternatives compared", href: MARKETING_ROUTES.agencyAnalyticsAlternative },
       { label: "Pricing", href: MARKETING_ROUTES.pricing },
     ],
     primaryCta: "startFreeTrial",
