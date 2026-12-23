@@ -47,6 +47,7 @@ const GUIDE_SLUGS = new Set([
   "msp-client-reporting",
   "msp-pricing-models",
   "client-retention-strategies",
+  "agency-retainer-reporting",
   "client-deadline-tracking-accounting",
   "facility-services-sla-reporting",
 ]);
