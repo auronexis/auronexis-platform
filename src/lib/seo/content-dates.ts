@@ -35,7 +35,7 @@ export const CONTENT_DATE_RULES: readonly ContentDateRule[] = [
   { match: exact("/guides/facility-services-sla-reporting"), date: "2026-12-16" },
   { match: exact("/guides/client-deadline-tracking-accounting"), date: "2026-12-09" },
   { match: exact("/guides/msp-client-reporting"), date: "2026-11-25" },
-  { match: exact("/guides/msp-pricing-models"), date: "2026-12-20" },
+  { match: exact("/guides/msp-pricing-models"), date: "2026-12-23" },
   { match: exact("/guides/client-retention-strategies", "/tools/churn-rate-calculator"), date: "2026-12-22" },
   { match: exact("/guides/monthly-client-report-template"), date: "2026-11-18" },
   { match: exact("/guides/quarterly-business-review"), date: "2026-11-11" },
