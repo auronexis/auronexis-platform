@@ -21,11 +21,17 @@ const linkClass = cn("font-medium text-primary underline-offset-2 hover:underlin
 function LinkRow({ links }: { links: readonly GuideLink[] }) {
   return (
     <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-      {links.map((link) => (
-        <Link key={link.href} href={link.href} className={linkClass}>
-          {link.label} →
-        </Link>
-      ))}
+      {links.map((link) =>
+        /^https?:\/\//.test(link.href) ? (
+          <a key={link.href} href={link.href} className={linkClass} target="_blank" rel="noopener noreferrer">
+            {link.label} ↗
+          </a>
+        ) : (
+          <Link key={link.href} href={link.href} className={linkClass}>
+            {link.label} →
+          </Link>
+        ),
+      )}
     </p>
   );
 }

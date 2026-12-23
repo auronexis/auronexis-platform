@@ -1927,19 +1927,31 @@ const mspPricingModels: GuideContent = {
   slug: "msp-pricing-models",
   path: GUIDE_ROUTES.mspPricingModels,
   title: "MSP pricing models: per user, per device, tiered, and how to set your price",
-  seoTitle: "MSP Pricing Models: Per User, Device & Tiered",
+  seoTitle: "MSP Pricing: Costs Per User & Pricing Models",
   description:
-    "MSP pricing models compared: per user, per device, tiered packages and all-inclusive. How to build a per-user price from your costs and target margin.",
+    "What MSPs charge per user and per device (published survey figures), the main MSP pricing models, and how to set your own price from costs and margin.",
   summary:
     "The main managed services pricing models, when each one fits, and how to turn your real costs into a per-user price with the margin you need.",
   published: "2026-12-20",
-  updated: "2026-12-20",
-  readingMinutes: 9,
+  updated: "2026-12-23",
+  readingMinutes: 10,
   intro: [
     "MSP pricing is how a managed service provider charges clients for ongoing IT support, monitoring, security and maintenance. Most providers charge a fixed monthly fee, calculated per user, per device, or as a package, so that clients know what they pay and the provider has predictable recurring revenue.",
     "The model you choose matters less than the number behind it. A per-user price only works if it covers the technician time a user needs, the licences and tools you pay for per user, a share of your overheads, and the margin you want to keep. This guide walks through the common MSP pricing models, then shows how to build your own price from your costs, with a worked example you can repeat in the free MSP pricing calculator.",
   ],
   sections: [
+    {
+      heading: "What MSPs charge: published price ranges",
+      paragraphs: [
+        "There is no official price list for managed IT services, but two public sources give a useful range. In Kaseya's 2023 Global MSP Benchmark Survey of 1,091 managed service providers, the most common per-user price band was $50 to $100 per user per month (22% of respondents), followed by $101 to $150 (17%) and $151 to $200 (11%). 28% of respondents did not offer per-user pricing. For per-device pricing, the most common band was $50 to $100 per device per month (28% of respondents).",
+        "Huntress, a security vendor that works with MSPs, gives a rough benchmark of $100 to $250 per user per month for comprehensive managed IT support for growing businesses, and example prices such as $129 per user per month, or $69 per desktop and $299 per server.",
+        "Both are US-dollar figures, and they mix very different service scopes, from basic monitoring to fully managed security. Use them to sanity-check a price, not to set one: what you need to charge follows from your own costs and target margin, which the rest of this guide shows how to calculate.",
+      ],
+      links: [
+        { label: "Kaseya: MSP pricing guide (2023 benchmark survey)", href: "https://www.kaseya.com/resource/msp-pricing-managed-it-services-pricing/" },
+        { label: "Huntress: building your MSP pricing model", href: "https://www.huntress.com/msp-guide/building-your-msp-pricing-model" },
+      ],
+    },
     {
       heading: "What an MSP price has to cover",
       paragraphs: [
@@ -2088,9 +2100,14 @@ const mspPricingModels: GuideContent = {
         "Per-user pricing is simpler for clients and follows how they think about their team; per-device pricing fits shared machines and heavy infrastructure. Neither is better in general: choose the one that matches what drives your costs, or combine them.",
     },
     {
+      question: "How much does an MSP cost per user?",
+      answer:
+        "Published figures vary with scope. In Kaseya's 2023 Global MSP Benchmark Survey the most common per-user band was $50 to $100 per user per month (22% of respondents), and Huntress cites $100 to $250 per user per month for comprehensive managed IT support. Prices outside the US and for basic monitoring-only services differ.",
+    },
+    {
       question: "How much should an MSP charge?",
       answer:
-        "Enough to cover your cost per user or device and leave your target margin. That number depends on your support time, tool stack, overheads and region, so a price from another provider is not a reliable guide. Work out your own cost first.",
+        "Enough to cover your cost per user or device and leave your target margin. That number depends on your support time, tool stack, overheads and region, so a price from another provider is only a sanity check. Work out your own cost first.",
     },
     {
       question: "What is the difference between margin and markup in MSP pricing?",
