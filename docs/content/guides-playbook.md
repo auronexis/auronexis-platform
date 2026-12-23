@@ -44,7 +44,6 @@ when that data is available. Move a topic to "Published" when its PR is opened.
 
 | # | Slug | Working title | Target searches |
 |---|---|---|---|
-| 8 | agency-retainer-reporting | How agencies show retainer value every month | retainer client reporting, agency client retention |
 | 9 | client-incident-report | How to report an incident to a client | incident report to client, client incident communication |
 | 10 | property-management-owner-reporting | Owner and board reporting for property managers | property management owner report |
 | 11 | client-portal-for-service-businesses | Does your service business need a client portal? | client portal software small business |
@@ -64,3 +63,4 @@ when that data is available. Move a topic to "Published" when its PR is opened.
 | 2026-11-25 | msp-client-reporting |
 | 2026-12-09 | client-deadline-tracking-accounting |
 | 2026-12-16 | facility-services-sla-reporting |
+| 2026-12-23 | agency-retainer-reporting |

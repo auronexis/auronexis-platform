@@ -2267,6 +2267,219 @@ const clientRetentionStrategies: GuideContent = {
   ],
 };
 
+const agencyRetainerReporting: GuideContent = {
+  slug: "agency-retainer-reporting",
+  path: GUIDE_ROUTES.agencyRetainerReporting,
+  title: "Retainer reporting: how agencies show retainer value every month",
+  seoTitle: "Retainer Reporting: Show Agency Value Monthly",
+  description:
+    "How agencies show retainer value every month: what a retainer report includes, how to report hours or credits used, and how to handle under- and over-use.",
+  summary:
+    "A monthly retainer report that clients read: outcomes first, delivered against agreed, hours or credits used, out-of-scope requests and the plan for next month.",
+  published: "2026-12-23",
+  updated: "2026-12-23",
+  readingMinutes: 9,
+  intro: [
+    "A retainer is a recurring fee a client pays an agency for an agreed amount of work or access each month: a set number of hours, a bundle of deliverables or credits, or an ongoing service such as content, ads management or website care. Retainer reporting is the monthly update that shows the client what that fee bought, what it achieved and what happens next.",
+    "Retainers tend to be questioned when the work becomes invisible: the client sees the same invoice every month, but not the work behind it. A clear retainer report makes the work visible before anyone has to ask. This guide shows what to include, how to report hours or credits used, what to say when a client uses much less or much more than agreed, and a simple monthly routine.",
+  ],
+  sections: [
+    {
+      heading: "The three questions every retainer report answers",
+      paragraphs: [
+        "Clients do not read a retainer report for detail. They read it to answer three questions, usually in this order, and often in the first minute:",
+      ],
+      bullets: [
+        "What did we get for the fee this month? The work delivered, compared with what the retainer includes.",
+        "Did it make a difference? Progress on the goals agreed at the start of the retainer, in the client's terms.",
+        "What happens next, and what do you need from us? The plan for next month and any approvals or input you are waiting for.",
+      ],
+      closing:
+        "If the report answers these three questions on its first page, many clients will not need the rest. The detail is still there for the person who checks it, and for you when the renewal comes.",
+    },
+    {
+      heading: "What to include in a monthly retainer report",
+      steps: [
+        {
+          title: "1. Summary",
+          text: "Three to five sentences in plain language: how the month went, the most important result and the one thing the client should act on. Write it last, after the rest of the report is done.",
+        },
+        {
+          title: "2. Progress against the agreed goals",
+          text: "Two or three goals from the retainer agreement or the last quarterly review, with this month's figure, last month's figure and a short comment. If a goal moved in the wrong direction, say so and say what you are changing.",
+        },
+        {
+          title: "3. Delivered against agreed",
+          text: "The deliverables or activities the retainer includes, and what was actually delivered. A short table works well: item, agreed per month, delivered, status. Anything carried over to next month is named, with the reason.",
+        },
+        {
+          title: "4. Retainer usage",
+          text: "Hours or credits used this month against what is included, broken down into three to five categories the client recognises, plus the running total for the quarter or the retainer term.",
+        },
+        {
+          title: "5. Requests outside the retainer",
+          text: "Work the client asked for that is not part of the agreement: what it was, whether you did it, and whether it was absorbed, billed separately or is waiting for approval.",
+        },
+        {
+          title: "6. Waiting on the client",
+          text: "Approvals, content, access or feedback you need, each with a date. This shows clearly where delays come from without making it an argument.",
+        },
+        {
+          title: "7. Next month",
+          text: "The planned work and key dates, so next month's report has something to be measured against.",
+        },
+      ],
+      links: [
+        { label: "Monthly client report outline", href: GUIDE_ROUTES.monthlyClientReportTemplate },
+        { label: "Client reporting: what to include and automate", href: GUIDE_ROUTES.automatedClientReporting },
+      ],
+    },
+    {
+      heading: "How to report hours or credits used",
+      paragraphs: [
+        "Retainer usage is the part many clients check most carefully, and it is easy to get wrong: either a single total with no breakdown, or a long export from the time tracking tool that nobody reads.",
+        "Group the time into a few categories that match what the client buys, such as strategy, content, campaign management, and reporting and meetings. Show this month, what is included and the running total for the period your agreement uses. If your retainer is based on deliverables or credits instead of hours, use the same layout with credits or items.",
+      ],
+      example: {
+        title: "Example — hours-based retainer, one month (example figures)",
+        lines: [
+          "Retainer: €6,000 per month for up to 40 hours",
+          "Strategy and planning: 6 h",
+          "Content production: 16 h",
+          "Campaign management: 8 h",
+          "Reporting and meetings: 4 h",
+          "Used this month: 6 + 16 + 8 + 4 = 34 h of 40 h (85%)",
+          "Quarter to date: 34 + 38 + 46 = 118 h of 120 h (98%)",
+        ],
+      },
+      closing:
+        "Keep the categories the same every month. When they change, month-to-month comparison breaks and the client has to learn the report again. Raw time entries can go into an appendix or be available on request.",
+      links: [{ label: "Billable hours & retainer rate calculator", href: MARKETING_ROUTES.billableHoursCalculator }],
+    },
+    {
+      heading: "Under-use and over-use: what to say",
+      paragraphs: [
+        "Usage that is far from the agreed amount is not a problem in itself, but it is a signal that needs a sentence in the report and, if it repeats, a conversation.",
+        "Under-use is the quieter risk. A client who pays for 40 hours and uses 25 for several months is paying more per hour of work than agreed, even if nobody says it yet. Find the reason: are you waiting on their approvals, has their priority shifted, or is the retainer simply larger than they need? Then propose something concrete, such as moving the unused capacity to a piece of work they have postponed, or adjusting the retainer at the next review. Only roll unused hours over if your agreement says so.",
+        "Over-use is the more visible risk. If the work regularly goes beyond what is included, the client gets used to it and your margin quietly shrinks. Report it every month, agree in writing which requests go beyond the retainer, and follow your agreement for overage: billed at an agreed rate, approved in advance, or absorbed as a deliberate goodwill decision that you name in the report.",
+      ],
+      example: {
+        title: "Example — what the numbers mean (example figures)",
+        lines: [
+          "Contracted rate: €6,000 ÷ 40 h = €150 per hour",
+          "Month with 34 h used: €6,000 ÷ 34 h ≈ €176 per hour used",
+          "Month with 46 h used: 6 h over the retainer",
+          "Overage at the contracted rate: 6 h × €150 = €900, billed or absorbed as agreed",
+        ],
+      },
+    },
+    {
+      heading: "Turn activity into value",
+      paragraphs: [
+        "A list of tasks proves that people were busy. It does not prove that the retainer was worth it. For each main item, add one sentence that links the work to a goal the client cares about, and keep the activity detail below it.",
+      ],
+      example: {
+        title: "Example — the same month, written two ways",
+        lines: [
+          "Activity only: \"Published 4 blog posts, sent 2 newsletters, updated 12 product pages.\"",
+          "With the value: \"The 12 updated product pages cover the range the client wants to sell more of this quarter; the two newsletters went to the new trial sign-ups we agreed to focus on.\"",
+        ],
+      },
+      closing:
+        "Be careful with cause and effect. If a figure went up, say what you did and what changed, but do not claim that your work alone caused it when other factors, such as seasonality, pricing or a sales campaign, also played a part. Clients notice overclaiming, and it costs trust in the months when results are weaker.",
+    },
+    {
+      heading: "A monthly retainer reporting routine",
+      steps: [
+        {
+          title: "Last working day of the month: close the time",
+          text: "Ask the team to finish their time entries or deliverable updates for the month, so usage is complete before you start writing.",
+        },
+        {
+          title: "Day 1–2: collect the figures",
+          text: "Pull usage per category, the status of each agreed deliverable, the goal figures and the list of requests outside the retainer.",
+        },
+        {
+          title: "Day 2–3: write the draft",
+          text: "Fill in the template, then write the summary. Flag anything unusual: usage far from the agreed amount, a goal moving the wrong way, a deliverable carried over twice.",
+        },
+        {
+          title: "Day 3: review",
+          text: "The account owner reads the draft as the client would, checks the figures and the tone, and removes internal notes. Fifteen minutes is usually enough with a fixed template.",
+        },
+        {
+          title: "Day 4–5: send and keep the record",
+          text: "Send the report with a short cover email that repeats the one action you need from the client. Keep each published report, so the renewal conversation can start from a record of the whole term.",
+        },
+      ],
+    },
+    {
+      heading: "Review the retainer itself every quarter",
+      paragraphs: [
+        "The monthly report shows how the retainer is used. Once a quarter, step back and check whether the retainer still fits: usage over three months, results against goals, the requests that fell outside the scope, and the effort and cost the account really takes compared with its fee. This is the right moment to move hours between categories, change the scope or adjust the price, with the evidence from the monthly reports on the table.",
+      ],
+      links: [
+        { label: "How to run a quarterly business review", href: GUIDE_ROUTES.quarterlyBusinessReview },
+        { label: "Client profitability analysis", href: GUIDE_ROUTES.clientProfitabilityAnalysis },
+        { label: "Client retention strategies", href: GUIDE_ROUTES.clientRetentionStrategies },
+      ],
+    },
+    {
+      heading: "Common mistakes",
+      bullets: [
+        "Reporting only a total number of hours, with no breakdown and no link to results.",
+        "Sending a raw export from the time tracking or analytics tool instead of a report.",
+        "Changing the report layout every month, so nothing can be compared.",
+        "Doing out-of-scope work quietly, then raising it for the first time at the renewal.",
+        "Hiding under-use until the client notices it themselves.",
+        "Claiming every good result as the agency's work.",
+        "Sending the report late, so it arrives when the client is already looking at next month.",
+      ],
+    },
+  ],
+  productFit: {
+    heading: "Where Auroranexis fits",
+    paragraphs: [
+      "Auroranexis is client operations software for agencies, MSPs and other service businesses. Its Reports module gives you report templates with configurable sections, scheduled generation and a draft, review and publish workflow, with PDF export and delivery through a client portal. Each client sees only what you publish, and you keep a history of every report sent. Profitability views put delivery effort next to each client's revenue context, so you can prepare a quarterly retainer review with the evidence in one place.",
+      "Auroranexis is not a time tracking or accounting tool: hours used still come from the system your team logs time in. AI-assisted narrative is available for executive reports, and a person reviews before anything is published. Plans start at €179 per month for up to 25 clients, including the client portal and the AI report assistant; the Business plan from €599 per month adds SLA tracking and risk and incident management. You can start a 7-day free trial of the Business plan without a credit card, and the first customers get launch pricing for 3 months.",
+    ],
+    links: [
+      { label: "Client reports", href: FEATURE_ROUTES.reports },
+      { label: "Client portal", href: FEATURE_ROUTES.clientPortal },
+      { label: "Client profitability", href: FEATURE_ROUTES.profitability },
+      { label: "For marketing agencies", href: USE_CASE_ROUTES.marketingAgencies },
+      { label: "Pricing", href: MARKETING_ROUTES.pricing },
+    ],
+  },
+  faq: [
+    {
+      question: "What is retainer reporting?",
+      answer:
+        "Retainer reporting is the regular, usually monthly, update an agency gives a retainer client: the work delivered against what the retainer includes, the hours or credits used, progress on the agreed goals, requests outside the scope and the plan for next month.",
+    },
+    {
+      question: "What should a retainer report include?",
+      answer:
+        "A short summary, progress against two or three agreed goals, delivered against agreed, retainer usage by category with a running total, requests outside the retainer, what you are waiting on from the client, and the plan for next month.",
+    },
+    {
+      question: "How do you show the value of a retainer to a client?",
+      answer:
+        "Start with results against the goals agreed at the start, then show the work that led to them. For each main item, add one sentence that links it to something the client cares about, and keep the activity detail and the hours below that.",
+    },
+    {
+      question: "What should you do when a client uses less of the retainer than agreed?",
+      answer:
+        "Mention it in the report and find the reason, such as delayed approvals, a change in priorities or a retainer that is too large. Propose moving the capacity to postponed work or adjusting the retainer at the next review. Roll unused hours over only if your agreement allows it.",
+    },
+    {
+      question: "How often should agencies send retainer reports?",
+      answer:
+        "Monthly is the usual rhythm, sent within the first few working days of the next month, with a broader review of the retainer every quarter. Some clients also want a short weekly update during busy periods.",
+    },
+  ],
+};
+
 export const GUIDES: readonly GuideContent[] = [
   automatedClientReporting,
   clientProfitabilityAnalysis,
@@ -2280,6 +2493,7 @@ export const GUIDES: readonly GuideContent[] = [
   facilityServicesSlaReporting,
   mspPricingModels,
   clientRetentionStrategies,
+  agencyRetainerReporting,
 ];
 
 export const GUIDE_PAGES: Record<string, GuideContent> = Object.fromEntries(
