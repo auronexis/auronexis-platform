@@ -324,7 +324,7 @@ export default function AgencyAnalyticsAlternativePage() {
 
       <MarketingCta
         title="See your client portfolio in one place"
-        description="Try Auroranexis for 7 days on the Business plan — no payment details, ends automatically."
+        description="Start on the Free plan for up to 5 clients, with a 7-day Business trial included. No payment details needed."
         href="/signup"
         label="Start free trial"
       />

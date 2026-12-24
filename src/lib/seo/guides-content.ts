@@ -183,7 +183,7 @@ const automatedClientReporting: GuideContent = {
     heading: "Where Auroranexis fits",
     paragraphs: [
       "Auroranexis is client operations software for service businesses, and automated client reporting is one of its core modules. Each report belongs to one client and one reporting period. Templates define the structure, and generating a draft fills in metrics and a default narrative from the workspace — health signals, SLA outcomes, incidents and open risks. Your team reviews and edits, then publishes to the client portal, as a PDF or by email where configured. Recurring schedules create the next draft, but nothing is sent to a client without review. AI-assisted summaries are optional; reporting works without them.",
-      "Auroranexis is not a marketing analytics dashboard. If your reports are mainly ad and SEO metrics, a marketing reporting tool will suit you better. Plans start at €179 per month for up to 25 clients.",
+      "Auroranexis is not a marketing analytics dashboard. If your reports are mainly ad and SEO metrics, a marketing reporting tool will suit you better. A Free plan covers up to 5 clients; paid plans start at €179 per month for up to 25 clients.",
     ],
     links: [
       { label: "Automated client reporting", href: SOLUTION_ROUTES.aiReporting },
@@ -662,7 +662,7 @@ const customerHealthScore: GuideContent = {
     heading: "Where Auroranexis fits",
     paragraphs: [
       "Auroranexis is client operations software for service businesses. It derives client health indicators from the operational records in your workspace — incident volume, open risks, SLA performance and delivery activity — so health is based on evidence rather than check-in notes. Scoring is rule-based and shows the signals behind every rating; it is not a black-box AI score. You can configure thresholds and assign an owner per client, see health trends across the portfolio on dashboards, export summaries for quarterly reviews, and decide what each client sees in the client portal.",
-      "Auroranexis is not a product analytics tool. If you sell software and want to score in-app usage, a customer success platform built for software companies will suit you better. Plans start at €179 per month for up to 25 clients; the incident, risk and SLA modules that feed many health signals are part of the Business and Enterprise plans, starting at €599 per month.",
+      "Auroranexis is not a product analytics tool. If you sell software and want to score in-app usage, a customer success platform built for software companies will suit you better. A Free plan covers up to 5 clients; paid plans start at €179 per month for up to 25 clients; the incident, risk and SLA modules that feed many health signals are part of the Business and Enterprise plans, starting at €599 per month.",
     ],
     links: [
       { label: "Customer health score software", href: SOLUTION_ROUTES.customerHealthScore },
@@ -867,7 +867,7 @@ const clientChurnWarningSigns: GuideContent = {
     heading: "Where Auroranexis fits",
     paragraphs: [
       "Auroranexis is client operations software for service businesses. It brings many of the signals in this guide into one workspace: client health indicators built from operational records, incidents, open risks, SLA performance, report engagement and portal usage where configured, plus an activity history for every client. Health scoring is rule-based and shows the evidence behind each rating, so your team can see which clients show declining signals and why, and prepare account reviews with facts rather than notes.",
-      "Auroranexis does not read your email or judge the tone of client messages, and it is not a CRM. Signals such as a changed contact or a question about the notice period still need to be noticed and recorded by your team. Plans start at €179 per month for up to 25 clients; the incident, risk and SLA modules are part of the Business and Enterprise plans, starting at €599 per month. You can also start a 7-day free trial; the first customers get launch pricing.",
+      "Auroranexis does not read your email or judge the tone of client messages, and it is not a CRM. Signals such as a changed contact or a question about the notice period still need to be noticed and recorded by your team. A Free plan covers up to 5 clients; paid plans start at €179 per month for up to 25 clients; the incident, risk and SLA modules are part of the Business and Enterprise plans, starting at €599 per month. You can also start a 7-day free trial; the first customers get launch pricing.",
     ],
     links: [
       { label: "Customer success tools", href: FEATURE_ROUTES.customerSuccess },
@@ -1083,7 +1083,7 @@ const quarterlyBusinessReview: GuideContent = {
     heading: "Where Auroranexis fits",
     paragraphs: [
       "Auroranexis is client operations software for service businesses. It keeps much of what you need for a QBR in one workspace: published client reports with a history per client, SLA results, incidents and open risks, client health indicators with the signals behind each rating, and an activity timeline. Reports are built from templates, can be scheduled, reviewed before publishing, exported as PDF and shared in the client portal, where you control what each client sees.",
-      "Auroranexis does not run the meeting for you, and it is not a presentation or slide tool: the conversation, the questions and the follow-up are still your team's work. Plans start at €179 per month for up to 25 clients; SLA tracking and the risk and incident modules are part of the Business and Enterprise plans, starting at €599 per month. You can start a 7-day free trial; the first customers get launch pricing.",
+      "Auroranexis does not run the meeting for you, and it is not a presentation or slide tool: the conversation, the questions and the follow-up are still your team's work. A Free plan covers up to 5 clients; paid plans start at €179 per month for up to 25 clients; SLA tracking and the risk and incident modules are part of the Business and Enterprise plans, starting at €599 per month. You can start a 7-day free trial; the first customers get launch pricing.",
     ],
     links: [
       { label: "Report templates and publishing", href: FEATURE_ROUTES.reports },
@@ -1269,7 +1269,7 @@ const monthlyClientReportTemplate: GuideContent = {
     heading: "Where Auroranexis fits",
     paragraphs: [
       "Auroranexis is client operations software for service businesses, and recurring client reports are one of its core modules. Report templates have configurable sections and branding, so you can set up an outline like the one above once and use it for every client. Depending on the template, reports can include incidents, risks, SLA outcomes and delivery metrics from your workspace. Your team generates a draft, reviews and edits it, then publishes it to the client portal, where you control what each client sees, or exports it as a PDF. Schedules create recurring reports, and a history of every published report is kept per client.",
-      "Auroranexis prepares the structure and the figures; the summary and the judgement in it remain your team's work. It is not a slide design or marketing analytics tool. AI-assisted narrative is optional and available for executive reports, and a person still reviews before anything is published. Plans start at €179 per month for up to 25 clients; SLA tracking and the risk and incident modules are part of the Business and Enterprise plans, starting at €599 per month. You can start a 7-day free trial; the first customers get launch pricing.",
+      "Auroranexis prepares the structure and the figures; the summary and the judgement in it remain your team's work. It is not a slide design or marketing analytics tool. AI-assisted narrative is optional and available for executive reports, and a person still reviews before anything is published. A Free plan covers up to 5 clients; paid plans start at €179 per month for up to 25 clients; SLA tracking and the risk and incident modules are part of the Business and Enterprise plans, starting at €599 per month. You can start a 7-day free trial; the first customers get launch pricing.",
     ],
     links: [
       { label: "Report templates and publishing", href: FEATURE_ROUTES.reports },
@@ -1468,7 +1468,7 @@ const clientDeadlineTrackingAccounting: GuideContent = {
     heading: "Where Auroranexis fits",
     paragraphs: [
       "Auroranexis is client operations software for service businesses, including accounting, bookkeeping and payroll firms. It is not a deadline calendar or practice management tool, and it does not calculate or import official due dates; keep your deadline register in the system you use for that work. Auroranexis sits next to it as a client operations layer: a record of open issues and risks per client (for example, a client who keeps sending records late), response commitments per client tier, a portfolio dashboard that shows partners which clients need attention, scheduled client reports with PDF export, a client portal for sharing status and reports, and automation workflows with triggers and actions for operational follow-up.",
-      "Plans start at €179 per month for up to 25 clients. The Business plan, from €599 per month for up to 100 clients, adds SLA tracking per contract and risk and incident management; larger client books are covered by the Enterprise plan with custom limits. You can start a 7-day free trial of the Business plan without a credit card, and the first customers get launch pricing for 3 months.",
+      "A Free plan covers up to 5 clients; paid plans start at €179 per month for up to 25 clients. The Business plan, from €599 per month for up to 100 clients, adds SLA tracking per contract and risk and incident management; larger client books are covered by the Enterprise plan with custom limits. You can start a 7-day free trial of the Business plan without a credit card, and the first customers get launch pricing for 3 months.",
     ],
     links: [
       { label: "Auroranexis for accounting and bookkeeping firms", href: INDUSTRY_ROUTES.accounting },
@@ -1650,7 +1650,7 @@ const mspClientReporting: GuideContent = {
     heading: "Where Auroranexis fits",
     paragraphs: [
       "Auroranexis is client operations software for service businesses, including MSPs and IT service providers. It is not a remote monitoring, backup or service desk tool, and it does not have native connectors to them; your technical data stays in those systems. Auroranexis sits on top of the client relationship: report templates with configurable sections and branding, scheduled reports, a draft-review-publish workflow, PDF export, and a client portal where you control what each client sees. Depending on the template, reports can include incidents, risks, SLA outcomes and delivery metrics you track in the workspace, and a history of every published report is kept per client.",
-      "Plans start at €179 per month for up to 25 clients. SLA tracking per contract and the risk and incident modules are part of the Business and Enterprise plans, starting at €599 per month. You can start a 7-day free trial of the Business plan without a credit card; the first customers get launch pricing for 3 months.",
+      "A Free plan covers up to 5 clients; paid plans start at €179 per month for up to 25 clients. SLA tracking per contract and the risk and incident modules are part of the Business and Enterprise plans, starting at €599 per month. You can start a 7-day free trial of the Business plan without a credit card; the first customers get launch pricing for 3 months.",
     ],
     links: [
       { label: "Report templates and publishing", href: FEATURE_ROUTES.reports },
@@ -2073,7 +2073,7 @@ const mspPricingModels: GuideContent = {
     heading: "Where Auroranexis fits",
     paragraphs: [
       "Auroranexis is client operations software for service businesses, including MSPs and IT service providers. It is not a PSA, billing or remote monitoring tool and does not replace them. It keeps the client relationship in one place: SLA tracking per contract, incidents and risks, client health scores with the reasons behind them, reports and a client portal, and profitability context that shows which clients take more effort than their contract value suggests. That is the record you need when a price review or renewal comes up.",
-      "Plans start at €179 per month for up to 25 clients. SLA tracking per contract and the risk and incident modules are part of the Business and Enterprise plans, starting at €599 per month. You can start a 7-day free trial of the Business plan without a credit card, or look around the live demo with sample data first.",
+      "A Free plan covers up to 5 clients; paid plans start at €179 per month for up to 25 clients. SLA tracking per contract and the risk and incident modules are part of the Business and Enterprise plans, starting at €599 per month. You can start a 7-day free trial of the Business plan without a credit card, or look around the live demo with sample data first.",
     ],
     links: [
       { label: "Free MSP pricing calculator", href: MARKETING_ROUTES.mspPricingCalculator },
@@ -2246,7 +2246,7 @@ const clientRetentionStrategies: GuideContent = {
     heading: "Where Auroranexis fits",
     paragraphs: [
       "Auroranexis is client operations software for service businesses. It brings many of the signals in this guide into one workspace: client health indicators built from operational records, incidents, open risks, SLA performance and report engagement, plus an activity history for every client. Health scoring is rule-based and shows the evidence behind each rating, so your team can see which clients need attention and why, and prepare reviews and renewals with facts.",
-      "Auroranexis is not a CRM and does not read your email; signals such as a changed contact still need to be recorded by your team. Plans start at €179 per month for up to 25 clients; the incident, risk and SLA modules are part of the Business and Enterprise plans, starting at €599 per month. You can start a 7-day free trial, or look around the live demo with sample data first.",
+      "Auroranexis is not a CRM and does not read your email; signals such as a changed contact still need to be recorded by your team. A Free plan covers up to 5 clients; paid plans start at €179 per month for up to 25 clients; the incident, risk and SLA modules are part of the Business and Enterprise plans, starting at €599 per month. You can start a 7-day free trial, or look around the live demo with sample data first.",
     ],
     links: [
       { label: "Customer health score software", href: SOLUTION_ROUTES.customerHealthScore },
@@ -2458,7 +2458,7 @@ const agencyRetainerReporting: GuideContent = {
     heading: "Where Auroranexis fits",
     paragraphs: [
       "Auroranexis is client operations software for agencies, MSPs and other service businesses. Its Reports module gives you report templates with configurable sections, scheduled generation and a draft, review and publish workflow, with PDF export and delivery through a client portal. Each client sees only what you publish, and you keep a history of every report sent. Profitability views put delivery effort next to each client's revenue context, so you can prepare a quarterly retainer review with the evidence in one place.",
-      "Auroranexis is not a time tracking or accounting tool: hours used still come from the system your team logs time in. AI-assisted narrative is available for executive reports, and a person reviews before anything is published. Plans start at €179 per month for up to 25 clients, including the client portal and the AI report assistant; the Business plan from €599 per month adds SLA tracking and risk and incident management. You can start a 7-day free trial of the Business plan without a credit card, and the first customers get launch pricing for 3 months.",
+      "Auroranexis is not a time tracking or accounting tool: hours used still come from the system your team logs time in. AI-assisted narrative is available for executive reports, and a person reviews before anything is published. A Free plan covers up to 5 clients; paid plans start at €179 per month for up to 25 clients, including the client portal and the AI report assistant; the Business plan from €599 per month adds SLA tracking and risk and incident management. You can start a 7-day free trial of the Business plan without a credit card, and the first customers get launch pricing for 3 months.",
     ],
     links: [
       { label: "Client reports", href: FEATURE_ROUTES.reports },

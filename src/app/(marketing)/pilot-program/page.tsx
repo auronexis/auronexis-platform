@@ -114,7 +114,7 @@ export default async function PilotProgramPage() {
 
       <MarketingCta
         title="Prefer to try it on your own first?"
-        description="Start a 7-day free trial of the Business plan. No credit card, no payment details, and the trial ends automatically."
+        description="Start a 7-day free trial of the Business plan. No credit card, no payment details; the trial ends automatically and the workspace stays on the Free plan."
         href="/signup"
         label="Start 7-day free trial"
       />
