@@ -224,7 +224,7 @@ export const AUDIENCE_PAGES: Record<string, LandingPageContent> = {
       "Business: up to 100 clients with risk, incident, SLA, escalation rules, and automation engine",
       "Enterprise: custom client limits, dedicated onboarding, priority support, and plan overrides",
       "White-label portal branding on Professional and above for client-facing delivery",
-      "7-day free trial, and launch pricing for the first customers",
+      "Free plan for up to 5 clients, a 7-day free trial, and launch pricing for the first customers",
     ],
     benefits: [
       {

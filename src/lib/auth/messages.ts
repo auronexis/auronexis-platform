@@ -16,7 +16,7 @@ export const AUTH_MESSAGES = {
   GENERIC_ERROR: "Something went wrong. Please try again.",
   SIGNUP_SUCCESS: "Account created successfully. You can now sign in.",
   SIGNUP_TRIAL_STARTED:
-    "Account created. Your 7-day free trial of the Business plan has started — sign in to set up your workspace. No payment details needed; the trial ends automatically.",
+    "Account created. Your 7-day free trial of the Business plan has started — sign in to set up your workspace. No payment details needed; the trial ends automatically and the workspace then stays on the Free plan.",
   SIGNUP_TRIAL_PENDING:
     "Account created. Your free trial could not be activated automatically — email support@auroranexis.com and we will activate it for you.",
   SIGNUP_TRIAL_UNAVAILABLE:

@@ -74,7 +74,7 @@ export default function LiveDemoPage() {
 
       <MarketingCta
         title="Now try it with your own clients"
-        description="Start a 7-day free trial on the Business plan — no payment details, ends automatically. Launch prices apply for the first customers."
+        description="Start a 7-day free trial on the Business plan — no payment details. Afterwards the Free plan stays available for up to 5 clients. Launch prices apply for the first customers."
         href="/signup"
         label="Start free trial"
       />

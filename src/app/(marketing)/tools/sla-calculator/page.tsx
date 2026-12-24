@@ -162,7 +162,7 @@ export default function SlaCalculatorPage() {
 
       <MarketingCta
         title="Track SLAs for every client in one place"
-        description="Auroranexis keeps SLA targets, incidents and client reports per client. Try it for 7 days on the Business plan — no payment details, ends automatically."
+        description="Auroranexis keeps SLA targets, incidents and client reports per client. Start free for up to 5 clients, with a 7-day Business trial included — no payment details."
         href="/signup"
         label="Start free trial"
       />

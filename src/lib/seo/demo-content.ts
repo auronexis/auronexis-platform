@@ -37,7 +37,7 @@ export const LIVE_DEMO_PAGE = {
     {
       question: "Can I try it with my own clients?",
       answer:
-        "Yes. Start the 7-day free trial: it gives you a full workspace on the Business plan without payment details and ends automatically.",
+        "Yes. Start the 7-day free trial: it gives you a full workspace on the Business plan without payment details, ends automatically and then continues on the Free plan for up to 5 clients.",
     },
     {
       question: "Who is Auroranexis for?",

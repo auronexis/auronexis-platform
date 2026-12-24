@@ -63,7 +63,7 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
   description:
     "Swydo, DashThis, Databox, Whatagraph, Klipfolio, Porter Metrics, Supermetrics, ReportGarden, Google Data Studio and Auroranexis: what each AgencyAnalytics alternative is for, what it costs, and when AgencyAnalytics itself is the better choice. Every price is taken from the vendor's own pricing page and dated.",
   metaDescription:
-    "10 AgencyAnalytics alternatives with prices from each vendor: Swydo, DashThis, Databox, Klipfolio, Porter Metrics, free options and more. Checked December 2026.",
+    "10 AgencyAnalytics alternatives with prices from each vendor: Swydo, DashThis, Databox, Klipfolio, Porter Metrics, free plans and more. Checked December 2026.",
   intro:
     "Agencies usually search for an AgencyAnalytics alternative for one of two reasons: the per-client price adds up as the client list grows, or they need more than marketing dashboards — a way to see which clients are at risk, whether service levels are met and what was delivered. Below are ten alternatives with their published prices, including two free options, followed by AgencyAnalytics pricing and a closer comparison with Auroranexis, so you can decide which one fits your work.",
   rows: [
@@ -78,6 +78,11 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
       competitor: "Per client: USD 20 per client per month, billed annually (Core plan); volume pricing from 25 clients",
       auroranexis:
         "Per workspace: Professional EUR 179/month (up to 25 clients, 3 team members), Business EUR 599/month (up to 100 clients, 10 team members); VAT added at checkout",
+    },
+    {
+      criterion: "Free plan",
+      competitor: "None listed on the pricing page; paid plans only",
+      auroranexis: "Free plan: up to 5 clients and 1 team member, with client reports, PDF export and the client portal; no time limit",
     },
     {
       criterion: "Free trial",
@@ -129,7 +134,7 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     {
       criterion: "Refunds",
       competitor: "30-day money-back guarantee",
-      auroranexis: "Trial ends automatically without charge; paid plans follow the published refund and cancellation policy",
+      auroranexis: "Trial ends automatically without charge and the workspace stays on the Free plan; paid plans follow the published refund and cancellation policy",
     },
   ],
   costExample: {
@@ -200,7 +205,7 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     {
       question: "Is there a free AgencyAnalytics alternative?",
       answer:
-        `Yes, with limits. As of ${CHECKED}, Google Data Studio (formerly Looker Studio) is available at no charge for report creators and viewers; marketing data from sources other than Google usually needs a paid connector. Porter Metrics has a free plan with 3 connected accounts and 30 days of historical data. Neither includes the scheduled, white-labeled client reports AgencyAnalytics sells.`,
+        `Yes, with limits. As of ${CHECKED}, Google Data Studio (formerly Looker Studio) is available at no charge for report creators and viewers; marketing data from sources other than Google usually needs a paid connector. Porter Metrics has a free plan with 3 connected accounts and 30 days of historical data. Neither includes the scheduled, white-labeled client reports AgencyAnalytics sells. Auroranexis has a Free plan for up to 5 clients with client reports, PDF export and a client portal, but it does not import marketing data, so it is not a free replacement for marketing dashboards.`,
     },
     {
       question: "What is the difference between DashThis and AgencyAnalytics?",
@@ -210,7 +215,7 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     {
       question: "Is Auroranexis cheaper than AgencyAnalytics?",
       answer:
-        `The pricing models differ: AgencyAnalytics charges per client (USD 20 per client per month on annual billing as of ${CHECKED}), Auroranexis charges per workspace (EUR 179 per month for up to 25 clients). Which is cheaper depends on your client count, team size and currency.`,
+        `The pricing models differ: AgencyAnalytics charges per client (USD 20 per client per month on annual billing as of ${CHECKED}), Auroranexis charges per workspace (free for up to 5 clients, EUR 179 per month for up to 25 clients). Which is cheaper depends on your client count, team size and currency.`,
     },
     {
       question: "What does AgencyAnalytics cost for 10 or 25 clients?",
@@ -225,7 +230,7 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     {
       question: "Can I try Auroranexis for free?",
       answer:
-        "Yes. The 7-day trial gives you the Business plan without payment details and ends automatically. One trial per company. To look around first, the live demo at auroranexis.com/demo runs on sample data and needs no sign-up.",
+        "Yes. The Free plan covers up to 5 clients and 1 team member with no time limit. New workspaces also get a 7-day trial of the Business plan without payment details; it ends automatically and the workspace stays on the Free plan. One trial per company. To look around first, the live demo at auroranexis.com/demo runs on sample data and needs no sign-up.",
     },
     {
       question: "Can I move my clients from AgencyAnalytics to Auroranexis?",
@@ -314,7 +319,7 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
         href: MARKETING_ROUTES.pricing,
         bestFor:
           "Running client accounts rather than marketing reports: health score per client, SLAs, incidents, risks, client reports and a client portal",
-        pricing: "Professional EUR 179 per month for up to 25 clients; Business EUR 599 per month for up to 100 clients; 7-day free trial without payment details",
+        pricing: "Free plan for up to 5 clients; Professional EUR 179 per month for up to 25 clients; Business EUR 599 per month for up to 100 clients; 7-day free trial without payment details",
       },
     ],
   },
