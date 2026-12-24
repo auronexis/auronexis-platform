@@ -137,7 +137,7 @@ test("PAGE_SEO registry has unique titles for critical pages", () => {
   const routes = readSource("src/lib/seo/routes.ts");
   const titles = [...routes.matchAll(/title:\s*"([^"]+)"/g)].map((match) => match[1]);
   const critical = [
-    "Pricing – Plans from €179/month",
+    "Pricing – Free Plan & Plans from €179/month",
     "Client Operations Features for Agencies & MSPs",
     "Enterprise Client Operations for MSPs & Agencies",
     "Integrations for Agency Operations Platforms",
@@ -606,7 +606,7 @@ test("P0 category capture: money-page titles use searchable buyer terms", () => 
   const home = readSource("src/app/(marketing)/page.tsx");
   const pricing = readSource("src/app/(marketing)/pricing/page.tsx");
   assert.match(routes, /title: "Client Operations & Client Reporting Software"/);
-  assert.match(routes, /title: "Pricing – Plans from €179\/month"/);
+  assert.match(routes, /title: "Pricing – Free Plan & Plans from €179\/month"/);
   assert.match(solution, /title: "Customer Health Score Software for MSPs"/);
   assert.match(solution, /title: "SLA Tracking for MSPs"/);
   assert.match(solution, /title: "Automated Client Reporting Software"/);

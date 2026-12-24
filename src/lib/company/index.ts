@@ -93,5 +93,6 @@ export {
   formatVatLine,
   LEGAL_ADDRESS_BLOCK,
   LEGAL_LAST_UPDATED,
+  TERMS_LAST_UPDATED,
   LEGAL_UI_LABELS,
 } from "@/lib/company/company-legal";

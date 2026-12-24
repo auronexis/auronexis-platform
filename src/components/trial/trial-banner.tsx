@@ -47,8 +47,9 @@ export function TrialBanner({ trial, hasPaidSubscription }: TrialBannerProps) {
       className="flex flex-col gap-3 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-sm sm:flex-row sm:items-center sm:justify-between"
     >
       <p>
-        <span className="font-semibold">Your free trial has ended.</span> Your workspace and data are kept.
-        Choose a plan to keep adding clients, reports and SLA records.
+        <span className="font-semibold">Your free trial has ended.</span> Your workspace and data are kept,
+        and you are now on the Free plan (up to 5 clients, 1 team member). Choose a paid plan to unlock
+        templates, scheduling, AI features and SLA records.
       </p>
       <Link
         href={PLANS_HREF}

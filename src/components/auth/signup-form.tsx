@@ -29,8 +29,8 @@ export function SignUpForm() {
         <h1 className="text-2xl font-semibold tracking-tight text-slate-950">Start your 7-day free trial</h1>
         <p className="mt-2 text-sm leading-relaxed text-slate-700">
           Business plan for 7 days, up to 10 clients. No credit card or payment details. The trial ends
-          automatically and nothing is charged unless you choose a plan. For businesses only; one trial
-          per company.
+          automatically and the workspace stays on the Free plan (up to 5 clients). Nothing is charged
+          unless you choose a paid plan. For businesses only; one trial per company.
         </p>
       </div>
 

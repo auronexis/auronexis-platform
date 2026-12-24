@@ -53,7 +53,7 @@ It is software that a service business's own team uses, not an outsourcing servi
 
 - What is Auroranexis? Client operations software: one workspace with a health score per client (with the reasons behind it), SLA tracking per contract, incident and risk records, client reports and a client portal.
 - How is it priced? Per workspace, not per client. Professional is ${PROFESSIONAL_PRICE} per month for up to 25 clients and 3 team members; all plans are listed at ${base}${MARKETING_ROUTES.pricing}.
-- Can I try it without talking to sales? Yes: a live demo on sample data without sign-up (${base}${MARKETING_ROUTES.liveDemo}) and a 7-day free trial without a credit card (${base}/signup).
+- Can I try it without talking to sales? Yes: a live demo on sample data without sign-up (${base}${MARKETING_ROUTES.liveDemo}) and a 7-day free trial without a credit card, followed by the Free plan (${base}/signup).
 - Does it send reports to clients automatically? It drafts client reports and updates from workspace data on a schedule; the team reviews them before anything is sent.
 - Is it a marketing analytics dashboard? No. It reports on the service itself (work delivered, response and resolution times, incidents, risks). For ad, SEO and social metrics, a marketing reporting tool is the better fit.
 - How do I contact the team? By email: ${SALES_EMAIL}; questions are answered in writing.
@@ -64,7 +64,9 @@ Prices are list prices per workspace (see ${base}${MARKETING_ROUTES.pricing}):
 
 ${planLines}
 
-Every new workspace starts with a 7-day free trial of the Business plan (up to 10 clients). No credit card or payment details are needed and the trial ends automatically: ${base}/signup
+A Free plan is available at no charge and without a time limit: up to 5 clients and 1 team member, with client records, client reports with PDF export, the client portal and a basic activity feed.
+
+Every new workspace starts with a 7-day free trial of the Business plan (up to 10 clients). No credit card or payment details are needed; the trial ends automatically and the workspace then stays on the Free plan: ${base}/signup
 
 ## Launch pricing
 

@@ -110,9 +110,9 @@ const STATIC_PAGE_SEO: Record<string, { title: string; description: string }> = 
       "Frequently asked questions about Auroranexis — billing, security, AI, client portal, reports, integrations, and enterprise plans.",
   },
   [MARKETING_ROUTES.pricing]: {
-    title: "Pricing – Plans from €179/month",
+    title: "Pricing – Free Plan & Plans from €179/month",
     description:
-      "Professional €179/mo, Business €599/mo, Enterprise from €1,799/mo — client operations software with health scores, SLA tracking, incidents, and reporting.",
+      "Free plan for up to 5 clients. Professional €179/mo, Business €599/mo, Enterprise €1,799/mo: client health scores, SLA tracking, incidents, reporting.",
   },
   [MARKETING_ROUTES.enterprise]: {
     title: "Enterprise Client Operations for MSPs & Agencies",

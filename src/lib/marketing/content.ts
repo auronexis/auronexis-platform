@@ -210,6 +210,23 @@ export const PUBLIC_PRICING_PLANS = [
   },
 ] as const;
 
+/**
+ * Public Free plan card — mirrors the starter (unpaid baseline) limits in
+ * src/lib/plans/features.ts and Terms section 10b. Keep all three in sync.
+ */
+export const PUBLIC_FREE_PLAN = {
+  name: "Free",
+  price: "€0",
+  period: "/ month",
+  description: "For freelancers and small teams starting with a few clients. No time limit and no credit card.",
+  highlights: [
+    "Up to 5 clients · 1 team member",
+    "Client records and activity feed",
+    "Client reports with PDF export",
+    "Client portal",
+  ],
+} as const;
+
 /** Copy-only footnote for public pricing pages — invite-only programs are not listed here. */
 export const PUBLIC_PRICING_NOTE =
   "All prices in EUR per month. VAT is calculated at checkout from your company's billing details. Contact sales for custom enterprise agreements.";
