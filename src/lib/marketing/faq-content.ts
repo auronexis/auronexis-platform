@@ -201,8 +201,12 @@ export const FAQ_TOPICS: readonly FaqTopic[] = [
     title: "Pricing",
     items: [
       {
+        question: "Is there a free plan?",
+        answer: "Yes. The Free plan costs nothing and has no time limit: up to 5 clients and 1 team member, with client records, client reports with PDF export, the client portal, and a basic activity feed. No credit card is needed. Paid plans add templates, scheduling, email delivery, integrations, AI features, SLA tracking, and incident management.",
+      },
+      {
         question: "Is there a free trial?",
-        answer: "Yes. Every new workspace gets a 7-day free trial of the Business plan (up to 10 clients and 3 team members). No credit card or payment details are needed, and the trial ends automatically — nothing is charged unless you choose a plan. One trial per company.",
+        answer: "Yes. Every new workspace gets a 7-day free trial of the Business plan (up to 10 clients and 3 team members). No credit card or payment details are needed, and the trial ends automatically. Afterwards the workspace stays on the Free plan; nothing is charged unless you choose a paid plan. One trial per company.",
       },
       {
         question: "What is included in Enterprise?",

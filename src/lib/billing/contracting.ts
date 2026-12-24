@@ -13,7 +13,7 @@ import {
 
 export { DPA_DOCUMENT_VERSION, DPA_EXTERNAL_REVIEW_STATUS };
 
-export const TERMS_DOCUMENT_VERSION = "terms-2026-08-23" as const;
+export const TERMS_DOCUMENT_VERSION = "terms-2026-12-24" as const;
 
 /** @deprecated Use DPA_EXTERNAL_REVIEW_STATUS — kept as alias for internal gates. */
 export const DPA_FULL_TEXT_STATUS = DPA_EXTERNAL_REVIEW_STATUS;

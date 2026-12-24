@@ -63,3 +63,6 @@ export const LEGAL_ADDRESS_BLOCK = formatLegalAddressBlock();
 
 /** Shared last-updated stamp for legal pages. */
 export const LEGAL_LAST_UPDATED = "October 27, 2026";
+
+/** Last-updated stamp for the Terms of Service (Free plan added). */
+export const TERMS_LAST_UPDATED = "December 24, 2026";

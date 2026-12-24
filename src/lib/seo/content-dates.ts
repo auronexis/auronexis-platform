@@ -20,8 +20,10 @@ export const CONTENT_DATE_RULES: readonly ContentDateRule[] = [
   { match: exact("/careers"), date: "2026-07-12" },
   { match: exact("/status"), date: "2026-10-15" },
   // Terms, privacy and other legal pages — legal-content.ts last changed 2026-10-27.
+  // Terms of Service — Free plan section added 2026-12-24.
+  { match: exact("/terms"), date: "2026-12-24" },
   {
-    match: exact("/terms", "/privacy", "/cookies", "/imprint", "/refund-policy", "/acceptable-use", "/security-policy"),
+    match: exact("/privacy", "/cookies", "/imprint", "/refund-policy", "/acceptable-use", "/security-policy"),
     date: "2026-10-27",
   },
   // Long-form guides — keep in sync with `updated` in guides-content.ts. The hub uses the
@@ -57,6 +59,8 @@ export const CONTENT_DATE_RULES: readonly ContentDateRule[] = [
       ].includes(route),
     date: "2026-10-28",
   },
+  // Pricing — Free plan made public 2026-12-24.
+  { match: exact("/pricing"), date: "2026-12-24" },
   // Marketing, landing, industry and docs pages — SEO copy and positioning update 2026-10-21.
   {
     match: prefix(

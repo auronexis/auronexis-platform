@@ -8,6 +8,7 @@ import {
   formatSupportContactLine,
   formatVatLine,
   LEGAL_LAST_UPDATED,
+  TERMS_LAST_UPDATED,
 } from "@/lib/company";
 import { buildDpaPageSections, DPA_DOCUMENT_VERSION } from "@/lib/company/dpa-document";
 import {
@@ -141,7 +142,7 @@ export const LEGAL_PAGES: Record<LegalPageKey, LegalPageContent> = {
   terms: {
     title: "Terms of Service (AGB)",
     description: `General Terms and Conditions for business use of the ${productName} B2B SaaS platform operated by ${legalName}.`,
-    lastUpdated: LEGAL_LAST_UPDATED,
+    lastUpdated: TERMS_LAST_UPDATED,
     showCompanyCard: true,
     companyCardTitle: "Provider",
     sections: [
@@ -195,7 +196,12 @@ export const LEGAL_PAGES: Record<LegalPageKey, LegalPageContent> = {
       {
         heading: "10a. Free trial",
         body:
-          "New workspaces may receive a one-time free trial of the Business plan for 7 days (\"Trial\"). The Trial is free of charge and requires no payment details. It ends automatically at the end of the seventh day; it does not convert into a paid subscription and does not renew. A paid subscription starts only if you actively choose a plan and complete checkout.\n\nDuring the Trial, limits apply: up to 10 clients, up to 3 team members, a reduced monthly AI credit allowance, and reports can be emailed only to members of your own workspace. One Trial is available per company and per email address. We may refuse or end a Trial early where we detect repeated sign-ups to obtain further Trials, automated or abusive use, or false business information.\n\nAfter the Trial, your workspace and data are kept and you can still sign in with limited access; paid features unlock again once you choose a plan. You can request deletion of the workspace and its data at any time. The Trial is provided for evaluation; section 22 (Limitation of liability) applies.",
+          "New workspaces may receive a one-time free trial of the Business plan for 7 days (\"Trial\"). The Trial is free of charge and requires no payment details. It ends automatically at the end of the seventh day; it does not convert into a paid subscription and does not renew. A paid subscription starts only if you actively choose a plan and complete checkout.\n\nDuring the Trial, limits apply: up to 10 clients, up to 3 team members, a reduced monthly AI credit allowance, and reports can be emailed only to members of your own workspace. One Trial is available per company and per email address. We may refuse or end a Trial early where we detect repeated sign-ups to obtain further Trials, automated or abusive use, or false business information.\n\nAfter the Trial, your workspace and data are kept and the workspace continues on the Free plan (section 10b); paid features unlock again once you choose a paid plan. You can request deletion of the workspace and its data at any time. The Trial is provided for evaluation; section 22 (Limitation of liability) applies.",
+      },
+      {
+        heading: "10b. Free plan",
+        body:
+          "Every workspace without an active paid subscription uses the Free plan at no charge and without payment details. The Free plan includes up to 5 clients and 1 team member, client records, client reports with PDF export, the client portal, and a basic activity feed. Paid modules such as report templates and scheduling, email delivery of reports, integrations, AI features, SLA tracking, and risk and incident management are not included.\n\nThe Free plan has no fixed end date and does not convert into a paid subscription. If your workspace holds more clients or team members than the Free plan allows, for example after a Trial, existing data is kept, but you cannot add further clients or team members until you are within the limits or choose a paid plan. We may change the scope or limits of the Free plan, or discontinue it, with at least 30 days' notice to the workspace owner; your data remains exportable during this period. The Free plan is provided without a service level commitment and without priority support; section 22 (Limitation of liability) applies.",
       },
       {
         heading: "11. Prices, payment, invoices, and taxes",

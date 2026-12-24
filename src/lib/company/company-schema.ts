@@ -9,6 +9,7 @@ import {
   type PlanKey,
   type SubscriptionPlanDefinition,
 } from "@/lib/billing/plans";
+import { PRIMARY_BILLING_CURRENCY } from "@/lib/billing/price-catalog";
 import {
   GRAPH_ENTITY_IDS,
   capabilityKnowsAbout,
@@ -184,8 +185,27 @@ function buildOfferForPlan(plan: SubscriptionPlanDefinition) {
   };
 }
 
+/** Public Free plan (unpaid baseline limits) — see Terms section 10b. */
+function buildFreeOffer() {
+  return {
+    "@type": "Offer",
+    "@id": entityId("#offer-free"),
+    name: `${COMPANY_INFORMATION.productName} Free`,
+    description: "Free plan for up to 5 clients and 1 team member: client records, client reports with PDF export, and the client portal.",
+    price: "0",
+    priceCurrency: PRIMARY_BILLING_CURRENCY,
+    availability: "https://schema.org/InStock",
+    url: PRICING_URL(),
+    category: "Free",
+    seller: { "@id": GRAPH_ENTITY_IDS.organization },
+  };
+}
+
 function buildPlanOffers() {
-  return PUBLIC_SELF_SERVE_PLAN_KEYS.map((planKey) => buildOfferForPlan(getPlanByKey(planKey)));
+  return [
+    buildFreeOffer(),
+    ...PUBLIC_SELF_SERVE_PLAN_KEYS.map((planKey) => buildOfferForPlan(getPlanByKey(planKey))),
+  ];
 }
 
 export function softwareApplicationJsonLd() {

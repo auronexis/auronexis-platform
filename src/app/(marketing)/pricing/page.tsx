@@ -12,6 +12,7 @@ import { MarketingSection } from "@/components/marketing/marketing-sections";
 import { LaunchOfferBanner } from "@/components/marketing/launch-offer-banner";
 import {
   INVITE_ONLY_PROGRAMS_NOTE,
+  PUBLIC_FREE_PLAN,
   PLAN_COMPARISON_ROWS,
   PUBLIC_PRICING_NOTE,
 } from "@/lib/marketing/content";
@@ -37,9 +38,9 @@ export default async function PublicPricingPage() {
       <MarketingHero
         eyebrow="Pricing"
         title="Pricing for client operations software"
-        description="Monthly plans in EUR for service businesses — client health scores, SLA tracking, incident records, and automated client reporting. Choose the plan that fits the number of clients you serve."
+        description="Start free with up to 5 clients, or choose a monthly plan in EUR for client health scores, SLA tracking, incident records, and automated client reporting. Pick the plan that fits the number of clients you serve."
         primaryHref="/signup"
-        primaryLabel="Get started"
+        primaryLabel="Start free"
         secondaryHref="/login"
         secondaryLabel="Sign in"
       />
@@ -70,13 +71,28 @@ export default async function PublicPricingPage() {
         <p className="mb-6 max-w-3xl rounded-xl border border-primary/30 bg-primary/10 px-4 py-3 text-sm">
           <span className="font-semibold">Try it free for 7 days.</span> Every new workspace starts with a
           7-day trial of the Business plan (up to 10 clients). No credit card, no payment details, and the trial
-          ends automatically. Nothing is charged unless you choose a plan.{" "}
+          ends automatically. Afterwards your workspace stays on the Free plan (up to 5 clients). Nothing is
+          charged unless you choose a paid plan.{" "}
           <AuthAwareMarketingLink href="/signup" className="font-medium text-primary hover:underline">
             Start your free trial
           </AuthAwareMarketingLink>
         </p>
         <LaunchOfferBanner />
-        <div className="grid gap-4 lg:grid-cols-3">
+        <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+          <article className="relative rounded-2xl border border-border-subtle bg-surface-1 p-6 shadow-sm">
+            <h3 className="text-lg font-semibold">{PUBLIC_FREE_PLAN.name}</h3>
+            <p className="mt-2 text-3xl font-semibold tracking-tight">
+              {PUBLIC_FREE_PLAN.price}
+              <span className="text-base font-normal text-muted">{PUBLIC_FREE_PLAN.period}</span>
+            </p>
+            <p className="mt-3 text-sm text-muted">{PUBLIC_FREE_PLAN.description}</p>
+            <ul className="mt-4 space-y-2 text-sm text-muted">
+              {PUBLIC_FREE_PLAN.highlights.map((highlight) => (
+                <li key={highlight}>• {highlight}</li>
+              ))}
+            </ul>
+            <MarketingPlanCta planName={PUBLIC_FREE_PLAN.name} />
+          </article>
           {plans.map((plan) => (
             <article
               key={plan.productPath}
@@ -138,7 +154,7 @@ export default async function PublicPricingPage() {
       </MarketingSection>
       <MarketingCtaSection
         title="Ready to standardize client operations?"
-        description="Start a 7-day free trial, invite your team, and connect your first clients. No credit card needed."
+        description="Start a 7-day free trial, invite your team, and connect your first clients. No credit card needed, and the Free plan stays available afterwards."
         primaryPreset="startFreeTrial"
         secondaryPreset="contactSales"
       />

@@ -17,6 +17,7 @@ type MarketingPlanCtaProps = {
  * logged out → /signup → auth → /settings/plans
  * logged in → /settings/plans (real checkout location)
  * Enterprise → contact sales
+ * Free → /signup (logged out) or the workspace (logged in)
  */
 export function MarketingPlanCta({ planName, className }: MarketingPlanCtaProps) {
   const auth = useMarketingAuth();
@@ -26,6 +27,14 @@ export function MarketingPlanCta({ planName, className }: MarketingPlanCtaProps)
     focusRing,
     className,
   );
+
+  if (planName === "Free") {
+    return (
+      <Link href={auth.isAuthenticated ? "/dashboard" : "/signup"} className={buttonClass}>
+        {auth.isAuthenticated ? "Open workspace" : "Start free"}
+      </Link>
+    );
+  }
 
   if (isEnterprise) {
     return (
