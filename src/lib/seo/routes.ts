@@ -179,7 +179,8 @@ const STATIC_PAGE_SEO: Record<string, { title: string; description: string }> = 
   },
   [MARKETING_ROUTES.status]: {
     title: "Platform Status",
-    description: "Current operational status and availability of the Auroranexis platform.",
+    description:
+      "Current operational status of the Auroranexis client operations platform. Check this page first if your workspace or sign-in seems unavailable.",
   },
   [MARKETING_ROUTES.about]: {
     title: "About Us – Client Operations Software",
@@ -194,7 +195,7 @@ const STATIC_PAGE_SEO: Record<string, { title: string; description: string }> = 
   [MARKETING_ROUTES.help]: {
     title: "Help Center for Auroranexis Workspace Users",
     description:
-      "Help resources for signed-in Auroranexis customers — documentation, support, and platform guidance.",
+      "Help for Auroranexis workspace users: product documentation, guides for health scores, SLAs, incidents and reports, and how to reach customer support.",
   },
   [MARKETING_ROUTES.support]: {
     title: "Customer Support for Auroranexis Workspaces",
@@ -215,7 +216,8 @@ const STATIC_PAGE_SEO: Record<string, { title: string; description: string }> = 
   },
   [LEGAL_ROUTES.imprint]: {
     title: "Imprint",
-    description: "Provider identification under German digital services law for Auroranexis.",
+    description:
+      "Imprint (Impressum) for Auroranexis under § 5 DDG: provider, postal address, contact details and VAT ID of Auroranexis AI Solutions in Germany.",
   },
   [LEGAL_ROUTES.dataProcessingAgreement]: {
     title: "Data Processing Agreement",
@@ -227,7 +229,8 @@ const STATIC_PAGE_SEO: Record<string, { title: string; description: string }> = 
   },
   [LEGAL_ROUTES.subprocessors]: {
     title: "Sub-processors",
-    description: "Third-party processors engaged by Auroranexis AI Solutions.",
+    description:
+      "Third-party sub-processors that Auroranexis AI Solutions engages to host, operate and support the Auroranexis B2B platform for business customers.",
   },
   [LEGAL_ROUTES.acceptableUse]: {
     title: "Acceptable Use Policy",
@@ -240,11 +243,13 @@ const STATIC_PAGE_SEO: Record<string, { title: string; description: string }> = 
   },
   "/docs": {
     title: "Documentation Hub",
-    description: "Auroranexis documentation hub for product guides, API reference, and release notes.",
+    description:
+      "Auroranexis documentation: guides for clients, health scores, SLA policies, incidents, reports, the client portal, white label, billing and the REST API.",
   },
   "/docs/release-notes": {
     title: "Release Notes",
-    description: "Auroranexis product release notes and platform updates.",
+    description:
+      "Auroranexis release notes: new features, improvements and fixes to the client operations platform, listed by date so you can see what changed.",
   },
   "/login": {
     title: "Sign in",

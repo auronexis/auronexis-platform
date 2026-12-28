@@ -2,6 +2,8 @@ import type { DocPageInput } from "@/lib/docs/types";
 
 export const COMPLIANCE_DOC: DocPageInput = {
   slug: "compliance",
+  seoDescription:
+    "Compliance module in Auroranexis: audit readiness scores, audit explorer, GDPR requests, retention rules and evidence exports. It does not certify you.",
   title: "Compliance",
   description:
     "Audit readiness, GDPR workflows, retention policies, security incidents, and evidence exports.",
@@ -212,6 +214,8 @@ export const COMPLIANCE_DOC: DocPageInput = {
 
 export const WHITE_LABEL_DOC: DocPageInput = {
   slug: "white-label",
+  seoDescription:
+    "White label in Auroranexis: set your logo, colors, login page, portal messaging, email sender and PDF branding so clients see your agency's brand.",
   title: "White Label",
   description:
     "Agency branding across login, portal, email, and PDF exports.",

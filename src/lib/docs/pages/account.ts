@@ -3,6 +3,8 @@ import { SECURITY_EMAIL } from "@/lib/company/company-contact";
 
 export const BILLING_DOC: DocPageInput = {
   slug: "billing",
+  seoDescription:
+    "Billing in Auroranexis: compare plans, pay through Mollie checkout, download invoices and manage the subscription in Settings → Billing as owner or admin.",
   title: "Billing",
   description:
     "Plans, Mollie checkout, invoices, payment methods, and subscription management.",
@@ -543,6 +545,8 @@ export const SECURITY_DOC: DocPageInput = {
 
 export const API_DOC: DocPageInput = {
   slug: "api",
+  seoDescription:
+    "Auroranexis REST API for Enterprise workspaces: API keys and scopes, webhooks for event notifications, rate limits and an interactive OpenAPI reference.",
   title: "API",
   description:
     "API keys, scopes, webhooks, rate limits, and integration guidelines.",

@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: DocTopicPageProps): Promise<M
 
   return createPageMetadata({
     title: doc.title,
-    description: doc.description,
+    description: doc.seoDescription ?? doc.description,
     path: `/docs/${slug}`,
   });
 }
@@ -45,7 +45,7 @@ export default async function DocTopicPage({ params }: DocTopicPageProps) {
       <JsonLdScript
         data={docPageGraphJsonLd({
           title: doc.title,
-          description: doc.description,
+          description: doc.seoDescription ?? doc.description,
           path: `/docs/${slug}`,
           faq: doc.faq,
           breadcrumbs: [

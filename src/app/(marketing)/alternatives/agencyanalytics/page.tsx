@@ -170,14 +170,55 @@ export default function AgencyAnalyticsAlternativePage() {
         <p className="max-w-3xl text-sm leading-relaxed text-primary-foreground/80">
           {page.otherAlternatives.intro}
         </p>
-        <ol className="mt-4 grid gap-3 md:grid-cols-2">
+        <h3 className="mt-6 text-base font-semibold text-white">
+          Quick comparison
+        </h3>
+        <div className="mt-3 overflow-x-auto rounded-xl border border-white/10">
+          <table className="w-full min-w-[640px] text-left text-sm">
+            <caption className="sr-only">
+              AgencyAnalytics alternatives compared by best use, pricing model and free option
+            </caption>
+            <thead className="bg-white/5 text-primary-foreground">
+              <tr>
+                <th scope="col" className="p-3 font-semibold">Tool</th>
+                <th scope="col" className="p-3 font-semibold">Fits</th>
+                <th scope="col" className="p-3 font-semibold">Pricing model</th>
+                <th scope="col" className="p-3 font-semibold">Free plan or trial</th>
+              </tr>
+            </thead>
+            <tbody className="text-primary-foreground/80">
+              {page.otherAlternatives.items.map((item) => (
+                <tr key={item.name} className="border-t border-white/10">
+                  <th scope="row" className="p-3 font-medium text-white">
+                    {item.name}
+                  </th>
+                  <td className="p-3">{item.label.replace(/^For /, "")}</td>
+                  <td className="p-3">{item.pricingModel}</td>
+                  <td className="p-3">{item.freeOption}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <h3 className="mt-6 text-base font-semibold text-white">
+          {page.otherAlternatives.method.heading}
+        </h3>
+        <ul className="mt-2 max-w-3xl list-disc space-y-1 pl-5 text-sm text-primary-foreground/80">
+          {page.otherAlternatives.method.items.map((line) => (
+            <li key={line}>{line}</li>
+          ))}
+        </ul>
+        <p className="mt-2 max-w-3xl text-xs text-primary-foreground/65">
+          {page.otherAlternatives.method.note}
+        </p>
+        <ol className="mt-6 grid gap-3 md:grid-cols-2">
           {page.otherAlternatives.items.map((item, index) => (
             <li
               key={item.name}
               className="rounded-xl border border-white/10 p-4 text-sm"
             >
               <h3 className="font-semibold text-white">
-                {index + 1}. {item.name}
+                {index + 1}. {item.name}: {item.label.charAt(0).toLowerCase() + item.label.slice(1)}
               </h3>
               <p className="mt-2 text-primary-foreground/80">
                 <span className="font-medium text-primary-foreground">Best for: </span>
@@ -186,6 +227,10 @@ export default function AgencyAnalyticsAlternativePage() {
               <p className="mt-1 text-primary-foreground/80">
                 <span className="font-medium text-primary-foreground">Pricing: </span>
                 {item.pricing}
+              </p>
+              <p className="mt-1 text-primary-foreground/80">
+                <span className="font-medium text-primary-foreground">Watch out for: </span>
+                {item.watchOut}
               </p>
               {item.href.startsWith("http") ? (
                 <a
