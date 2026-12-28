@@ -1124,13 +1124,13 @@ const monthlyClientReportTemplate: GuideContent = {
   slug: "monthly-client-report-template",
   path: GUIDE_ROUTES.monthlyClientReportTemplate,
   title: "What to include in a monthly client report (with an outline)",
-  seoTitle: "Monthly Client Report Template and Outline",
+  seoTitle: "Monthly Client Report Template: Free Word File",
   description:
-    "A monthly client report outline for service businesses: the seven sections, example wording for each, a one-page version, a cover email and a checklist.",
+    "Free monthly client report template in Word: the seven sections with example wording, a one-page version, a cover email and a pre-send checklist.",
   summary:
     "A seven-section outline for monthly client reports, with example wording, a one-page version for small clients, a cover email and a pre-send checklist.",
   published: "2026-11-18",
-  updated: "2026-11-18",
+  updated: "2026-12-28",
   readingMinutes: 9,
   intro: [
     "Most monthly client report templates you find online are slide designs for marketing agencies: colourful charts of clicks, leads and ad spend. That is useful if you run campaigns. If you run an IT service, an accounting or payroll practice, a cleaning or facility contract, or a property portfolio, your clients want to know something else: was the work done, did the service meet what was agreed, did anything go wrong, and do they need to decide anything.",
@@ -1142,6 +1142,16 @@ const monthlyClientReportTemplate: GuideContent = {
       paragraphs: [
         "A monthly report has two jobs. It gives the client an honest record of what happened in the month, and it shows the value of the service in a form they can pass on to their own manager. A third job is quieter but just as important: over a year, your reports become the evidence you rely on at renewal.",
         "That means the report is not a list of everything your team touched. It is a short answer to the questions a busy client actually has. If a section does not help answer one of those questions, leave it out or move it to an appendix.",
+      ],
+    },
+    {
+      heading: "Download the free template (Word)",
+      paragraphs: [
+        "The outline below is also available as a Word file you can edit in Microsoft Word, Google Docs or LibreOffice. It has the header table, the six report sections with tables for work delivered, service levels and open decisions, grey guidance text to delete before sending, plus the cover email and the checklist from this guide.",
+        "The file is free to use and adapt for your own clients. No sign-up and no email address needed.",
+      ],
+      links: [
+        { label: "Download the monthly client report template (.docx)", href: "/downloads/templates/monthly-client-report-template.docx" },
       ],
     },
     {
@@ -1278,6 +1288,11 @@ const monthlyClientReportTemplate: GuideContent = {
     ],
   },
   faq: [
+    {
+      question: "Is there a free monthly client report template?",
+      answer:
+        "Yes. This guide includes a free Word template (.docx) with the header, the report sections, tables for work delivered, service levels and open decisions, a cover email and a pre-send checklist. It opens in Word, Google Docs and LibreOffice, and you can use and adapt it without signing up.",
+    },
     {
       question: "What should be included in a monthly client report?",
       answer:

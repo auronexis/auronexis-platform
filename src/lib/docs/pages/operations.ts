@@ -525,6 +525,8 @@ export const CLIENTS_DOC: DocPageInput = {
 
 export const REPORTS_DOC: DocPageInput = {
   slug: "reports",
+  seoDescription:
+    "How reports work in Auroranexis: reusable templates, scheduled drafts, review before publishing, PDF export, email delivery and client portal publishing.",
   title: "Reports",
   description: "Templates, schedules, publish workflow, and portal delivery.",
   intro:
@@ -1063,6 +1065,8 @@ export const RISKS_DOC: DocPageInput = {
 
 export const INCIDENTS_DOC: DocPageInput = {
   slug: "incidents",
+  seoDescription:
+    "How to manage incidents in Auroranexis: log impact and severity, assign responders, track resolution against SLA targets and control what clients see.",
   title: "Incidents",
   description: "Manage incidents, SLA impact, and client visibility.",
   intro:

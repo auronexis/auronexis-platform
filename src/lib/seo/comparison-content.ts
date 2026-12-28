@@ -40,7 +40,22 @@ export type ComparisonPageContent = {
     heading: string;
     checkedOn: string;
     intro: string;
-    items: ReadonlyArray<{ name: string; href: string; bestFor: string; pricing: string }>;
+    /** How the list was put together — stated plainly, no claim of hands-on testing. */
+    method: { heading: string; items: readonly string[]; note: string };
+    items: ReadonlyArray<{
+      name: string;
+      href: string;
+      /** Short "for ..." label (no superlatives) used in the heading and the quick comparison table. */
+      label: string;
+      bestFor: string;
+      pricing: string;
+      /** Pricing model in a few words, derived from `pricing`. */
+      pricingModel: string;
+      /** Free plan or trial in a few words, derived from `pricing`. */
+      freeOption: string;
+      /** Main limit to know before choosing, derived from the listed facts. */
+      watchOut: string;
+    }>;
   };
   relatedLinks: ReadonlyArray<{ label: string; href: string }>;
   trademarkNote: string;
@@ -257,69 +272,119 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
   otherAlternatives: {
     heading: "10 AgencyAnalytics alternatives and competitors, by need",
     checkedOn: CHECKED,
+    method: {
+      heading: "How we compared these tools",
+      items: [
+        `Pricing model and entry price, taken from each vendor's own pricing page on ${CHECKED}.`,
+        "Whether there is a free plan or a free trial, and whether a credit card is needed, as the vendor states it.",
+        "What the tool is built to show clients: marketing data, dashboards, or the running of client accounts.",
+        "Who it suits, judged from the vendor's own plans and limits.",
+      ],
+      note: "We did not run paid accounts of every tool. Where a vendor does not publish something, we say it is not listed rather than guess.",
+    },
     intro:
       "Nine of these are marketing reporting or data tools, like AgencyAnalytics itself; the tenth, Auroranexis, covers client operations instead of marketing data. Pick by what you need to show clients and how you want to be billed: per client, per data source, per dashboard, per connected account or per workspace. Prices are the entry prices on each vendor's own pricing page on the date shown; some vendors show prices in USD or EUR depending on where you open the page.",
     items: [
       {
         name: "Swydo",
         href: "https://www.swydo.com/pricing/",
+        label: "For pricing by data source",
         bestFor: "Marketing reports priced by data source instead of by client, with unlimited clients, users and reports",
         pricing: "From 69 per month, or from 62 per month billed annually, for the first 10 data sources (shown in USD or EUR depending on region); 14-day free trial, no credit card",
+        pricingModel: "Per data source",
+        freeOption: "14-day free trial",
+        watchOut: "The price rises with each block of data sources you connect.",
       },
       {
         name: "DashThis",
         href: "https://dashthis.com/pricing/",
+        label: "For a few simple dashboards",
         bestFor: "Simple marketing dashboards for a small number of clients",
         pricing: "Individual plan USD 54 per month, or USD 44 per month billed annually, for 3 dashboards and 15 sources; 14-day free trial",
+        pricingModel: "Per dashboard",
+        freeOption: "14-day free trial",
+        watchOut: "The Individual plan covers 3 dashboards and 15 sources.",
       },
       {
         name: "Databox",
         href: "https://databox.com/pricing",
+        label: "For KPIs beyond marketing",
         bestFor: "KPI dashboards and AI analytics across business tools, not only marketing; an Agency plan for many clients",
         pricing: "No free plan; Agency plan from USD 79 per month billed annually, plus USD 20 per month for each extra account pack; Business plan USD 399 per month billed annually (USD 499 monthly); 14-day trial, no credit card",
+        pricingModel: "Per plan, plus account packs",
+        freeOption: "14-day trial, no free plan",
+        watchOut: "Each extra account pack adds USD 20 per month.",
       },
       {
         name: "Whatagraph",
         href: "https://whatagraph.com/pricing",
+        label: "For large agencies",
         bestFor: "Larger agencies that want cross-channel marketing data in one governed layer",
         pricing: "Max plan from EUR 699 per month billed annually in the euro view (the price shown differs by region and currency); Prime on request; demo instead of a listed free trial",
+        pricingModel: "Per plan, price varies by region",
+        freeOption: "Demo, no listed free trial",
+        watchOut: "The highest entry price on this list.",
       },
       {
         name: "Klipfolio",
         href: "https://www.klipfolio.com/pricing",
+        label: "For building your own dashboards",
         bestFor: "Agencies that build their own dashboards from many data sources and want unlimited users",
         pricing: "Base plan USD 120 per month billed annually (USD 140 monthly) for 3 dashboards; Grow USD 190 per month billed annually for 10 dashboards; 14-day free trial, no credit card",
+        pricingModel: "Per dashboard tier",
+        freeOption: "14-day free trial",
+        watchOut: "The Base plan covers 3 dashboards.",
       },
       {
         name: "Porter Metrics",
         href: "https://portermetrics.com/en/pricing/",
+        label: "For Google Data Studio users",
         bestFor: "Marketing data in Google Data Studio, Sheets or AI tools, priced by connected account",
         pricing: "Free plan with 3 connected accounts and 30 days of history; paid from USD 12.50 per connected account per month",
+        pricingModel: "Per connected account",
+        freeOption: "Free plan for 3 accounts",
+        watchOut: "The free plan keeps only 30 days of history.",
       },
       {
         name: "Supermetrics",
         href: "https://supermetrics.com/pricing",
+        label: "For moving data into BI tools",
         bestFor: "Pulling marketing data into Google Data Studio, Sheets, Excel or Power BI rather than a separate reporting app",
         pricing: "Starter USD 59 per month, or USD 44 per month billed yearly, for 2 data sources and 1 destination; Growth USD 222 per month (USD 177 billed yearly) for 7 data sources; 14-day free trial on data source connectors",
+        pricingModel: "Per data source and destination",
+        freeOption: "14-day trial on connectors",
+        watchOut: "It moves data; the reports are built in another tool.",
       },
       {
         name: "ReportGarden",
         href: "https://www.reportgarden.com/pricing",
+        label: "For a fixed price with few clients",
         bestFor: "Small agencies that want a fixed price for a small number of clients",
         pricing: "Standard 75 per month for up to 5 clients; Professional 125 per month for up to 10 clients (the page shows a $ sign without naming the currency); 14-day free trial, no credit card",
+        pricingModel: "Per client tier",
+        freeOption: "14-day free trial",
+        watchOut: "Plans stop at 5 or 10 clients, and the currency is not named.",
       },
       {
         name: "Google Data Studio (formerly Looker Studio)",
         href: "https://cloud.google.com/looker-studio",
+        label: "For free do-it-yourself reports",
         bestFor: "Free, do-it-yourself report building, mainly on Google data such as GA4 and Google Ads",
         pricing: "No charge for creators and report viewers; Data Studio Pro USD 9 per user per project per month; other data sources often need a paid connector",
+        pricingModel: "Free; Pro per user per project",
+        freeOption: "Free for creators and viewers",
+        watchOut: "Non-Google data sources often need a paid connector.",
       },
       {
         name: "Auroranexis",
         href: MARKETING_ROUTES.pricing,
+        label: "For client operations, not marketing data",
         bestFor:
           "Running client accounts rather than marketing reports: health score per client, SLAs, incidents, risks, client reports and a client portal",
         pricing: "Free plan for up to 5 clients; Professional EUR 179 per month for up to 25 clients; Business EUR 599 per month for up to 100 clients; 7-day free trial without payment details",
+        pricingModel: "Per workspace",
+        freeOption: "Free plan for 5 clients, 7-day trial",
+        watchOut: "No marketing data connectors.",
       },
     ],
   },

@@ -43,6 +43,8 @@ export type DocPageContent = {
   slug: string;
   title: string;
   description: string;
+  /** Longer meta description (120–155 chars) for search results; falls back to `description`. */
+  seoDescription?: string;
   intro: string;
   callouts?: DocCallout[];
   overview: DocContentBlock;
@@ -99,6 +101,8 @@ export type DocPageInput = {
   slug: string;
   title: string;
   description: string;
+  /** Longer meta description (120–155 chars) for search results; falls back to `description`. */
+  seoDescription?: string;
   intro: string;
   callouts?: DocCallout[];
   overview?: DocContentBlock;

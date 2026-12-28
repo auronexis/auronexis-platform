@@ -67,6 +67,7 @@ export function buildDocPage(input: DocPageInput): DocPageContent {
     slug: input.slug,
     title: input.title,
     description: input.description,
+    seoDescription: input.seoDescription,
     intro: input.intro,
     callouts: input.callouts,
     overview: blocks.overview,

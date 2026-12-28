@@ -26,6 +26,10 @@ function LinkRow({ links }: { links: readonly GuideLink[] }) {
           <a key={link.href} href={link.href} className={linkClass} target="_blank" rel="noopener noreferrer">
             {link.label} ↗
           </a>
+        ) : link.href.startsWith("/downloads/") ? (
+          <a key={link.href} href={link.href} className={linkClass} download>
+            {link.label} ↓
+          </a>
         ) : (
           <Link key={link.href} href={link.href} className={linkClass}>
             {link.label} →
