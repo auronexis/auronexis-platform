@@ -66,8 +66,9 @@ export type ComparisonPageContent = {
  * own pricing page. Change it only together with the facts, and keep the page's entry in
  * content-dates.ts on the same day (a test enforces this).
  */
-export const AGENCYANALYTICS_FACTS_CHECKED_ON = "17 December 2026";
+export const AGENCYANALYTICS_FACTS_CHECKED_ON = "29 December 2026";
 const CHECKED = AGENCYANALYTICS_FACTS_CHECKED_ON;
+
 
 export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
   path: MARKETING_ROUTES.agencyAnalyticsAlternative,
@@ -190,6 +191,7 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
   sources: [
     { label: `AgencyAnalytics pricing and feature list (checked ${CHECKED})`, href: "https://agencyanalytics.com/pricing" },
     { label: `Swydo pricing (checked ${CHECKED})`, href: "https://www.swydo.com/pricing/" },
+    { label: `Raven Tools pricing (checked ${CHECKED})`, href: "https://raventools.com/marketing-platform/pricing/" },
     { label: `DashThis pricing (checked ${CHECKED})`, href: "https://dashthis.com/pricing/" },
     { label: `Databox pricing (checked ${CHECKED})`, href: "https://databox.com/pricing" },
     { label: `Whatagraph pricing (checked ${CHECKED})`, href: "https://whatagraph.com/pricing" },
@@ -228,6 +230,11 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
         `Mainly the pricing model. As of ${CHECKED}, DashThis charges by dashboard (Individual plan: 3 dashboards and 15 data sources for USD 44 per month billed annually), while AgencyAnalytics charges per client (USD 20 per client per month, billed annually) with unlimited staff and client users. Both offer a 14-day free trial.`,
     },
     {
+      question: "What is the difference between AgencyAnalytics and Raven Tools?",
+      answer:
+        `They are priced and built differently. Raven Tools, a TapClicks product, is an SEO toolset with reporting: a site auditor, backlink research and rank tracking, plus unlimited automated client reports on every plan. As of ${CHECKED}, Raven Tools is priced by domains (campaigns) and users: Small Biz costs $39 per month billed annually or $49 month-to-month for 2 domains and 2 users, and the largest plan, Lead, costs $399 per month billed annually for 320 domains and 40 users; every account starts with a 7-day free trial. AgencyAnalytics charges per client (USD 20 per client per month, billed annually) and focuses on cross-channel marketing reports with 90+ integrations. If SEO audits and rankings are the core of your service, Raven Tools fits that job; for reports across ads, social and analytics, AgencyAnalytics does. Auroranexis covers a different job: health scores, SLAs, incidents and client reports per client account.`,
+    },
+  {
       question: "Is Auroranexis cheaper than AgencyAnalytics?",
       answer:
         `The pricing models differ: AgencyAnalytics charges per client (USD 20 per client per month on annual billing as of ${CHECKED}), Auroranexis charges per workspace (free for up to 5 clients, EUR 179 per month for up to 25 clients). Which is cheaper depends on your client count, team size and currency.`,
@@ -318,12 +325,12 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
       {
         name: "Whatagraph",
         href: "https://whatagraph.com/pricing",
-        label: "For large agencies",
-        bestFor: "Larger agencies that want cross-channel marketing data in one governed layer",
-        pricing: "Max plan from EUR 699 per month billed annually in the euro view (the price shown differs by region and currency); Prime on request; demo instead of a listed free trial",
-        pricingModel: "Per plan, price varies by region",
-        freeOption: "Demo, no listed free trial",
-        watchOut: "The highest entry price on this list.",
+        label: "For cross-channel marketing data",
+        bestFor: "Agencies that want cross-channel marketing data collected in one place, with a larger plan for AI analysis",
+        pricing: "Data Hub EUR 38 per month billed annually for 10 sources, with a 7-day free trial; Intelligence Hub from EUR 399 per month billed annually for 25 sources, by demo (euro view; annual billing saves 25%)",
+        pricingModel: "Per plan and number of sources",
+        freeOption: "7-day free trial on Data Hub",
+        watchOut: "The Intelligence Hub plan is sold by demo, without a free trial.",
       },
       {
         name: "Klipfolio",
@@ -398,5 +405,5 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     { label: "Live demo (no sign-up)", href: MARKETING_ROUTES.liveDemo },
   ],
   trademarkNote:
-    "AgencyAnalytics, Swydo, DashThis, Databox and Whatagraph are trademarks of their owners, as are Klipfolio, Porter Metrics, Supermetrics, ReportGarden, Google Data Studio and Looker Studio. Auroranexis is not affiliated with or endorsed by any of them. Competitor information is taken from its public website on the date shown and may have changed since — check the source before deciding.",
+    "AgencyAnalytics, Swydo, DashThis, Databox and Whatagraph are trademarks of their owners, as are Klipfolio, Porter Metrics, Supermetrics, ReportGarden, Google Data Studio, Looker Studio, Raven Tools and TapClicks. Auroranexis is not affiliated with or endorsed by any of them. Competitor information is taken from its public website on the date shown and may have changed since — check the source before deciding.",
 };
