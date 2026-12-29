@@ -116,6 +116,8 @@ export function organizationJsonLd() {
       "https://www.g2.com/products/auroranexis/reviews",
       "https://www.saashub.com/auroranexis",
       "https://www.producthunt.com/products/auroranexis",
+      "https://www.capterra.com/p/10184676/Auroranexis/",
+      "https://www.getapp.com/all-software/a/auroranexis/",
     ],
     email: COMPANY_CONTACT.supportEmail,
     telephone: COMPANY_CONTACT.phone,

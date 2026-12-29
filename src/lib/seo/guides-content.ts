@@ -2364,6 +2364,7 @@ const agencyRetainerReporting: GuideContent = {
       links: [
         { label: "Monthly client report outline", href: GUIDE_ROUTES.monthlyClientReportTemplate },
         { label: "Client reporting: what to include and automate", href: GUIDE_ROUTES.automatedClientReporting },
+        { label: "AgencyAnalytics alternatives for agency reports", href: MARKETING_ROUTES.agencyAnalyticsAlternative },
       ],
     },
     {

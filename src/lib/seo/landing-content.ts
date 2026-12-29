@@ -430,6 +430,7 @@ export const SOLUTION_PAGES: Record<string, SolutionPageContent> = {
       { label: "AI executive leadership briefings", href: FEATURE_ROUTES.aiExecutiveReports },
       { label: "Reports documentation", href: "/docs/reports" },
       { label: "Executive report outline", href: TEMPLATE_ROUTES.executiveReport },
+      { label: "AgencyAnalytics alternatives compared by price", href: MARKETING_ROUTES.agencyAnalyticsAlternative },
       { label: "Client portal delivery", href: FEATURE_ROUTES.clientPortal },
       { label: "Customer health score software for MSPs", href: SOLUTION_ROUTES.customerHealthScore },
       { label: "SLA tracking for MSPs", href: SOLUTION_ROUTES.slaManagement },
