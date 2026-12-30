@@ -2513,6 +2513,219 @@ const agencyRetainerReporting: GuideContent = {
   ],
 };
 
+const clientIncidentReport: GuideContent = {
+  slug: "client-incident-report",
+  path: GUIDE_ROUTES.clientIncidentReport,
+  title: "How to report an incident to a client: first notice, updates and the incident report",
+  seoTitle: "How to Report an Incident to a Client",
+  description:
+    "How service providers report an incident to a client: when to tell them, the first notice, regular updates and a written incident report with examples.",
+  summary:
+    "Client incident communication in three steps: a short first notice, updates at agreed intervals and a written incident report with impact, timeline, cause and actions.",
+  published: "2026-12-30",
+  updated: "2026-12-30",
+  readingMinutes: 9,
+  intro: [
+    "An incident is an unplanned event that disrupts or degrades a service you deliver to a client: an outage, a failed backup, a campaign sent to the wrong list, a missed delivery, a data problem. Reporting it to the client happens at two moments. While the incident is still open, you send a first notice and regular updates. Once it is resolved, you send a written incident report that explains what happened, what it affected and what you are changing.",
+    "A single incident does not have to cost you a client. Trust suffers most when the client hears about it from someone else, when updates stop, or when the same problem comes back without explanation. This guide shows when to tell a client, what to write in the first message and in the updates, how to structure the incident report, and the mistakes that cost the most trust.",
+  ],
+  sections: [
+    {
+      heading: "When should a client hear about an incident?",
+      paragraphs: [
+        "Not every internal alert needs a client message. But the threshold should be agreed and written down, so the decision is not made under pressure by whoever is on duty. Tell the client when at least one of these is true:",
+      ],
+      bullets: [
+        "The client or their customers are affected, or are likely to notice, even if only briefly.",
+        "The incident may affect a service level in the contract, such as availability or resolution time.",
+        "Client data may have been exposed, lost or changed.",
+        "The client has to do something, such as pause a campaign, inform their staff or change a password.",
+        "The contract or your incident policy says this type or severity of incident must be reported.",
+      ],
+      closing:
+        "When in doubt, tell the client early with what you know. A short message that turns out to be about a minor issue costs little. A client who discovers an incident you did not mention starts to wonder what else they have not been told.",
+    },
+    {
+      heading: "The first notice: short, factual and fast",
+      paragraphs: [
+        "The first message is not the place for a root cause or a long apology. Its job is to show that you know, that someone is working on it and when the client will hear from you next. Send it as soon as you have confirmed that the client is affected; for the most serious incidents, aim for minutes rather than hours, in line with the response targets in your SLA.",
+        "Use the same four parts every time: what is happening, what is affected and what still works, what you are doing now, and when the next update will come. Say what you do not know yet instead of guessing.",
+      ],
+      example: {
+        title: "Example — first notice to a client",
+        lines: [
+          "Subject: Incident: online shop checkout unavailable since 09:12",
+          "What is happening: since about 09:12, customers cannot complete payment in your online shop.",
+          "What is affected: checkout and payment. Product pages, search and customer accounts are working.",
+          "What we are doing: our team is investigating the payment connection. The cause is not yet confirmed.",
+          "Next update: by 10:00, or earlier if the situation changes.",
+          "Your contact: the incident lead, by reply to this email or through the client portal.",
+        ],
+      },
+      links: [{ label: "Incident response playbook template", href: TEMPLATE_ROUTES.incidentResponse }],
+    },
+    {
+      heading: "Updates while the incident is open",
+      paragraphs: [
+        "Agree the update interval per severity in advance and keep to it, even when there is nothing new to say. \"No change, we are still working on it, next update at 11:00\" is a useful message: it tells the client the incident has not been forgotten. Silence is what makes clients call.",
+        "Each update repeats the current state in one or two sentences, says what changed since the last one and gives the time of the next update. Send updates through one channel, and use the same subject line or thread, so the client can follow the history without searching.",
+      ],
+      bullets: [
+        "One person owns client communication for each incident, so the client does not get different stories from different people.",
+        "Technical detail is kept short; the client wants to know about impact and timing.",
+        "Workarounds are named clearly, with what the client needs to do.",
+        "The final update says that service is restored, asks the client to confirm everything works for them, and says when the written incident report will follow.",
+      ],
+    },
+    {
+      heading: "What to include in the incident report",
+      paragraphs: [
+        "The written incident report, sometimes called a post-incident report or incident summary, is what the client keeps, forwards to their management and remembers at the next review. It should be readable by someone who did not follow the updates.",
+      ],
+      steps: [
+        {
+          title: "1. Summary",
+          text: "Three or four sentences: what happened, how long it lasted, what was affected and whether the service is now fully restored. Write it last.",
+        },
+        {
+          title: "2. Impact on the client",
+          text: "Which services, users, sites or customers were affected, for how long, and anything the client may need to check, such as orders placed during the incident. Be specific, and say if the impact is still being assessed.",
+        },
+        {
+          title: "3. Timeline",
+          text: "Key moments with times and time zone: when it started, when it was detected, when the client was informed, the main actions, when service was restored and when the incident was closed.",
+        },
+        {
+          title: "4. Cause",
+          text: "What caused the incident, in plain language. If the investigation is not finished, say what is known, what is still being checked and when you will confirm the cause.",
+        },
+        {
+          title: "5. What we did",
+          text: "How the incident was contained and resolved, including any temporary fix that still needs a permanent one.",
+        },
+        {
+          title: "6. Service level impact",
+          text: "Whether the incident affected a service level in the contract, with the figures, and any service credit or other consequence the contract defines.",
+        },
+        {
+          title: "7. Actions to prevent a repeat",
+          text: "Each action with an owner and a date. Name actions on the client's side separately, and politely, if there are any.",
+        },
+        {
+          title: "8. Contact",
+          text: "Who the client can ask about the report, and where they will see progress on the actions.",
+        },
+      ],
+    },
+    {
+      heading: "Example: timeline and SLA impact",
+      paragraphs: [
+        "A timeline and an honest SLA calculation answer most of the questions a client would otherwise ask. The figures below are an example, not a benchmark; use the definitions and the measurement period from your own contract.",
+      ],
+      example: {
+        title: "Example — monthly availability target of 99.9% (example figures)",
+        lines: [
+          "09:12 Checkout errors start (from monitoring)",
+          "09:16 Alert confirmed, incident opened at the highest severity",
+          "09:20 First notice sent to the client",
+          "10:00 and 11:00 Updates sent",
+          "11:40 Payment connection restored, client asked to confirm",
+          "Downtime: 09:12 to 11:40 = 2 h 28 min = 148 minutes",
+          "Minutes in a 30-day month: 30 × 24 × 60 = 43,200",
+          "Allowed downtime at 99.9%: 43,200 × 0.1% = 43.2 minutes",
+          "Availability this month: (43,200 − 148) ÷ 43,200 ≈ 99.66%, below the 99.9% target",
+        ],
+      },
+      closing:
+        "If the incident caused an SLA breach, say so in the report before the client works it out. Then apply what the contract says, such as a service credit, without waiting to be asked.",
+      links: [
+        { label: "SLA uptime calculator", href: MARKETING_ROUTES.slaCalculator },
+        { label: "SLA reporting guide", href: GUIDE_ROUTES.slaReporting },
+      ],
+    },
+    {
+      heading: "How to write it: tone and wording",
+      bullets: [
+        "Take responsibility for your part without blaming individuals, suppliers or the client. \"Our change to the payment settings caused the failure\" is clearer and more credible than a passive \"an error occurred\".",
+        "Apologise once, sincerely and specifically, for the impact on the client. Repeated apologies read as filler.",
+        "Separate facts from assumptions. Mark anything not yet confirmed as preliminary.",
+        "Use the client's words for their systems and their customers, not your internal ticket names or tool names.",
+        "Give times with the time zone, and use the same times in the updates and the report.",
+        "Keep it short. Two pages are enough for most incidents; technical detail can go into an appendix.",
+      ],
+    },
+    {
+      heading: "Security incidents and personal data",
+      paragraphs: [
+        "If an incident may involve unauthorised access, malware or personal data, the communication follows additional rules. Depending on the country, the sector and your contract, you or your client may have legal reporting duties to authorities and to affected people, with fixed time limits, and your contract may require you to inform the client within a set time. Check these duties with whoever handles legal and data protection questions in your company, agree them with each client before an incident happens, and keep security details that could help an attacker out of messages until the incident is contained.",
+      ],
+    },
+    {
+      heading: "When to send the report, and the review afterwards",
+      paragraphs: [
+        "Send the written report within the time your contract or incident policy sets. If it sets none, agree one, for example a few working days after the incident is resolved, and tell the client the date in the final update. If the cause needs longer to confirm, send the report on time with a preliminary cause and a date for the final one.",
+        "For the most serious incidents, offer a short review with the client after they have read the report, and track the agreed actions until they are done. Mention completed actions in the next regular report, so the incident ends with visible follow-through instead of a promise.",
+      ],
+      links: [
+        { label: "MSP client reporting", href: GUIDE_ROUTES.mspClientReporting },
+        { label: "How to run a quarterly business review", href: GUIDE_ROUTES.quarterlyBusinessReview },
+      ],
+    },
+    {
+      heading: "Common mistakes",
+      bullets: [
+        "Waiting until the cause is known before telling the client anything.",
+        "Promising a fix time you cannot keep, instead of a time for the next update.",
+        "Letting updates stop once the team is busy fixing the problem.",
+        "Several people sending the client different messages.",
+        "Writing the report in internal jargon, or as an export from the ticket system.",
+        "Leaving out the SLA impact, so the client calculates it themselves.",
+        "Listing actions without owners or dates, then never reporting on them again.",
+      ],
+    },
+  ],
+  productFit: {
+    heading: "Where Auroranexis fits",
+    paragraphs: [
+      "Auroranexis is client operations software for MSPs, agencies and other service businesses. Its incident management keeps one record per incident with severity, status, owner, the affected client and the response timeline, evaluates incidents against the SLA policies you assign to each client and shows warnings and breaches. Through the client portal you decide which incident status each client can see, and the activity history and audit logs support the post-incident review. Incidents, SLA results and open risks can also feed the regular client reports.",
+      "Auroranexis is not an on-call paging or infrastructure monitoring tool: alerts still come from your existing monitoring, paging or ticketing tools. Incident and risk management and SLA tracking are part of the Business plan, from €599 per month for up to 100 clients, and Enterprise. A Free plan covers up to 5 clients, and the Professional plan from €179 per month covers up to 25 clients with report templates and scheduling. You can start a 7-day free trial of the Business plan without a credit card.",
+    ],
+    links: [
+      { label: "Incident management", href: FEATURE_ROUTES.incidents },
+      { label: "Incident management for service providers", href: SOLUTION_ROUTES.incidentManagement },
+      { label: "Client portal", href: FEATURE_ROUTES.clientPortal },
+      { label: "Pricing", href: MARKETING_ROUTES.pricing },
+    ],
+  },
+  faq: [
+    {
+      question: "What should an incident report to a client include?",
+      answer:
+        "A short summary, the impact on the client, a timeline with times and time zone, the cause in plain language, what you did to resolve it, the effect on any service level in the contract, actions to prevent a repeat with owners and dates, and a contact for questions.",
+    },
+    {
+      question: "How quickly should you tell a client about an incident?",
+      answer:
+        "As soon as you have confirmed that the client is affected, without waiting for the cause. The exact time should follow the response targets in your SLA or incident policy, usually shorter for more severe incidents.",
+    },
+    {
+      question: "How often should you update a client during an incident?",
+      answer:
+        "At an interval agreed in advance for each severity level, and always at the time you promised in the last update, even if nothing has changed. Each update gives the current state, what changed and the time of the next update.",
+    },
+    {
+      question: "When should the written incident report be sent?",
+      answer:
+        "Within the time your contract or incident policy sets. If none is set, agree one, for example a few working days after resolution. If the cause is not yet confirmed, send the report on time with a preliminary cause and a date for the final one.",
+    },
+    {
+      question: "Should you mention an SLA breach in the incident report?",
+      answer:
+        "Yes. Show the calculation using the contract's definitions, say whether the target was missed and apply any service credit the contract defines. Clients trust a provider who reports a breach more than one who waits for them to find it.",
+    },
+  ],
+};
+
 export const GUIDES: readonly GuideContent[] = [
   automatedClientReporting,
   clientProfitabilityAnalysis,
@@ -2527,6 +2740,7 @@ export const GUIDES: readonly GuideContent[] = [
   mspPricingModels,
   clientRetentionStrategies,
   agencyRetainerReporting,
+  clientIncidentReport,
 ];
 
 export const GUIDE_PAGES: Record<string, GuideContent> = Object.fromEntries(
