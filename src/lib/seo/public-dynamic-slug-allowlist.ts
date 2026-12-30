@@ -50,6 +50,7 @@ const GUIDE_SLUGS = new Set([
   "agency-retainer-reporting",
   "client-deadline-tracking-accounting",
   "facility-services-sla-reporting",
+  "client-incident-report",
 ]);
 
 const TEMPLATE_SLUGS = new Set([

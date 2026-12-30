@@ -129,6 +129,7 @@ export const GUIDE_ROUTES = {
   mspPricingModels: "/guides/msp-pricing-models",
   clientRetentionStrategies: "/guides/client-retention-strategies",
   agencyRetainerReporting: "/guides/agency-retainer-reporting",
+  clientIncidentReport: "/guides/client-incident-report",
 } as const;
 
 export const TEMPLATE_ROUTES = {
