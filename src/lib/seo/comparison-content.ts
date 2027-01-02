@@ -66,7 +66,7 @@ export type ComparisonPageContent = {
  * own pricing page. Change it only together with the facts, and keep the page's entry in
  * content-dates.ts on the same day (a test enforces this).
  */
-export const AGENCYANALYTICS_FACTS_CHECKED_ON = "29 December 2026";
+export const AGENCYANALYTICS_FACTS_CHECKED_ON = "2 January 2027";
 const CHECKED = AGENCYANALYTICS_FACTS_CHECKED_ON;
 
 
@@ -74,12 +74,12 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
   path: MARKETING_ROUTES.agencyAnalyticsAlternative,
   competitorName: "AgencyAnalytics",
   checkedOn: CHECKED,
-  title: "10 AgencyAnalytics alternatives in 2026, compared by price",
-  seoTitle: "10 AgencyAnalytics Alternatives & Prices 2026",
+  title: "10 AgencyAnalytics alternatives in 2027, compared by price",
+  seoTitle: "10 AgencyAnalytics Alternatives & Prices 2027",
   description:
     "Swydo, DashThis, Databox, Whatagraph, Klipfolio, Porter Metrics, Supermetrics, ReportGarden, Google Data Studio and Auroranexis: what each AgencyAnalytics alternative is for, what it costs, and when AgencyAnalytics itself is the better choice. Every price is taken from the vendor's own pricing page and dated.",
   metaDescription:
-    "10 AgencyAnalytics alternatives with prices from each vendor: Swydo, DashThis, Databox, Klipfolio, Porter Metrics, free plans and more. Checked December 2026.",
+    "10 AgencyAnalytics alternatives with prices from each vendor: Swydo, DashThis, Databox, Klipfolio, Porter Metrics, free plans and more. Checked Jan 2027.",
   intro:
     "Agencies usually search for an AgencyAnalytics alternative for one of two reasons: the per-client price adds up as the client list grows, or they need more than marketing dashboards — a way to see which clients are at risk, whether service levels are met and what was delivered. Below are ten alternatives with their published prices, including two free options, followed by AgencyAnalytics pricing and a closer comparison with Auroranexis, so you can decide which one fits your work.",
   rows: [
@@ -199,7 +199,7 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     { label: `Porter Metrics pricing (checked ${CHECKED})`, href: "https://portermetrics.com/en/pricing/" },
     { label: `Supermetrics pricing (checked ${CHECKED})`, href: "https://supermetrics.com/pricing" },
     { label: `ReportGarden pricing (checked ${CHECKED})`, href: "https://www.reportgarden.com/pricing" },
-    { label: `Google Data Studio pricing (checked ${CHECKED})`, href: "https://cloud.google.com/looker-studio" },
+    { label: `Google Data Studio pricing (checked ${CHECKED})`, href: "https://cloud.google.com/data-studio" },
     { label: "Auroranexis pricing", href: MARKETING_ROUTES.pricing },
     { label: "Auroranexis integrations", href: MARKETING_ROUTES.integrations },
   ],
@@ -261,7 +261,7 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
     },
   ],
   pricingSnapshot: {
-    heading: "AgencyAnalytics pricing in 2026",
+    heading: "AgencyAnalytics pricing in 2027",
     checkedOn: CHECKED,
     intro:
       "AgencyAnalytics charges per client. This is what its public pricing page shows; prices are in USD and may differ by region and currency.",
@@ -347,9 +347,9 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
         href: "https://portermetrics.com/en/pricing/",
         label: "For Google Data Studio users",
         bestFor: "Marketing data in Google Data Studio, Sheets or AI tools, priced by connected account",
-        pricing: "Free plan with 3 connected accounts and 30 days of history; paid from USD 12.50 per connected account per month",
+        pricing: "Free plan with 3 connected accounts and 30 days of history; paid from USD 12.50 per connected account per month; 15-day free trial, no credit card",
         pricingModel: "Per connected account",
-        freeOption: "Free plan for 3 accounts",
+        freeOption: "Free plan for 3 accounts, 15-day trial",
         watchOut: "The free plan keeps only 30 days of history.",
       },
       {
@@ -374,7 +374,7 @@ export const AGENCYANALYTICS_ALTERNATIVE: ComparisonPageContent = {
       },
       {
         name: "Google Data Studio (formerly Looker Studio)",
-        href: "https://cloud.google.com/looker-studio",
+        href: "https://cloud.google.com/data-studio",
         label: "For free do-it-yourself reports",
         bestFor: "Free, do-it-yourself report building, mainly on Google data such as GA4 and Google Ads",
         pricing: "No charge for creators and report viewers; Data Studio Pro USD 9 per user per project per month; other data sources often need a paid connector",
